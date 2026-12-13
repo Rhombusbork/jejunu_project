@@ -1,21 +1,22 @@
-# CLAUDE.md — 제주대 모아보기 사이트
+# CLAUDE.md — 제주대 모아보기 site
 
-HRA 20기 1조 기업실무(12/12 발표) 결과물 사이트 **https://rhombusbork.github.io/jejunu_project/** 를 유지하는 저장소.
-2026-12-13 `hra_companywork` 에서 사이트만 옮겨 새로 시작했다. 지난 작업 기록은 비공개 `working_system` 의 `mvp/*` 브랜치.
+Maintains the site **https://rhombusbork.github.io/jejunu_project/**, the output of HRA 20th cohort Team 1's 기업실무 (presented 12/12).
+Started fresh on 2026-12-13 by moving only the site from `hra_companywork`. Past work history: branches `mvp/*` in the private `working_system`.
 
-## 할 일 → 읽을 문서
-| 할 일 | 문서 |
+## Task → doc
+| Task | Read |
 |---|---|
-| 지난 기록·판별 화면 소스 찾기 | `docs/유지_안내.md` '지난 기록' |
-| 사이트 주소·판(`?v=…`)·폴더 | `docs/유지_안내.md` '사이트 주소' |
-| 수집기·Actions·데이터·인증서가 도는 방식 | `docs/유지_안내.md` '남긴 것과 돌아가는 방식' |
-| 결정 기록 (바꿀 때마다 날짜와 한 줄) | `docs/결정_기록.md` |
-| 수집 설계 기준·정보원 | `docs/정보원_종합.md`, `docs/정보원_조사/` |
-| 글·디자인·웹 만드는 방법 | `~/kitbag/CLAUDE.md` |
+| Past records, per-edition screen sources | `docs/유지_안내.md` '지난 기록' |
+| Site URLs, editions (`?v=…`), folders | `docs/유지_안내.md` '사이트 주소' |
+| How collectors, Actions, data, certificates run | `docs/유지_안내.md` '남긴 것과 돌아가는 방식' |
+| Decision log (a dated line per change) | `docs/결정_기록.md` |
+| Collection design criteria, information sources | `docs/정보원_종합.md`, `docs/정보원_조사/` |
+| How to make writing, design, web | `~/kitbag/CLAUDE.md` |
 
-## 규칙
-- **공개 저장소.** 실명·연락처·학번·카톡 캡처·API 키를 올리지 않는다. 키는 GitHub Secrets 에만.
-- 학교 사이트는 robots.txt 전체 차단이다. 첫 페이지만, 하루 2~4회, 요청 사이 2~3초, 원문 링크 필수.
-  예외(11/29): 장학·모집 글은 자격을 읽으려고 본문과 첨부 2개까지, 한 번에 새 글 6개까지, 글마다 한 번, 명단·결과 글은 열지 않는다. 원문은 저장하지 않는다.
-- 연결 실패: 요청마다 10/30/60초 뒤 3번까지, 한 호스트가 연속 3번 실패하면 그 회차는 건너뛴다.
-- 시작할 때 `git pull`, 고치면 바로 커밋·push (데이터 커밋이 자주 들어온다).
+## Rules
+- **Public repo.** Never upload real names, contacts, student numbers, KakaoTalk captures or API keys. Keys only in GitHub Secrets.
+- The school site's robots.txt blocks everything. First pages only, 2–4 times a day, 2–3 s between requests, always link the original.
+  Exception (11/29): scholarship/recruitment posts — to read eligibility, body plus up to 2 attachments, at most 6 new posts per run, each post once, never open name-list/result posts.
+  Never store the original text.
+- Connection failures: per request retry up to 3 times after 10/30/60 s; a host failing 3 times in a row is skipped for that run.
+- `git pull` at start; commit and push right after edits (data commits arrive often).
