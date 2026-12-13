@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-13T17:43:46+09:00",
+ "generated_at": "2026-12-13T22:45:47+09:00",
  "week": "2026-12-07",
  "restaurants": {
   "baekdu": {
@@ -175,7 +175,7 @@
      }
     ]
    },
-   "updated": "2026-12-13T17:43:46+09:00"
+   "updated": "2026-12-13T22:45:47+09:00"
   },
   "six": {
    "label": "6호관",
@@ -505,7 +505,7 @@
      }
     ]
    },
-   "updated": "2026-12-13T17:43:46+09:00"
+   "updated": "2026-12-13T22:45:47+09:00"
   },
   "one": {
    "label": "1호관",
@@ -605,14 +605,6 @@
        "제로복숭아"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176691703&t=board"
-     },
-     {
-      "meal": "조식",
-      "menu": [
-       "건강하고 맛있는 포케"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DgqiG5wExYj/"
      },
      {
       "meal": "중식",
@@ -993,7 +985,7 @@
      }
     ]
    },
-   "updated": "2026-12-13T17:43:46+09:00",
+   "updated": "2026-12-13T22:45:47+09:00",
    "got": [
     "아침",
     "인스타"
@@ -1002,7 +994,8 @@
     "2026-12-09": "https://www.instagram.com/p/Dgr45CeElnN/",
     "2026-12-10": "https://www.instagram.com/p/DguaQerGH2d/",
     "2026-12-12": "https://www.instagram.com/p/Dg07P4FTFbb/",
-    "2026-12-13": "https://www.instagram.com/p/Dg2HwxcEoW9/"
+    "2026-12-13": "https://www.instagram.com/p/Dg2HwxcEoW9/",
+    "2026-12-14": "https://www.instagram.com/p/Dg4uuRVkpnt/"
    }
   },
   "sara": {
@@ -1132,7 +1125,7 @@
      }
     ]
    },
-   "updated": "2026-12-13T17:43:46+09:00"
+   "updated": "2026-12-13T22:45:47+09:00"
   }
  }
 }
