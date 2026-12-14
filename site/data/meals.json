@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-14T12:43:02+09:00",
+ "generated_at": "2026-12-14T17:42:45+09:00",
  "week": "2026-12-14",
  "restaurants": {
   "baekdu": {
@@ -88,7 +88,7 @@
      {
       "meal": "중식1",
       "menu": [
-       "치킨까스",
+       "등심돈까스",
        "흑미밥",
        "얼갈이된장국",
        "매콤떡볶이",
@@ -175,7 +175,7 @@
      }
     ]
    },
-   "updated": "2026-12-14T12:43:02+09:00"
+   "updated": "2026-12-14T17:42:45+09:00"
   },
   "six": {
    "label": "6호관",
@@ -502,7 +502,7 @@
      }
     ]
    },
-   "updated": "2026-12-14T12:43:02+09:00"
+   "updated": "2026-12-14T17:42:45+09:00"
   },
   "one": {
    "label": "1호관",
@@ -865,6 +865,14 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/Dg6T8JIAnL4/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "청양마요치킨과 치킨마요덮밥, 생웨지감자튀김"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/Dg68kLQgvVB/"
      }
     ],
     "2026-12-15": [
@@ -982,13 +990,12 @@
      }
     ]
    },
-   "updated": "2026-12-14T12:43:02+09:00",
+   "updated": "2026-12-14T17:42:45+09:00",
    "got": [
     "아침",
     "인스타"
    ],
    "notice": {
-    "2026-12-09": "https://www.instagram.com/p/Dgr45CeElnN/",
     "2026-12-10": "https://www.instagram.com/p/DguaQerGH2d/",
     "2026-12-12": "https://www.instagram.com/p/Dg07P4FTFbb/",
     "2026-12-13": "https://www.instagram.com/p/Dg2HwxcEoW9/",
@@ -1122,7 +1129,7 @@
      }
     ]
    },
-   "updated": "2026-12-14T12:43:02+09:00"
+   "updated": "2026-12-14T17:42:45+09:00"
   }
  }
 }
