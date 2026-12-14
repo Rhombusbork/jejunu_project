@@ -609,14 +609,6 @@
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176691703&t=board"
      },
      {
-      "meal": "중식",
-      "menu": [
-       "쉐프스터치 후라이드 뼈치킨과 매콤 짜장떡볶이"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/Dgq4ztoAj_G/"
-     },
-     {
       "meal": "석식",
       "menu": [
        "흑돈스테이크 덮밥과 야채필라프, 그린어니언치킨파스타 !!! 기말고사로 몸과 맘이 지쳐가는 제주대 학우여러분들의 심신의 회복을 돕고자"
@@ -870,6 +862,14 @@
        "프로틴음료"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
+     },
+     {
+      "meal": "조식",
+      "menu": [
+       "조랭이 떡안두국"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/Dg6CxZXEz5Q/"
      }
     ],
     "2026-12-15": [
@@ -987,7 +987,7 @@
      }
     ]
    },
-   "updated": "2026-12-14T07:42:30+09:00",
+   "updated": "2026-12-14T09:05:15+09:00",
    "got": [
     "아침",
     "인스타"
