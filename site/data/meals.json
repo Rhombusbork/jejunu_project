@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-15T04:15:42+09:00",
+ "generated_at": "2026-12-15T14:02:05+09:00",
  "week": "2026-12-14",
  "restaurants": {
   "baekdu": {
@@ -175,7 +175,7 @@
      }
     ]
    },
-   "updated": "2026-12-14T22:49:07+09:00"
+   "updated": "2026-12-15T14:02:05+09:00"
   },
   "six": {
    "label": "6호관",
@@ -502,7 +502,7 @@
      }
     ]
    },
-   "updated": "2026-12-14T22:49:07+09:00"
+   "updated": "2026-12-15T14:02:05+09:00"
   },
   "one": {
    "label": "1호관",
@@ -632,14 +632,6 @@
        "스퀴드에이드"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176691703&t=board"
-     },
-     {
-      "meal": "중식",
-      "menu": [
-       "볶음밥과 마라상궈, 치킨레몬탕수"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DgtcaupAriK/"
      },
      {
       "meal": "석식",
@@ -893,6 +885,22 @@
        "립톤제로음료"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
+     },
+     {
+      "meal": "조식",
+      "menu": [
+       "뜨끈하고 얼큰한 짬뽕탕"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/Dg8pGg1E89e/"
+     },
+     {
+      "meal": "중식",
+      "menu": [
+       "닭갈비쌈밥과 볶음밥"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/Dg85nZskpQn/"
      }
     ],
     "2026-12-16": [
@@ -982,7 +990,7 @@
      }
     ]
    },
-   "updated": "2026-12-15T05:44:09+09:00",
+   "updated": "2026-12-15T14:02:05+09:00",
    "got": [
     "아침",
     "인스타"
@@ -1122,7 +1130,7 @@
      }
     ]
    },
-   "updated": "2026-12-14T22:49:07+09:00"
+   "updated": "2026-12-15T14:02:05+09:00"
   }
  }
 }
