@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-16T12:42:58+09:00",
+ "generated_at": "2026-12-16T17:51:01+09:00",
  "week": "2026-12-14",
  "restaurants": {
   "baekdu": {
@@ -175,7 +175,7 @@
      }
     ]
    },
-   "updated": "2026-12-16T12:42:58+09:00"
+   "updated": "2026-12-16T17:51:01+09:00"
   },
   "six": {
    "label": "6호관",
@@ -502,7 +502,7 @@
      }
     ]
    },
-   "updated": "2026-12-16T12:42:58+09:00"
+   "updated": "2026-12-16T17:51:01+09:00"
   },
   "one": {
    "label": "1호관",
@@ -662,14 +662,6 @@
        "불닭면(소컵)"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176691703&t=board"
-     },
-     {
-      "meal": "중식",
-      "menu": [
-       "닭수육에 닭곰탕, 닭주, 부추김치"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DgwBMu_AgQK/"
      }
     ],
     "2026-12-11": [
@@ -938,6 +930,14 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/Dg_d0FDglw6/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "스트레쑤 풀리는 음식 위주로"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhAHVT2kjs5/"
      }
     ],
     "2026-12-17": [
@@ -966,6 +966,14 @@
        "토레타"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
+     },
+     {
+      "meal": "중식",
+      "menu": [
+       "에 준비하겠습니다 1호관 왕 족발 보쌈"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/Dg_qRbJyPae/"
      }
     ],
     "2026-12-18": [
@@ -998,7 +1006,7 @@
      }
     ]
    },
-   "updated": "2026-12-16T12:42:58+09:00",
+   "updated": "2026-12-16T17:51:01+09:00",
    "got": [
     "아침",
     "인스타"
@@ -1138,7 +1146,7 @@
      }
     ]
    },
-   "updated": "2026-12-16T12:42:58+09:00"
+   "updated": "2026-12-16T17:51:01+09:00"
   }
  }
 }
