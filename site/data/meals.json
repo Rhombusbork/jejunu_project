@@ -694,14 +694,6 @@
        "나랑드애플그린"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176691703&t=board"
-     },
-     {
-      "meal": "석식",
-      "menu": [
-       "닭다리살 소금구이와 치킨계란필라프"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DgzQfghEpo0/"
      }
     ],
     "2026-12-12": [
@@ -959,6 +951,14 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhCCaIsApFK/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "부드러운 아비꼬카레와 쫄깃 탱탱한 흑돈큐브카츠"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhCr3OUAoS4/"
      }
     ],
     "2026-12-18": [
@@ -991,7 +991,7 @@
      }
     ]
    },
-   "updated": "2026-12-17T13:25:34+09:00",
+   "updated": "2026-12-17T17:47:59+09:00",
    "got": [
     "아침",
     "인스타"
