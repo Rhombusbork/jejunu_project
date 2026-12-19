@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-19T17:40:26+09:00",
+ "generated_at": "2026-12-19T22:42:34+09:00",
  "week": "2026-12-14",
  "restaurants": {
   "baekdu": {
@@ -120,7 +120,7 @@
      }
     ]
    },
-   "updated": "2026-12-19T17:40:26+09:00"
+   "updated": "2026-12-19T22:42:34+09:00"
   },
   "six": {
    "label": "6호관",
@@ -447,7 +447,7 @@
      }
     ]
    },
-   "updated": "2026-12-19T17:40:26+09:00"
+   "updated": "2026-12-19T22:42:34+09:00"
   },
   "one": {
    "label": "1호관",
@@ -698,14 +698,6 @@
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
      },
      {
-      "meal": "조식",
-      "menu": [
-       "조랭이 떡안두국"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/Dg6CxZXEz5Q/"
-     },
-     {
       "meal": "중식",
       "menu": [
        "고기"
@@ -935,7 +927,7 @@
      }
     ]
    },
-   "updated": "2026-12-19T18:58:52+09:00",
+   "updated": "2026-12-19T22:42:34+09:00",
    "got": [
     "아침",
     "인스타"
@@ -945,7 +937,8 @@
     "2026-12-16": "https://www.instagram.com/p/Dg94BdqGEeB/",
     "2026-12-17": "https://www.instagram.com/p/DhAcGHRkmJG/",
     "2026-12-18": "https://www.instagram.com/p/DhCy5yqmFic/",
-    "2026-12-19": "https://www.instagram.com/p/DhFqIUlkuMQ/"
+    "2026-12-19": "https://www.instagram.com/p/DhFqIUlkuMQ/",
+    "2026-12-20": "https://www.instagram.com/p/DhIKDu6mLMC/"
    }
   },
   "sara": {
@@ -1050,7 +1043,7 @@
      }
     ]
    },
-   "updated": "2026-12-19T17:40:26+09:00"
+   "updated": "2026-12-19T22:42:34+09:00"
   }
  }
 }
