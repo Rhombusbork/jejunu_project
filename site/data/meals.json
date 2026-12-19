@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-19T07:50:54+09:00",
+ "generated_at": "2026-12-19T12:40:10+09:00",
  "week": "2026-12-14",
  "restaurants": {
   "baekdu": {
@@ -120,7 +120,7 @@
      }
     ]
    },
-   "updated": "2026-12-19T07:50:54+09:00"
+   "updated": "2026-12-19T12:40:10+09:00"
   },
   "six": {
    "label": "6호관",
@@ -447,7 +447,7 @@
      }
     ]
    },
-   "updated": "2026-12-19T07:50:54+09:00"
+   "updated": "2026-12-19T12:40:10+09:00"
   },
   "one": {
    "label": "1호관",
@@ -668,14 +668,6 @@
        "미닛에이드 레몬"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
-     },
-     {
-      "meal": "석식",
-      "menu": [
-       "양념치킨과 감자튀김, 상큼프레시한 샐러드, 얼큰하고 뜨끈한 무탕국"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/Dg4ZMzfmNIy/"
      }
     ],
     "2026-12-14": [
@@ -923,9 +915,19 @@
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhFP5TWkul-/"
      }
+    ],
+    "2026-12-19": [
+     {
+      "meal": "중식",
+      "menu": [
+       "쫄우동과 참치김치 주먹밥"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhHNPqQgkNZ/"
+     }
     ]
    },
-   "updated": "2026-12-19T07:50:54+09:00",
+   "updated": "2026-12-19T12:40:10+09:00",
    "got": [
     "아침",
     "인스타"
@@ -1041,7 +1043,7 @@
      }
     ]
    },
-   "updated": "2026-12-19T07:50:54+09:00"
+   "updated": "2026-12-19T12:40:10+09:00"
   }
  }
 }
