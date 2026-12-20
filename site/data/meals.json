@@ -696,14 +696,6 @@
        "프로틴음료"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
-     },
-     {
-      "meal": "석식",
-      "menu": [
-       "청양마요치킨과 치킨마요덮밥, 생웨지감자튀김"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/Dg68kLQgvVB/"
      }
     ],
     "2026-12-15": [
@@ -926,10 +918,18 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhJwtqtAhoo/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "로제떡볶이, 닭강정, 생감자튀김"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhKZSd7gh2b/"
      }
     ]
    },
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:41:41+09:00",
    "got": [
     "아침",
     "인스타"
