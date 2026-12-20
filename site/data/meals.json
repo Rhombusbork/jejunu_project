@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-20T08:41:17+09:00",
+ "generated_at": "2026-12-20T12:47:24+09:00",
  "week": "2026-12-14",
  "restaurants": {
   "baekdu": {
@@ -120,7 +120,7 @@
      }
     ]
    },
-   "updated": "2026-12-20T08:41:17+09:00"
+   "updated": "2026-12-20T12:47:24+09:00"
   },
   "six": {
    "label": "6호관",
@@ -447,7 +447,7 @@
      }
     ]
    },
-   "updated": "2026-12-20T08:41:17+09:00"
+   "updated": "2026-12-20T12:47:24+09:00"
   },
   "one": {
    "label": "1호관",
@@ -698,14 +698,6 @@
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
      },
      {
-      "meal": "중식",
-      "menu": [
-       "고기"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/Dg6T8JIAnL4/"
-     },
-     {
       "meal": "석식",
       "menu": [
        "청양마요치킨과 치킨마요덮밥, 생웨지감자튀김"
@@ -925,9 +917,19 @@
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhH5S2wmMqL/"
      }
+    ],
+    "2026-12-20": [
+     {
+      "meal": "중식",
+      "menu": [
+       "흑돈김치볶음밥과 치킨크림파스타"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhJwtqtAhoo/"
+     }
     ]
    },
-   "updated": "2026-12-20T08:41:17+09:00",
+   "updated": "2026-12-20T12:47:24+09:00",
    "got": [
     "아침",
     "인스타"
@@ -1043,7 +1045,7 @@
      }
     ]
    },
-   "updated": "2026-12-20T08:41:17+09:00"
+   "updated": "2026-12-20T12:47:24+09:00"
   }
  }
 }
