@@ -1,66 +1,66 @@
 {
  "_note": "collector/collect.py 가 만든 실제 수집 데이터. 제목·날짜·링크만 저장한다. 원문은 링크에서.",
- "generated_at": "2026-12-20T12:47:24+09:00",
+ "generated_at": "2026-12-20T17:50:46+09:00",
  "collector": "pc",
- "school_at": "2026-12-20T12:47:24+09:00",
+ "school_at": "2026-12-20T17:50:46+09:00",
  "sources": {
   "jnu": {
    "name": "본부 공지사항",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 61
   },
   "dormitory": {
    "name": "학생생활관",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 34
   },
   "intl": {
    "name": "국제교류",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 34
   },
   "clip": {
    "name": "진로취업 clip",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 20
   },
   "dept": {
    "name": "학과 게시판",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 580
   },
   "jedaero": {
    "name": "제대로 산학1번지",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 9
   },
   "library": {
    "name": "중앙도서관",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 20
   },
   "jiles": {
    "name": "제주평생교육장학진흥원",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 2
   },
   "wevity": {
    "name": "위비티 공모전·대외활동",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 15
   },
   "youth": {
    "name": "제주청년센터",
-   "updated": "2026-12-20T12:47:24+09:00",
+   "updated": "2026-12-20T17:50:46+09:00",
    "ok": true,
    "count": 14
   }
@@ -168,6 +168,22 @@
   "https://vetmed.jejunu.ac.kr/vetmedmain/community/notice.htm"
  ],
  "items": [
+  {
+   "id": "wevity:113001",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": "대외활동/서포터즈",
+   "title": "강남청소년센터 2027년 대학생서포터즈 포롱 6기 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113001",
+   "date": "2026-12-20",
+   "dept": "강남청소년센터",
+   "dept_board": null,
+   "deadline": "2027-01-31",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-20T17:50:46+09:00"
+  },
   {
    "id": "dept:japanese:284647",
    "source": "dept",
@@ -1428,8 +1444,8 @@
    "date": "2026-12-16",
    "dept": "통역번역대학원_행정실",
    "dept_board": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-31",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "강의실 이용 신청서.hwp",
@@ -1437,7 +1453,8 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-16T17:51:01+09:00"
+   "first_seen": "2026-12-16T17:51:01+09:00",
+   "deadline_ev": "…2 차 입학시험 ) 및 공휴일에는 사용 불가함 . - 신청기간 : ~2026.12.31 까지"
   },
   {
    "id": "dept:lifescience:284443",
@@ -1481,8 +1498,8 @@
    "date": "2026-12-16",
    "dept": "제주대학교",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-04-03",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "국가근로장학 신청서.hwpx",
@@ -1490,7 +1507,8 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-16T12:42:58+09:00"
+   "first_seen": "2026-12-16T12:42:58+09:00",
+   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
   },
   {
    "id": "jnu:284418",
@@ -1502,11 +1520,12 @@
    "date": "2026-12-16",
    "dept": "글로컬대학사업단",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-21",
+   "deadline_src": "body",
    "attachments": [],
    "also_posted": [],
-   "first_seen": "2026-12-16T12:42:58+09:00"
+   "first_seen": "2026-12-16T12:42:58+09:00",
+   "deadline_ev": "…분만의 콘텐츠로 만들어 보세요. 📌 모집 안내 - 모집 기간 : ~ 12.21.(월) - 모집 대상 : 제주대학교 학부…"
   },
   {
    "id": "jnu:284415",
@@ -1518,8 +1537,8 @@
    "date": "2026-12-16",
    "dept": "평생교육원",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-31",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2026학년도 동기 강좌 목록.pdf",
@@ -1527,7 +1546,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-16T12:42:58+09:00"
+   "first_seen": "2026-12-16T12:42:58+09:00",
+   "deadline_ev": "…동기계절 학기 일반강좌 수강생 모집안내 1. 수강신청 접수 및 등록기간 : 2026.12.17.( 목 ) 10 시 ~ 1…",
+   "apply_start": "2026-12-17"
   },
   {
    "id": "jnu:284417",
@@ -2157,22 +2178,6 @@
    "first_seen": "2026-12-14T12:43:02+09:00"
   },
   {
-   "id": "wevity:112262",
-   "source": "wevity",
-   "source_name": "위비티 공모전·대외활동",
-   "category": null,
-   "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112262",
-   "date": "2026-12-14",
-   "dept": "D-33 SPECIAL 폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전 디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
-   "dept_board": null,
-   "deadline": "2027-01-22",
-   "deadline_src": "field",
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-14T07:42:30+09:00"
-  },
-  {
    "id": "wevity:112240",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
@@ -2183,6 +2188,22 @@
    "dept": "D-21 SPECIAL 제1회 ALONA 웹소설 공모전 문학/글/시나리오, 예체능/미술/음악, 기타",
    "dept_board": null,
    "deadline": "2027-01-10",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-14T07:42:30+09:00"
+  },
+  {
+   "id": "wevity:112262",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": null,
+   "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112262",
+   "date": "2026-12-14",
+   "dept": "D-33 SPECIAL 폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전 디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
+   "dept_board": null,
+   "deadline": "2027-01-22",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5909,16 +5930,32 @@
    "first_seen": "2026-12-01T19:58:38+09:00"
   },
   {
-   "id": "wevity:111812",
+   "id": "wevity:110179",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
    "category": null,
-   "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812",
+   "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=110179",
    "date": "2026-12-01",
-   "dept": "D-11 SPECIAL 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께! 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
+   "dept": "D-26 SPECIAL 7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
    "dept_board": null,
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-15",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-01T18:42:30+09:00"
+  },
+  {
+   "id": "wevity:109966",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": null,
+   "title": "제14회 한옥디자인 국제 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=109966",
+   "date": "2026-12-01",
+   "dept": "D-8 SPECIAL 제14회 한옥디자인 국제 공모전 디자인/캐릭터/웹툰, 건축/건설/인테리어, 예체능/미술/음악",
+   "dept_board": null,
+   "deadline": "2026-12-28",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5941,16 +5978,16 @@
    "first_seen": "2026-12-01T18:42:30+09:00"
   },
   {
-   "id": "wevity:110179",
+   "id": "wevity:111812",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
    "category": null,
-   "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=110179",
+   "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812",
    "date": "2026-12-01",
-   "dept": "D-26 SPECIAL 7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
+   "dept": "D-11 SPECIAL 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께! 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
    "dept_board": null,
-   "deadline": "2027-01-15",
+   "deadline": "2026-12-31",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5967,22 +6004,6 @@
    "dept": "D-11 SPECIAL 2026 제1회 KIBE 융합디자인 공모전 건축/건설/인테리어, 예체능/미술/음악, 기타",
    "dept_board": null,
    "deadline": "2026-12-31",
-   "deadline_src": "field",
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-01T18:42:30+09:00"
-  },
-  {
-   "id": "wevity:109966",
-   "source": "wevity",
-   "source_name": "위비티 공모전·대외활동",
-   "category": null,
-   "title": "제14회 한옥디자인 국제 공모전",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=109966",
-   "date": "2026-12-01",
-   "dept": "D-8 SPECIAL 제14회 한옥디자인 국제 공모전 디자인/캐릭터/웹툰, 건축/건설/인테리어, 예체능/미술/음악",
-   "dept_board": null,
-   "deadline": "2026-12-28",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
