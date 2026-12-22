@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-22T06:40:30+09:00",
+ "generated_at": "2026-12-22T12:20:49+09:00",
  "week": "2026-12-21",
  "restaurants": {
   "baekdu": {
@@ -491,15 +491,24 @@
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhNBw12mJVs/"
      }
+    ],
+    "2026-12-22": [
+     {
+      "meal": "중식",
+      "menu": [
+       "안동찜닭과 고구마튀김, 수제비"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhO6ZDOD0k0/"
+     }
     ]
    },
-   "updated": "2026-12-22T06:40:30+09:00",
+   "updated": "2026-12-22T12:20:49+09:00",
    "got": [
     "아침",
     "인스타"
    ],
    "notice": {
-    "2026-12-16": "https://www.instagram.com/p/Dg94BdqGEeB/",
     "2026-12-17": "https://www.instagram.com/p/DhAcGHRkmJG/",
     "2026-12-18": "https://www.instagram.com/p/DhCy5yqmFic/",
     "2026-12-19": "https://www.instagram.com/p/DhFqIUlkuMQ/",
