@@ -1,66 +1,66 @@
 {
  "_note": "collector/collect.py 가 만든 실제 수집 데이터. 제목·날짜·링크만 저장한다. 원문은 링크에서.",
- "generated_at": "2026-12-22T20:49:17+09:00",
+ "generated_at": "2026-12-22T22:50:36+09:00",
  "collector": "pc",
- "school_at": "2026-12-22T20:49:17+09:00",
+ "school_at": "2026-12-22T22:50:36+09:00",
  "sources": {
   "jnu": {
    "name": "본부 공지사항",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 62
   },
   "dormitory": {
    "name": "학생생활관",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 34
   },
   "intl": {
    "name": "국제교류",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 35
   },
   "clip": {
    "name": "진로취업 clip",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 20
   },
   "dept": {
    "name": "학과 게시판",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 534
   },
   "jedaero": {
    "name": "제대로 산학1번지",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 8
   },
   "library": {
    "name": "중앙도서관",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 20
   },
   "jiles": {
    "name": "제주평생교육장학진흥원",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 2
   },
   "wevity": {
    "name": "위비티 공모전·대외활동",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 15
   },
   "youth": {
    "name": "제주청년센터",
-   "updated": "2026-12-22T20:49:17+09:00",
+   "updated": "2026-12-22T22:50:36+09:00",
    "ok": true,
    "count": 14
   }
@@ -4493,8 +4493,8 @@
    "date": "2026-12-08",
    "dept": "인권센터",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-04-03",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "(서식) 2026-2학기 국가근로장학 신청서.hwp",
@@ -4502,7 +4502,8 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-08T17:41:33+09:00"
+   "first_seen": "2026-12-08T17:41:33+09:00",
+   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
   },
   {
    "id": "jnu:284134",
@@ -4514,8 +4515,8 @@
    "date": "2026-12-08",
    "dept": "학생복지과(학생)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-28",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "붙임. 그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집 웹포스터.jpg",
@@ -4523,7 +4524,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-08T17:41:33+09:00"
+   "first_seen": "2026-12-08T17:41:33+09:00",
+   "deadline_ev": "…kr/www.withedumentor.or.kr ) 7) 신청기간 : 2026.12.3.( 목 ) ~ 2026.12.28.( 월…",
+   "apply_start": "2026-12-03"
   },
   {
    "id": "wevity:112777",
@@ -4720,8 +4723,8 @@
    "date": "2026-12-07",
    "dept": "자유전공",
    "dept_board": "https://openmajor.jejunu.ac.kr/free/index/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-14",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "국가근로장학 신청서.hwpx",
@@ -4729,7 +4732,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-09T08:16:38+09:00"
+   "first_seen": "2026-12-09T08:16:38+09:00",
+   "deadline_ev": "…국가근로 장학생을 아래와 같이 추가 모집합니다. 1. 모집 기간: 2026.12.7.(월) ~ 2026.12.14.(월) 18…",
+   "apply_start": "2026-12-07"
   },
   {
    "id": "wevity:112766",
@@ -6797,16 +6802,16 @@
    "first_seen": "2026-12-01T19:58:38+09:00"
   },
   {
-   "id": "wevity:112589",
+   "id": "wevity:111812",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
    "category": null,
-   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589",
+   "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812",
    "date": "2026-12-01",
-   "dept": "D-14 SPECIAL 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
+   "dept": "D-9 SPECIAL 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께! 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
    "dept_board": null,
-   "deadline": "2027-01-05",
+   "deadline": "2026-12-31",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -6829,22 +6834,6 @@
    "first_seen": "2026-12-01T18:42:30+09:00"
   },
   {
-   "id": "wevity:111812",
-   "source": "wevity",
-   "source_name": "위비티 공모전·대외활동",
-   "category": null,
-   "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812",
-   "date": "2026-12-01",
-   "dept": "D-9 SPECIAL 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께! 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
-   "dept_board": null,
-   "deadline": "2026-12-31",
-   "deadline_src": "field",
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-01T18:42:30+09:00"
-  },
-  {
    "id": "wevity:110179",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
@@ -6855,6 +6844,22 @@
    "dept": "D-24 SPECIAL 7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
    "dept_board": null,
    "deadline": "2027-01-15",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-01T18:42:30+09:00"
+  },
+  {
+   "id": "wevity:112589",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": null,
+   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589",
+   "date": "2026-12-01",
+   "dept": "D-14 SPECIAL 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
+   "dept_board": null,
+   "deadline": "2027-01-05",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
