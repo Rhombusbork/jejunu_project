@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-23T14:18:06+09:00",
+ "generated_at": "2026-12-23T17:40:04+09:00",
  "week": "2026-12-21",
  "restaurants": {
   "baekdu": {
@@ -120,7 +120,7 @@
      }
     ]
    },
-   "updated": "2026-12-23T14:18:06+09:00"
+   "updated": "2026-12-23T17:40:04+09:00"
   },
   "six": {
    "label": "6호관",
@@ -208,7 +208,7 @@
      }
     ]
    },
-   "updated": "2026-12-23T14:18:06+09:00"
+   "updated": "2026-12-23T17:40:04+09:00"
   },
   "one": {
    "label": "1호관",
@@ -331,14 +331,6 @@
        "나랑드애플사이다"
       ],
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
-     },
-     {
-      "meal": "석식",
-      "menu": [
-       "스트레쑤 풀리는 음식 위주로"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DhAHVT2kjs5/"
      }
     ],
     "2026-12-17": [
@@ -502,22 +494,30 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhRcuLwD7Xj/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "반마리 옛날 통닭과 수제생감자튀김"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhSJUu-mOd9/"
      }
     ]
    },
-   "updated": "2026-12-23T14:18:06+09:00",
+   "updated": "2026-12-23T17:40:04+09:00",
    "got": [
     "아침",
     "인스타"
    ],
    "notice": {
-    "2026-12-17": "https://www.instagram.com/p/DhAcGHRkmJG/",
     "2026-12-18": "https://www.instagram.com/p/DhCy5yqmFic/",
     "2026-12-19": "https://www.instagram.com/p/DhFqIUlkuMQ/",
     "2026-12-20": "https://www.instagram.com/p/DhIKDu6mLMC/",
     "2026-12-21": "https://www.instagram.com/p/DhKvaseGNUO/",
     "2026-12-22": "https://www.instagram.com/p/DhNTe18mFlz/",
-    "2026-12-23": "https://www.instagram.com/p/DhPkg81GHwR/"
+    "2026-12-23": "https://www.instagram.com/p/DhPkg81GHwR/",
+    "2026-12-24": "https://www.instagram.com/p/DhSGaAAAqmI/"
    }
   },
   "sara": {
@@ -623,7 +623,7 @@
      }
     ]
    },
-   "updated": "2026-12-23T14:18:06+09:00"
+   "updated": "2026-12-23T17:40:04+09:00"
   }
  }
 }
