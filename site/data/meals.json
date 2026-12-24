@@ -361,14 +361,6 @@
       "url": "https://chefskiss.co.kr/morning/?bmode=view&idx=176948397&t=board"
      },
      {
-      "meal": "중식",
-      "menu": [
-       "족발과 김치말이국수, 뜨끈한 순두부찌개"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DhCCaIsApFK/"
-     },
-     {
       "meal": "석식",
       "menu": [
        "부드러운 아비꼬카레와 쫄깃 탱탱한 흑돈큐브카츠"
@@ -512,10 +504,18 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhUEOsWn3aV/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "토마토리조또와 치킨프리카세"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhUtkzBmGiW/"
      }
     ]
    },
-   "updated": "2026-12-24T12:49:47+09:00",
+   "updated": "2026-12-24T18:15:33+09:00",
    "got": [
     "아침",
     "인스타"
