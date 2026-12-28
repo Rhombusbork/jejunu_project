@@ -1,6 +1,6 @@
 {
  "_note": "collector/collect.py 가 학교 식단 페이지에서 만든 데이터.",
- "generated_at": "2026-12-28T07:48:37+09:00",
+ "generated_at": "2026-12-28T13:38:07+09:00",
  "week": "2026-12-28",
  "restaurants": {
   "baekdu": {
@@ -120,7 +120,7 @@
      }
     ]
    },
-   "updated": "2026-12-28T07:48:37+09:00"
+   "updated": "2026-12-28T13:38:07+09:00"
   },
   "six": {
    "label": "6호관",
@@ -208,7 +208,7 @@
      }
     ]
    },
-   "updated": "2026-12-28T07:48:37+09:00",
+   "updated": "2026-12-28T13:38:07+09:00",
    "stale": true,
    "stale_note": "학교 페이지가 아직 이번 주 식단이 아니에요. 업체 게시판에 이번 주 식단 이미지가 먼저 올라와요."
   },
@@ -347,15 +347,24 @@
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/Dhcdf6EGDR-/"
      }
+    ],
+    "2026-12-28": [
+     {
+      "meal": "중식",
+      "menu": [
+       "흑돈보쌈과 보쌈김치"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DheXkpTmO2o/"
+     }
     ]
    },
-   "updated": "2026-12-28T07:48:37+09:00",
+   "updated": "2026-12-28T13:38:07+09:00",
    "got": [
     "아침",
     "인스타"
    ],
    "notice": {
-    "2026-12-19": "https://www.instagram.com/p/DhFqIUlkuMQ/",
     "2026-12-20": "https://www.instagram.com/p/DhIKDu6mLMC/",
     "2026-12-21": "https://www.instagram.com/p/DhKvaseGNUO/",
     "2026-12-22": "https://www.instagram.com/p/DhNTe18mFlz/",
@@ -462,7 +471,7 @@
      }
     ]
    },
-   "updated": "2026-12-28T07:48:37+09:00"
+   "updated": "2026-12-28T13:38:07+09:00"
   }
  }
 }
