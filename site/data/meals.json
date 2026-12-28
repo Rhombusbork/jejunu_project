@@ -222,14 +222,6 @@
    "days": {
     "2026-12-19": [
      {
-      "meal": "중식",
-      "menu": [
-       "쫄우동과 참치김치 주먹밥"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DhHNPqQgkNZ/"
-     },
-     {
       "meal": "석식",
       "menu": [
        "연어덮밥+야끼만두"
@@ -356,10 +348,18 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DheXkpTmO2o/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "양념치킨과 수제감자 그라탕"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/DhfGennj4r6/"
      }
     ]
    },
-   "updated": "2026-12-28T17:52:44+09:00",
+   "updated": "2026-12-28T19:17:02+09:00",
    "got": [
     "아침",
     "인스타"
