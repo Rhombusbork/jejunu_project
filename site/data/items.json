@@ -1,69 +1,66 @@
 {
  "_note": "collector/collect.py 가 만든 실제 수집 데이터. 제목·날짜·링크만 저장한다. 원문은 링크에서.",
- "generated_at": "2026-12-28T13:38:07+09:00",
+ "generated_at": "2026-12-28T17:52:44+09:00",
  "collector": "pc",
- "school_at": "2026-12-28T13:38:07+09:00",
+ "school_at": "2026-12-28T17:52:44+09:00",
  "sources": {
   "jnu": {
    "name": "본부 공지사항",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 67
   },
   "dormitory": {
    "name": "학생생활관",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 33
   },
   "intl": {
    "name": "국제교류",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 35
   },
   "clip": {
    "name": "진로취업 clip",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 20
   },
   "dept": {
    "name": "학과 게시판",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
-   "count": 560,
-   "skipped": {
-    "사회과학대학": "ChunkedEncodingError: ('Connection broken: IncompleteRead(2042 bytes read, 8198 more expected)', IncompleteRead(2042 byt"
-   }
+   "count": 580
   },
   "jedaero": {
    "name": "제대로 산학1번지",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 8
   },
   "library": {
    "name": "중앙도서관",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 20
   },
   "jiles": {
    "name": "제주평생교육장학진흥원",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 3
   },
   "wevity": {
    "name": "위비티 공모전·대외활동",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 15
   },
   "youth": {
    "name": "제주청년센터",
-   "updated": "2026-12-28T13:38:07+09:00",
+   "updated": "2026-12-28T17:52:44+09:00",
    "ok": true,
    "count": 12
   }
@@ -171,6 +168,188 @@
   "https://vetmed.jejunu.ac.kr/vetmedmain/community/notice.htm"
  ],
  "items": [
+  {
+   "id": "jnu:284978",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2027년 표준 현장실습 참여기관(기업) 모집 안내(사전조사)",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284978",
+   "date": "2026-12-28",
+   "dept": "현장실습지원센터",
+   "dept_board": null,
+   "deadline": "2027-04-26",
+   "deadline_src": "body",
+   "attachments": [
+    {
+     "name": "현장실습 참여기관 모집 안내문.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284978&no=1"
+    },
+    {
+     "name": "(붙임1)+2027년+대학생+첫경력+프로젝트+기본계획.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284978&no=2"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00",
+   "pinned": true,
+   "deadline_ev": "…/forms.gle/AQBukBaNz9wgWfhD9 ) 7. 신청 기간 : 1 차 2027.1. 6.( 수 ) 까지 8. 문의 : 현장…"
+  },
+  {
+   "id": "jnu:284973",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "[기간연장] 「JOY STARTUP BASE: EXPANSION JEJU & SHANGHAI」 지역 전략산업 창업 아이디어 공모",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284973",
+   "date": "2026-12-28",
+   "dept": "제주특별자치도 JOY 공유대학 사업단",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "별첨 1. JOY공유대학포스터.jpg",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284973&no=1"
+    },
+    {
+     "name": "별첨 2. 창업아이디어 제안서 및 신청서.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284973&no=2"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
+  {
+   "id": "jnu:284970",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2026학년도 불법촬영카메라 불시점검(2차) 결과 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284970",
+   "date": "2026-12-28",
+   "dept": "인권센터",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
+  {
+   "id": "intl:284988",
+   "source": "intl",
+   "source_name": "국제교류",
+   "category": null,
+   "title": "2026학년도 제8회 모의토익 실시(1/8,금) 안내",
+   "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=view&seq=284988",
+   "date": "2026-12-28",
+   "dept": "관리자",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2026_제8회 모의토익 시험 안내(수정).hwp",
+     "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=download&seq=284988&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
+  {
+   "id": "intl:284977",
+   "source": "intl",
+   "source_name": "국제교류",
+   "category": null,
+   "title": "[TOPIK]2027년도 제111회, 제112회 한국어능력시험(TOPIK) 단체접수 실시 안내",
+   "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=view&seq=284977",
+   "date": "2026-12-28",
+   "dept": "관리자",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "제111_ 112회 한국어능력시험(TOPIK) 단체접수 신청 안내(국문).png",
+     "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=download&seq=284977&no=1"
+    },
+    {
+     "name": "제111_ 112회 한국어능력시험(TOPIK) 단체접수 신청 안내(영문).png",
+     "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=download&seq=284977&no=2"
+    },
+    {
+     "name": "제111_ 112회 한국어능력시험(TOPIK) 단체접수 신청 안내(중문).png",
+     "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=download&seq=284977&no=3"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
+  {
+   "id": "wevity:113123",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": "기타",
+   "title": "2027년 당진소년문화의집 청소년운영위원회 꿈아리 신규위원 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113123",
+   "date": "2026-12-28",
+   "dept": "당진청소년문화의집",
+   "dept_board": null,
+   "deadline": "2027-01-31",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
+  {
+   "id": "wevity:113122",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": "대외활동/서포터즈",
+   "title": "세이브더칠드런 경인지역본부 인천/경기지역 아동권리옹호 서포터즈 활동 영세이버 18기 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113122",
+   "date": "2026-12-28",
+   "dept": "세이브더칠드런코리아 경인지역본부",
+   "dept_board": null,
+   "deadline": "2027-02-09",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
+  {
+   "id": "wevity:113120",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": "대외활동/서포터즈",
+   "title": "[레디네스트] 간호대학생·간호사 대상 온라인 임상 시뮬레이션 ReadySim 서포터즈 1기 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113120",
+   "date": "2026-12-28",
+   "dept": "주식회사 레디네스트",
+   "dept_board": null,
+   "deadline": "2027-01-03",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
+  {
+   "id": "wevity:113117",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": "대외활동/서포터즈",
+   "title": "규제합리화 청년 서포터즈 규리어스 2기 모집",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113117",
+   "date": "2026-12-28",
+   "dept": "국무조정실",
+   "dept_board": null,
+   "deadline": "2027-01-11",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-28T17:52:44+09:00"
+  },
   {
    "id": "jnu:284957",
    "source": "jnu",
@@ -685,8 +864,8 @@
    "date": "2026-12-24",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-04-03",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2-1. 2026학년도 동계방학 국가근로장학 신청서_표선우체국.hwp",
@@ -694,7 +873,8 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-24T11:48:31+09:00"
+   "first_seen": "2026-12-24T11:48:31+09:00",
+   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
   },
   {
    "id": "jnu:284890",
@@ -959,12 +1139,13 @@
    "date": "2026-12-23",
    "dept": "제주대학교 앵커사업단(프로젝트교육팀)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-20",
+   "deadline_src": "body",
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-23T14:18:06+09:00",
-   "pinned": true
+   "pinned": true,
+   "deadline_ev": "…정 가산점 ▪️ 총상금 300만원 시상! 📢 모집 안내 ▪️ 모집대상: 제주대학교 재학생 40명 내외 ▪️ 운영기간: 2027…"
   },
   {
    "id": "jnu:284829",
@@ -1035,11 +1216,12 @@
    "date": "2026-12-23",
    "dept": "제주대학교 앵커사업단(프로젝트교육팀)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-20",
+   "deadline_src": "body",
    "attachments": [],
    "also_posted": [],
-   "first_seen": "2026-12-23T14:18:06+09:00"
+   "first_seen": "2026-12-23T14:18:06+09:00",
+   "deadline_ev": "…정 가산점 ▪️ 총상금 300만원 시상! 📢 모집 안내 ▪️ 모집대상: 제주대학교 재학생 40명 내외 ▪️ 운영기간: 2027…"
   },
   {
    "id": "dept:gsi:284827",
@@ -1124,8 +1306,8 @@
    "date": "2026-12-22",
    "dept": "학생복지과(학생)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-03",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "포스터_EY한영-JA Growth to Professional 2027.jpg",
@@ -1137,32 +1319,8 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00"
-  },
-  {
-   "id": "jnu:284818",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "일반",
-   "title": "「JOY STARTUP BASE: EXPANSION JEJU & SHANGHAI」 지역 전략산업 창업 아이디어 공모",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284818",
-   "date": "2026-12-22",
-   "dept": "제주특별자치도 JOY 공유대학 예비사업단",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "별첨 1. JOY공유대학포스터_축소.jpg",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284818&no=1"
-    },
-    {
-     "name": "별첨 2. 창업아이디어 제안서 및 신청서.hwpx",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284818&no=2"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00"
+   "first_seen": "2026-12-22T20:49:17+09:00",
+   "deadline_ev": "…essional’을 개최합니다. * 선발전형 - 서류 접수 : 2026년 12월 21일(월) - 2027년 1월 3일(일)…"
   },
   {
    "id": "jnu:284801",
@@ -1174,8 +1332,8 @@
    "date": "2026-12-22",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-04-03",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2-1. 2026학년도 동계방학 국가근로장학 신청서_제주신용보증재단.hwp",
@@ -1183,7 +1341,8 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00"
+   "first_seen": "2026-12-22T20:49:17+09:00",
+   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
   },
   {
    "id": "jnu:284799",
@@ -1243,6 +1402,31 @@
     {
      "name": "(붙임) 2026-12월 생명존중 카드뉴스(PNG).png",
      "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284780&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-22T20:49:17+09:00"
+  },
+  {
+   "id": "jnu:284818",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "「JOY STARTUP BASE: EXPANSION JEJU & SHANGHAI」 지역 전략산업 창업 아이디어 공모",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284818",
+   "date": "2026-12-22",
+   "dept": "제주특별자치도 JOY 공유대학 예비사업단",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "별첨 1. JOY공유대학포스터_축소.jpg",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284818&no=1"
+    },
+    {
+     "name": "별첨 2. 창업아이디어 제안서 및 신청서.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284818&no=2"
     }
    ],
    "also_posted": [],
@@ -2789,7 +2973,7 @@
    "source": "jnu",
    "source_name": "본부 공지사항",
    "category": "장학",
-   "title": "[교외_고등교육연수원] 2026학년도 동계방학 집중근로 프로그램 참여 국가근로장학생 모집 안내",
+   "title": "[신청마감_고등교육연수원] 2026학년도 동계방학 집중근로 프로그램 참여 국가근로장학생 모집 안내",
    "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284629",
    "date": "2026-12-17",
    "dept": "학생복지과(장학)",
@@ -3281,31 +3465,6 @@
    "first_seen": "2026-12-17T07:53:44+09:00"
   },
   {
-   "id": "jnu:284486",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "학사",
-   "title": "(2026학년도 전기) 학부생 졸업신청 및 졸업업무 일정 안내",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284486",
-   "date": "2026-12-16",
-   "dept": "교육혁신과",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "졸업신청 1.png",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284486&no=1"
-    },
-    {
-     "name": "졸업신청 2.png",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284486&no=2"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-16T17:51:01+09:00"
-  },
-  {
    "id": "intl:284561",
    "source": "intl",
    "source_name": "국제교류",
@@ -3368,6 +3527,31 @@
    "deadline": null,
    "deadline_src": null,
    "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-16T17:51:01+09:00"
+  },
+  {
+   "id": "jnu:284486",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "학사",
+   "title": "(2026학년도 전기) 학부생 졸업신청 및 졸업업무 일정 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284486",
+   "date": "2026-12-16",
+   "dept": "교육혁신과",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "졸업신청 1.png",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284486&no=1"
+    },
+    {
+     "name": "졸업신청 2.png",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284486&no=2"
+    }
+   ],
    "also_posted": [],
    "first_seen": "2026-12-16T17:51:01+09:00"
   },
@@ -10611,6 +10795,35 @@
    "first_seen": "2026-11-21T09:00:00+09:00"
   },
   {
+   "id": "dept:fineart:283455",
+   "source": "dept",
+   "source_name": "학과 게시판",
+   "category": null,
+   "title": "[프로그램] 2027학년도 제1학기 해외파견 교류수학 프로그램 10차 안내(조기마감)",
+   "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=view&seq=283455",
+   "date": "2026-11-19",
+   "dept": "미술학과담당자",
+   "dept_board": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm",
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "[붙임1] 2027-1학기 해외파견 교류수학 프로그램 10차 선발 공고.pdf",
+     "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=download&seq=283455&no=1"
+    },
+    {
+     "name": "2027-1학기 교류수학 선발 대학 세부정보(10차 조기마감).xlsx",
+     "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=download&seq=283455&no=2"
+    },
+    {
+     "name": "[붙임3] (서식) 2027-1학기 해외파견 교류수학 프로그램 10차 지원서.hwp",
+     "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=download&seq=283455&no=3"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-11-21T09:00:00+09:00"
+  },
+  {
    "id": "intl:283466",
    "source": "intl",
    "source_name": "국제교류",
@@ -10655,35 +10868,6 @@
     {
      "name": "영사안전콜센터 홍보 리플릿.pdf",
      "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=download&seq=283464&no=1"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-11-21T09:00:00+09:00"
-  },
-  {
-   "id": "dept:fineart:283455",
-   "source": "dept",
-   "source_name": "학과 게시판",
-   "category": null,
-   "title": "[프로그램] 2027학년도 제1학기 해외파견 교류수학 프로그램 10차 안내(조기마감)",
-   "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=view&seq=283455",
-   "date": "2026-11-19",
-   "dept": "미술학과담당자",
-   "dept_board": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "[붙임1] 2027-1학기 해외파견 교류수학 프로그램 10차 선발 공고.pdf",
-     "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=download&seq=283455&no=1"
-    },
-    {
-     "name": "2027-1학기 교류수학 선발 대학 세부정보(10차 조기마감).xlsx",
-     "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=download&seq=283455&no=2"
-    },
-    {
-     "name": "[붙임3] (서식) 2027-1학기 해외파견 교류수학 프로그램 10차 지원서.hwp",
-     "url": "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm?act=download&seq=283455&no=3"
     }
    ],
    "also_posted": [],
