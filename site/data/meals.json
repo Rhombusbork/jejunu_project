@@ -220,16 +220,6 @@
    "link_lunch": "https://chefskiss.co.kr/foodcourt",
    "link_note": "아침(천원의 아침밥)은 업체 사이트, 점심·저녁은 그날 업체 인스타그램에 올라와요.",
    "days": {
-    "2026-12-19": [
-     {
-      "meal": "석식",
-      "menu": [
-       "연어덮밥+야끼만두"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DhH5S2wmMqL/"
-     }
-    ],
     "2026-12-20": [
      {
       "meal": "중식",
@@ -359,7 +349,7 @@
      }
     ]
    },
-   "updated": "2026-12-28T19:17:02+09:00",
+   "updated": "2026-12-28T21:58:13+09:00",
    "got": [
     "아침",
     "인스타"
@@ -372,7 +362,8 @@
     "2026-12-24": "https://www.instagram.com/p/DhSGaAAAqmI/",
     "2026-12-26": "https://www.instagram.com/p/DhVA9CoGHSN/",
     "2026-12-27": "https://www.instagram.com/p/DhaJONrmAP8/",
-    "2026-12-28": "https://www.instagram.com/p/DhdBQX6mL8d/"
+    "2026-12-28": "https://www.instagram.com/p/DhdBQX6mL8d/",
+    "2026-12-29": "https://www.instagram.com/p/DhfRMHqGJu3/"
    }
   },
   "sara": {
