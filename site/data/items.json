@@ -1,66 +1,66 @@
 {
  "_note": "collector/collect.py 가 만든 실제 수집 데이터. 제목·날짜·링크만 저장한다. 원문은 링크에서.",
- "generated_at": "2026-12-29T12:49:24+09:00",
+ "generated_at": "2026-12-29T17:55:10+09:00",
  "collector": "pc",
- "school_at": "2026-12-29T12:49:24+09:00",
+ "school_at": "2026-12-29T17:55:10+09:00",
  "sources": {
   "jnu": {
    "name": "본부 공지사항",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
-   "count": 64
+   "count": 63
   },
   "dormitory": {
    "name": "학생생활관",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "intl": {
    "name": "국제교류",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 35
   },
   "clip": {
    "name": "진로취업 clip",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 20
   },
   "dept": {
    "name": "학과 게시판",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 580
   },
   "jedaero": {
    "name": "제대로 산학1번지",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 8
   },
   "library": {
    "name": "중앙도서관",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 20
   },
   "jiles": {
    "name": "제주평생교육장학진흥원",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 3
   },
   "wevity": {
    "name": "위비티 공모전·대외활동",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 15
   },
   "youth": {
    "name": "제주청년센터",
-   "updated": "2026-12-29T12:49:24+09:00",
+   "updated": "2026-12-29T17:55:10+09:00",
    "ok": true,
    "count": 12
   }
@@ -168,6 +168,328 @@
   "https://vetmed.jejunu.ac.kr/vetmedmain/community/notice.htm"
  ],
  "items": [
+  {
+   "id": "jnu:285040",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "수업",
+   "title": "2027학년도 1학기 부산외국어대학교 교류수학 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285040",
+   "date": "2026-12-29",
+   "dept": "교육혁신과",
+   "dept_board": null,
+   "deadline": "2027-02-04",
+   "deadline_src": "body",
+   "attachments": [
+    {
+     "name": "타 대학 수학신청원 및 취소원 서식.hwp",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285040&no=1"
+    },
+    {
+     "name": "[붙임1] 2027학년도 1학기 수학 안내문(타대용).hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285040&no=2"
+    },
+    {
+     "name": "부산외국어대학교 수학추천자 양식.xlsx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285040&no=3"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "2027학년도 1학기 부산외국어대학교 교류수학 안내 1. 신청자격 : 1학기 이상 이수 한 성적의 평점평균이 2.4 이상…"
+  },
+  {
+   "id": "jnu:285034",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2027년 제1회 국가공무원(전문경력관 나군-노무) 경력경쟁채용시험 공고",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285034",
+   "date": "2026-12-29",
+   "dept": "총무과",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "★2027년 제1회 국가공무원 경력경쟁채용시험 공고문(전문경력관 나군-노무).hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285034&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
+  {
+   "id": "jnu:285031",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "수업",
+   "title": "2027학년도 1학기 전남대학교 교류수학 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285031",
+   "date": "2026-12-29",
+   "dept": "교육혁신과",
+   "dept_board": null,
+   "deadline": "2027-02-04",
+   "deadline_src": "body",
+   "attachments": [
+    {
+     "name": "타 대학 수학신청원 및 취소원 서식.hwp",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285031&no=1"
+    },
+    {
+     "name": "(붙임1) 2027학년도 1학기 전남대학교 교류수학 안내.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285031&no=2"
+    },
+    {
+     "name": "(붙임2) 2027학년도 1학기 전남대학교 교류수학 추천대상자 명단 서식(OO대).xls",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285031&no=3"
+    },
+    {
+     "name": "(붙임3) 2027학년도 1학기 국가거점국립대학교 학사교류학생 장학금 지원.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285031&no=4"
+    },
+    {
+     "name": "(붙임4) 전남대학교 포털 회원가입 및 수강신청 관련 안내 매뉴얼(PDF).zip",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285031&no=5"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "2027학년도 1학기 전남대학교 교류수학 안내 1. 신청자격 : 1학기 이상 이수 한 성적의 평점평균이 2.4 이상…"
+  },
+  {
+   "id": "jnu:285030",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "수업",
+   "title": "2027학년도 1학기 강원대학교(춘천/삼척캠퍼스) 교류수학 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285030",
+   "date": "2026-12-29",
+   "dept": "교육혁신과",
+   "dept_board": null,
+   "deadline": "2027-02-04",
+   "deadline_src": "body",
+   "attachments": [
+    {
+     "name": "타 대학 수학신청원 및 취소원 서식.hwp",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285030&no=1"
+    },
+    {
+     "name": "1. 2027학년도 1학기 강원대학교 교류 수학 안내문.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285030&no=2"
+    },
+    {
+     "name": "2.(국가거점국립대학교)2027학년도 1학기 강원대학교(춘천) 수학 추천서식(000대학교).xls",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285030&no=3"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "…년도 1학기 강원대학교(춘천/삼척캠퍼스) 교류수학 안내 1. 신청자격 : 1학기 이상 이수 한 성적의 평점평균이 2.4 이상…"
+  },
+  {
+   "id": "jnu:285029",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2027학년도 직장어린이집 신입원아 모집 공고",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285029",
+   "date": "2026-12-29",
+   "dept": "직장어린이집",
+   "dept_board": null,
+   "deadline": "2027-01-22",
+   "deadline_src": "body",
+   "attachments": [
+    {
+     "name": "2027학년도 제주대학교 직장어린이집 신입원아 모집 요강.hwp",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285029&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "…에 따라 학급 개설 및 실제 선발인원은 조정될 수 있음. 모집일정 ※ 문의: 제주대학교 직장어린이집(064-751-2228)…"
+  },
+  {
+   "id": "jnu:285027",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2027 학생생활관 입주학생(학부신입생, 신규편입생, 국내교류학생) 모집 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285027",
+   "date": "2026-12-29",
+   "dept": "학생생활관",
+   "dept_board": null,
+   "deadline": "2027-04-20",
+   "deadline_src": "body",
+   "attachments": [
+    {
+     "name": "2027학년도 입주학생(학부신입생_ 신규편입생_ 국내교류학생) 모집 안내(문).pdf",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285027&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "…저는 크롬이나 엣지를 활용해 주세요 . 그 외 브라우저에서는 신청이 안될 수 있습니다 . 4.2027학년도 하기방학, 동기방학…"
+  },
+  {
+   "id": "jnu:285013",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "(건강증진센터)2026학년도 2학기 국가근로 장학생 모집 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285013",
+   "date": "2026-12-29",
+   "dept": "건강증진센터",
+   "dept_board": null,
+   "deadline": "2027-01-04",
+   "deadline_src": "body",
+   "attachments": [
+    {
+     "name": "국가근로장학 참여신청서(건강증진센터).hwp",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285013&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "…생을 아래와 같이 모집합니다 . 많은 지원 바랍니다 . 1. 모집기간 : `26.12.29.( 화 ) ~ 선발 시 2. 근로기간 :…"
+  },
+  {
+   "id": "jnu:285009",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "봉사",
+   "title": "2026학년도 대학생 청소년교육지원사업 조기 마감 안내",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285009",
+   "date": "2026-12-29",
+   "dept": "학생복지과(학생)",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
+  {
+   "id": "dormitory:285025",
+   "source": "dormitory",
+   "source_name": "학생생활관",
+   "category": null,
+   "title": "2026 동기방학 특별개관(계절수업기간) 퇴사 및 연장신청 안내",
+   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285025",
+   "date": "2026-12-29",
+   "dept": "학생생활관",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2026학년도 동기방학 특별개관(계절수업기간) 퇴사  및 연장신청 안내.pdf",
+     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=285025&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
+  {
+   "id": "dormitory:285019",
+   "source": "dormitory",
+   "source_name": "학생생활관",
+   "category": null,
+   "title": "Notice Regarding Additional Dormitory Applications for International Students (First Semester of the 2027 Academic Year)",
+   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285019",
+   "date": "2026-12-29",
+   "dept": "학생생활관",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2027학년도 입주학생 모집 안내(영문_국문).pdf",
+     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=285019&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
+  {
+   "id": "dormitory:285018",
+   "source": "dormitory",
+   "source_name": "학생생활관",
+   "category": null,
+   "title": "[2.5.부터 모집] 2027학년도 입주학생(학부신입생, 신규편입생, 국내교류학생) 모집 안내",
+   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285018",
+   "date": "2026-12-29",
+   "dept": "학생생활관",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2027학년도 입주학생(학부신입생_ 신규편입생_ 국내교류학생) 모집 안내(문).pdf",
+     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=285018&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
+  {
+   "id": "dormitory:285017",
+   "source": "dormitory",
+   "source_name": "학생생활관",
+   "category": null,
+   "title": "[1.4.부터 모집] 2027학년도 입주학생(학부재학생, 대학원생, 외국인) 모집 안내",
+   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285017",
+   "date": "2026-12-29",
+   "dept": "학생생활관",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2027학년도 입주학생(학부재학생_ 대학원생_ 외국인) 모집 안내(문).pdf",
+     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=285017&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
+  {
+   "id": "dept:health:285015",
+   "source": "dept",
+   "source_name": "학과 게시판",
+   "category": null,
+   "title": "[재입학]2027학년도 1학기 보건복지대학원 재입학 시행계획 알림",
+   "url": "https://health.jejunu.ac.kr/health/community/notice.htm?act=view&seq=285015",
+   "date": "2026-12-29",
+   "dept": "보건복지대학원 행정실",
+   "dept_board": "https://health.jejunu.ac.kr/health/community/notice.htm",
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2027. 1학기 재입학 시행계획.hwpx",
+     "url": "https://health.jejunu.ac.kr/health/community/notice.htm?act=download&seq=285015&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
+  {
+   "id": "wevity:113138",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": "영상/UCC/사진",
+   "title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113138",
+   "date": "2026-12-29",
+   "dept": "주식회사 맛쎈푸드",
+   "dept_board": null,
+   "deadline": "2027-02-28",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-29T17:55:10+09:00"
+  },
   {
    "id": "jnu:285004",
    "source": "jnu",
@@ -729,6 +1051,7 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-27T17:46:40+09:00",
+   "pinned": true,
    "deadline_ev": "…입주기간을 신중히 결정 하시어 신청하시기 바랍니다 . 가. 모집일정 및 신청방법 구분 일정 비고 신청 기간 ￭ 1 차 : 2026…"
   },
   {
@@ -2790,48 +3113,6 @@
    "first_seen": "2026-12-18T17:55:55+09:00"
   },
   {
-   "id": "jnu:284652",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "일반",
-   "title": "2026년 제9회 제주대학교 한시임기제공무원 경력경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284652",
-   "date": "2026-12-18",
-   "dept": "총무과",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "서류전형 합격자 공고문(2026년 9회).hwp",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284652&no=1"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-18T13:23:07+09:00"
-  },
-  {
-   "id": "jnu:284651",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "일반",
-   "title": "2026년 제22회 제주대학교 대학회계계약직(간호) 공개경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284651",
-   "date": "2026-12-18",
-   "dept": "총무과",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "2026년 제22회 대학회계계약직 공개경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고문.pdf",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284651&no=1"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-18T13:23:07+09:00"
-  },
-  {
    "id": "clip:284639",
    "source": "clip",
    "source_name": "진로취업 clip",
@@ -2909,6 +3190,48 @@
     {
      "name": "스크린샷 2026-12-18 104303.png",
      "url": "https://lifescience.jejunu.ac.kr/lifescience/index/community/notice.htm?act=download&seq=284645&no=2"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-18T13:23:07+09:00"
+  },
+  {
+   "id": "jnu:284652",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2026년 제9회 제주대학교 한시임기제공무원 경력경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284652",
+   "date": "2026-12-18",
+   "dept": "총무과",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "서류전형 합격자 공고문(2026년 9회).hwp",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284652&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-18T13:23:07+09:00"
+  },
+  {
+   "id": "jnu:284651",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2026년 제22회 제주대학교 대학회계계약직(간호) 공개경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284651",
+   "date": "2026-12-18",
+   "dept": "총무과",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2026년 제22회 대학회계계약직 공개경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고문.pdf",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284651&no=1"
     }
    ],
    "also_posted": [],
@@ -3129,6 +3452,68 @@
    "pinned": true
   },
   {
+   "id": "dormitory:284630",
+   "source": "dormitory",
+   "source_name": "학생생활관",
+   "category": null,
+   "title": "학생생활관 2호관, 3호관 리모델링 공사 완료에 따른 2027학년도 운영 알림",
+   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=284630",
+   "date": "2026-12-17",
+   "dept": "학생생활관",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "학생생활관 2호관 3호관 시설 안내.pdf",
+     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=284630&no=1"
+    },
+    {
+     "name": "2호관 안내도.pdf",
+     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=284630&no=2"
+    },
+    {
+     "name": "3호관 안내도.pdf",
+     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=284630&no=3"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-17T17:47:45+09:00"
+  },
+  {
+   "id": "dept:gsi:284618",
+   "source": "dept",
+   "source_name": "학과 게시판",
+   "category": null,
+   "title": "2026학년도 2학기 성적열람 및 이의(정정)신청 기간 안내",
+   "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=view&seq=284618",
+   "date": "2026-12-17",
+   "dept": "통역번역대학원_행정실",
+   "dept_board": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm",
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "｢붙임１｣2026. 2 성적이의(정정) 행정사항 및 신청 방법.hwpx",
+     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=1"
+    },
+    {
+     "name": "｢붙임２｣성적이의(정정)신청에 따른 사유서(담당교수).hwpx",
+     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=2"
+    },
+    {
+     "name": "｢붙임３｣성적이의(정정)신청서(학생용).hwpx",
+     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=3"
+    },
+    {
+     "name": "｢붙임４｣서약서(서식).hwpx",
+     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=4"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-17T17:47:45+09:00"
+  },
+  {
    "id": "jnu:284629",
    "source": "jnu",
    "source_name": "본부 공지사항",
@@ -3233,68 +3618,6 @@
    "first_seen": "2026-12-17T17:47:45+09:00"
   },
   {
-   "id": "dormitory:284630",
-   "source": "dormitory",
-   "source_name": "학생생활관",
-   "category": null,
-   "title": "학생생활관 2호관, 3호관 리모델링 공사 완료에 따른 2027학년도 운영 알림",
-   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=284630",
-   "date": "2026-12-17",
-   "dept": "학생생활관",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "학생생활관 2호관 3호관 시설 안내.pdf",
-     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=284630&no=1"
-    },
-    {
-     "name": "2호관 안내도.pdf",
-     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=284630&no=2"
-    },
-    {
-     "name": "3호관 안내도.pdf",
-     "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=284630&no=3"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-17T17:47:45+09:00"
-  },
-  {
-   "id": "dept:gsi:284618",
-   "source": "dept",
-   "source_name": "학과 게시판",
-   "category": null,
-   "title": "2026학년도 2학기 성적열람 및 이의(정정)신청 기간 안내",
-   "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=view&seq=284618",
-   "date": "2026-12-17",
-   "dept": "통역번역대학원_행정실",
-   "dept_board": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "｢붙임１｣2026. 2 성적이의(정정) 행정사항 및 신청 방법.hwpx",
-     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=1"
-    },
-    {
-     "name": "｢붙임２｣성적이의(정정)신청에 따른 사유서(담당교수).hwpx",
-     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=2"
-    },
-    {
-     "name": "｢붙임３｣성적이의(정정)신청서(학생용).hwpx",
-     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=3"
-    },
-    {
-     "name": "｢붙임４｣서약서(서식).hwpx",
-     "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284618&no=4"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-17T17:47:45+09:00"
-  },
-  {
    "id": "dept:gsi:284619",
    "source": "dept",
    "source_name": "학과 게시판",
@@ -3378,27 +3701,6 @@
    "pinned": true
   },
   {
-   "id": "jnu:284579",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "일반",
-   "title": "2026년 제23회 제주대학교 대학회계무기계약직(행정사무) 공개경쟁채용 공고",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284579",
-   "date": "2026-12-17",
-   "dept": "총무과",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "2026년 제23회 대학회계무기계약직(행정사무) 채용 공고문.hwpx",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284579&no=1"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-17T13:25:34+09:00"
-  },
-  {
    "id": "dept:gsi:284584",
    "source": "dept",
    "source_name": "학과 게시판",
@@ -3412,11 +3714,11 @@
    "deadline_src": null,
    "attachments": [
     {
-     "name": "2027학년도 통역번역대학원 신입생(연구과정) 모집 요강 알림.pdf",
+     "name": "2027학년도 신입생(석사과정2차)모집요강.pdf",
      "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284584&no=1"
     },
     {
-     "name": "2027학년도 통역번역대학원 신입생 2차(석사과정)모집 요강 알림.pdf",
+     "name": "2027학년도 신입생(연구과정)모집요강.pdf",
      "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=download&seq=284584&no=2"
     }
    ],
@@ -3456,6 +3758,27 @@
     {
      "name": "2026학년도 전기 졸업업무 추진 계획.hwpx",
      "url": "https://lifescience.jejunu.ac.kr/lifescience/index/community/notice.htm?act=download&seq=284566&no=1"
+    }
+   ],
+   "also_posted": [],
+   "first_seen": "2026-12-17T13:25:34+09:00"
+  },
+  {
+   "id": "jnu:284579",
+   "source": "jnu",
+   "source_name": "본부 공지사항",
+   "category": "일반",
+   "title": "2026년 제23회 제주대학교 대학회계무기계약직(행정사무) 공개경쟁채용 공고",
+   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284579",
+   "date": "2026-12-17",
+   "dept": "총무과",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [
+    {
+     "name": "2026년 제23회 대학회계무기계약직(행정사무) 채용 공고문.hwpx",
+     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284579&no=1"
     }
    ],
    "also_posted": [],
@@ -8182,22 +8505,6 @@
    "first_seen": "2026-12-01T19:58:38+09:00"
   },
   {
-   "id": "wevity:112589",
-   "source": "wevity",
-   "source_name": "위비티 공모전·대외활동",
-   "category": null,
-   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589",
-   "date": "2026-12-01",
-   "dept": "D-7 SPECIAL 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
-   "dept_board": null,
-   "deadline": "2027-01-05",
-   "deadline_src": "field",
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-01T18:42:30+09:00"
-  },
-  {
    "id": "wevity:110179",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
@@ -8208,6 +8515,22 @@
    "dept": "D-17 SPECIAL 7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
    "dept_board": null,
    "deadline": "2027-01-15",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-01T18:42:30+09:00"
+  },
+  {
+   "id": "wevity:112589",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": null,
+   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589",
+   "date": "2026-12-01",
+   "dept": "D-7 SPECIAL 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
+   "dept_board": null,
+   "deadline": "2027-01-05",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -10163,22 +10486,6 @@
    "first_seen": "2026-11-26T09:00:00+09:00"
   },
   {
-   "id": "dormitory:283557",
-   "source": "dormitory",
-   "source_name": "학생생활관",
-   "category": null,
-   "title": "[11. 27.(금) 오후 4시부터] [1호관 주차장] 태양광 패널 고압세척 실시로 인한 주차장 이용 불가 알림",
-   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=283557",
-   "date": "2026-11-23",
-   "dept": "학생생활관",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-11-25T09:00:00+09:00"
-  },
-  {
    "id": "intl:283572",
    "source": "intl",
    "source_name": "국제교류",
@@ -10237,6 +10544,22 @@
      "url": "https://lifescience.jejunu.ac.kr/lifescience/index/community/notice.htm?act=download&seq=283553&no=2"
     }
    ],
+   "also_posted": [],
+   "first_seen": "2026-11-25T09:00:00+09:00"
+  },
+  {
+   "id": "dormitory:283557",
+   "source": "dormitory",
+   "source_name": "학생생활관",
+   "category": null,
+   "title": "[11. 27.(금) 오후 4시부터] [1호관 주차장] 태양광 패널 고압세척 실시로 인한 주차장 이용 불가 알림",
+   "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=283557",
+   "date": "2026-11-23",
+   "dept": "학생생활관",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [],
    "also_posted": [],
    "first_seen": "2026-11-25T09:00:00+09:00"
   },
@@ -10492,6 +10815,38 @@
    "pinned": true
   },
   {
+   "id": "intl:283532",
+   "source": "intl",
+   "source_name": "국제교류",
+   "category": null,
+   "title": "(글로컬대학)외국인 유학생 심리클리닉 프로그램 운영 안내",
+   "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=view&seq=283532",
+   "date": "2026-11-20",
+   "dept": "관리자",
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-11-22T09:00:00+09:00"
+  },
+  {
+   "id": "dept:gsi:283498",
+   "source": "dept",
+   "source_name": "학과 게시판",
+   "category": null,
+   "title": "[채용공고] 그린서비스 2026년도 하반기 정규직 모집 안내",
+   "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=view&seq=283498",
+   "date": "2026-11-20",
+   "dept": "통역번역대학원_행정실",
+   "dept_board": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm",
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-11-22T09:00:00+09:00"
+  },
+  {
    "id": "dormitory:283525",
    "source": "dormitory",
    "source_name": "학생생활관",
@@ -10525,38 +10880,6 @@
      "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=283522&no=1"
     }
    ],
-   "also_posted": [],
-   "first_seen": "2026-11-22T09:00:00+09:00"
-  },
-  {
-   "id": "intl:283532",
-   "source": "intl",
-   "source_name": "국제교류",
-   "category": null,
-   "title": "(글로컬대학)외국인 유학생 심리클리닉 프로그램 운영 안내",
-   "url": "https://intl.jejunu.ac.kr/intl/community/notice2.htm?act=view&seq=283532",
-   "date": "2026-11-20",
-   "dept": "관리자",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-11-22T09:00:00+09:00"
-  },
-  {
-   "id": "dept:gsi:283498",
-   "source": "dept",
-   "source_name": "학과 게시판",
-   "category": null,
-   "title": "[채용공고] 그린서비스 2026년도 하반기 정규직 모집 안내",
-   "url": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=view&seq=283498",
-   "date": "2026-11-20",
-   "dept": "통역번역대학원_행정실",
-   "dept_board": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [],
    "also_posted": [],
    "first_seen": "2026-11-22T09:00:00+09:00"
   },
@@ -12604,6 +12927,38 @@
    "first_seen": "2026-11-12T09:00:00+09:00"
   },
   {
+   "id": "library:4aiaoolfqo1grxj0",
+   "source": "library",
+   "source_name": "중앙도서관",
+   "category": null,
+   "title": "2027학년도 대학수학능력시험 시행일 개관 시간 변경 안내",
+   "url": "https://lib.jejunu.ac.kr/",
+   "date": "2026-11-09",
+   "dept": null,
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-11-11T09:00:00+09:00"
+  },
+  {
+   "id": "library:cinclbb87r3czmby",
+   "source": "library",
+   "source_name": "중앙도서관",
+   "category": null,
+   "title": "추천도서와 함께하는 3·6·9 독서챌린지(조기종료)",
+   "url": "https://lib.jejunu.ac.kr/",
+   "date": "2026-11-09",
+   "dept": null,
+   "dept_board": null,
+   "deadline": null,
+   "deadline_src": null,
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-11-11T09:00:00+09:00"
+  },
+  {
    "id": "jnu:283073",
    "source": "jnu",
    "source_name": "본부 공지사항",
@@ -12633,39 +12988,6 @@
      "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=283073&no=4"
     }
    ],
-   "also_posted": [],
-   "first_seen": "2026-11-11T09:00:00+09:00",
-   "pinned": true
-  },
-  {
-   "id": "library:4aiaoolfqo1grxj0",
-   "source": "library",
-   "source_name": "중앙도서관",
-   "category": null,
-   "title": "2027학년도 대학수학능력시험 시행일 개관 시간 변경 안내",
-   "url": "https://lib.jejunu.ac.kr/",
-   "date": "2026-11-09",
-   "dept": null,
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-11-11T09:00:00+09:00"
-  },
-  {
-   "id": "library:cinclbb87r3czmby",
-   "source": "library",
-   "source_name": "중앙도서관",
-   "category": null,
-   "title": "추천도서와 함께하는 3·6·9 독서챌린지(조기종료)",
-   "url": "https://lib.jejunu.ac.kr/",
-   "date": "2026-11-09",
-   "dept": null,
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [],
    "also_posted": [],
    "first_seen": "2026-11-11T09:00:00+09:00"
   },
