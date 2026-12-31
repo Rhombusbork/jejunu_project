@@ -220,8 +220,8 @@
    "date": "2026-12-31",
    "dept": "디지털정보처_정보화기획팀",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "국가근로장학 신청서.hwpx",
@@ -229,8 +229,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-31T12:48:39+09:00",
-   "deadline_ev": "…을 모두 충족하는 학부 재학생 - 한국장학재단 국가근로장학금 신청완료자 - 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-31T12:48:39+09:00"
   },
   {
    "id": "jnu:285078",
@@ -278,7 +277,8 @@
    "also_posted": [],
    "first_seen": "2026-12-31T12:48:39+09:00",
    "deadline_ev": "…은실별사용량에따라정산하여후납 ❍ 모집구분 구분 일정 비고 입주신청 및 서류제출 2027.1. 4.(월) ~ 1.8.(금) 포털시…",
-   "apply_start": "2027-01-04"
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113178",
@@ -370,8 +370,8 @@
    "date": "2026-12-30",
    "dept": "생물학과",
    "dept_board": "https://lifescience.jejunu.ac.kr/lifescience/index/community/notice.htm",
-   "deadline": "2027-01-04",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2027학년도 입주학생(학부재학생_ 대학원생_ 외국인) 모집 안내(문).pdf",
@@ -387,8 +387,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-31T12:48:39+09:00",
-   "deadline_ev": "1. 모집 대상자 및 입주 신청 기간 - 2학년 이상 학부생, 대학원생(신입,재학), 외국인 유학생…"
+   "first_seen": "2026-12-31T12:48:39+09:00"
   },
   {
    "id": "jnu:285073",
@@ -416,8 +415,8 @@
    "date": "2026-12-30",
    "dept": "수의예과",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "국가근로장학 신청서.hwpx",
@@ -425,8 +424,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-30T19:19:24+09:00",
-   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-30T19:19:24+09:00"
   },
   {
    "id": "clip:285063",
@@ -557,8 +555,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-30T19:19:24+09:00",
-   "deadline_ev": "…학과(064-754-3930)로 문의하시기 바랍니다. 2. 원서 접수기간: 2027.01.04.(월) 09:00~2027.01…",
-   "apply_start": "2027-01-04"
+   "deadline_ev": "…학과(전화))로 문의하시기 바랍니다. 2. 원서 접수기간: 2027.01.04.(월) 09:00~2027.01…",
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113166",
@@ -655,7 +654,7 @@
    "date": "2026-12-30",
    "dept": "교육혁신과",
    "dept_board": null,
-   "deadline": "2027-02-04",
+   "deadline": "2027-01-05",
    "deadline_src": "body",
    "attachments": [
     {
@@ -677,7 +676,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-30T12:54:50+09:00",
-   "deadline_ev": "2027학년도 1학기 서울대학교 교류수학 안내 1. 신청자격 : 1학기 이상 이수 한 성적의 평점평균이 2.4 이상…"
+   "deadline_ev": "….4 이상 인 학부 학생(재학생 및 복학예정자) 2. 신청방법 : 2027. 1. 5.(화) 18:00 까지 필요서류를 갖추어 소속학과로 신청 ( 첨부파일 참조 ) 3. 제출서류 : 타대학수학신청…",
+   "deadline_v": 2
   },
   {
    "id": "dept:lifescience:285052",
@@ -762,7 +762,7 @@
    "date": "2026-12-29",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2027-04-20",
+   "deadline": "2027-01-14",
    "deadline_src": "body",
    "attachments": [
     {
@@ -772,7 +772,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-30T12:54:50+09:00",
-   "deadline_ev": "…저는 크롬이나 엣지를 활용해 주세요 . 그 외 브라우저에서는 신청이 안될 수 있습니다 . 4.2027학년도 하기방학, 동기방학…"
+   "deadline_ev": "…획 수립 후 모집 3. 모집일정 구 분 기 간 비 고 신청 및 서류제출 2027. 1. 4.(월) 09:00 ~ 1. 14.(목) 23:00 합격자 발표 2027. 1. 20.(수) 16:00 예정 생활관비…",
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113144",
@@ -800,8 +802,8 @@
    "date": "2026-12-29",
    "dept": "교육혁신과",
    "dept_board": null,
-   "deadline": "2027-02-04",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "타 대학 수학신청원 및 취소원 서식.hwp",
@@ -817,8 +819,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "2027학년도 1학기 부산외국어대학교 교류수학 안내 1. 신청자격 : 1학기 이상 이수 한 성적의 평점평균이 2.4 이상…"
+   "first_seen": "2026-12-29T17:55:10+09:00"
   },
   {
    "id": "jnu:285034",
@@ -851,7 +852,7 @@
    "date": "2026-12-29",
    "dept": "교육혁신과",
    "dept_board": null,
-   "deadline": "2027-02-04",
+   "deadline": "2027-01-06",
    "deadline_src": "body",
    "attachments": [
     {
@@ -877,7 +878,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "2027학년도 1학기 전남대학교 교류수학 안내 1. 신청자격 : 1학기 이상 이수 한 성적의 평점평균이 2.4 이상…"
+   "deadline_ev": "….4 이상 인 학부 학생(재학생 및 복학예정자) 2. 신청방법 : 2027. 1. 6.(수) 18:00 까지 필요서류를 갖추어 소속학과로 신청 ( 첨부파일 참조 ) 3. 제출서류 : 타대학수학신청…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:285030",
@@ -889,7 +891,7 @@
    "date": "2026-12-29",
    "dept": "교육혁신과",
    "dept_board": null,
-   "deadline": "2027-02-04",
+   "deadline": "2027-01-21",
    "deadline_src": "body",
    "attachments": [
     {
@@ -907,7 +909,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "…년도 1학기 강원대학교(춘천/삼척캠퍼스) 교류수학 안내 1. 신청자격 : 1학기 이상 이수 한 성적의 평점평균이 2.4 이상…"
+   "deadline_ev": "….4 이상 인 학부 학생(재학생 및 복학예정자) 2. 신청방법 : 2027. 1. 21.(목) 18:00 까지 필요서류를 갖추어 소속학과로 신청 ( 첨부파일 참조 ) 3. 제출서류 : 타대학수학신…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:285029",
@@ -919,7 +922,7 @@
    "date": "2026-12-29",
    "dept": "직장어린이집",
    "dept_board": null,
-   "deadline": "2027-01-22",
+   "deadline": "2027-01-11",
    "deadline_src": "body",
    "attachments": [
     {
@@ -929,7 +932,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "…에 따라 학급 개설 및 실제 선발인원은 조정될 수 있음. 모집일정 ※ 문의: 제주대학교 직장어린이집(064-751-2228)…"
+   "deadline_ev": "….(화) ~ 2027. 1. 11.(월) 원서교부 및 신청 2026. 12. 29.(화) ~ 2027. 1. 11.(월) 09:00 ~ 18:00 신청방법 제주대학교 직장어린이집 방문 신청 제출…",
+   "apply_start": "2026-12-29",
+   "deadline_v": 2
   },
   {
    "id": "jnu:285027",
@@ -941,7 +946,7 @@
    "date": "2026-12-29",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2027-04-20",
+   "deadline": "2027-02-15",
    "deadline_src": "body",
    "attachments": [
     {
@@ -951,7 +956,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "…저는 크롬이나 엣지를 활용해 주세요 . 그 외 브라우저에서는 신청이 안될 수 있습니다 . 4.2027학년도 하기방학, 동기방학…"
+   "deadline_ev": "…획 수립 후 모집 3. 모집일정 구 분 기 간 비 고 신청 및 서류제출 2027. 2. 5.(금) 13:00 ~ 2. 15.(월) 14:00 정시 합격자발표: 2. 5. 10:00 2. 6. ~ 2. 9.…",
+   "apply_start": "2027-02-05",
+   "deadline_v": 2
   },
   {
    "id": "jnu:285013",
@@ -963,8 +970,8 @@
    "date": "2026-12-29",
    "dept": "건강증진센터",
    "dept_board": null,
-   "deadline": "2027-01-04",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "국가근로장학 참여신청서(건강증진센터).hwp",
@@ -972,8 +979,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "…생을 아래와 같이 모집합니다 . 많은 지원 바랍니다 . 1. 모집기간 : `26.12.29.( 화 ) ~ 선발 시 2. 근로기간 :…"
+   "first_seen": "2026-12-29T17:55:10+09:00"
   },
   {
    "id": "jnu:285009",
@@ -1001,8 +1007,8 @@
    "date": "2026-12-29",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2026-12-30",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2026학년도 동기방학 특별개관(계절수업기간) 퇴사  및 연장신청 안내.pdf",
@@ -1010,8 +1016,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "…사 기한 ( 지연퇴실 불가 !) 구분 퇴사 기한 입주기간 연장신청 기한 입주기간 [ 계속 1] 신청자 2026.12.31.( 목 )…"
+   "first_seen": "2026-12-29T17:55:10+09:00"
   },
   {
    "id": "dormitory:285019",
@@ -1044,7 +1049,7 @@
    "date": "2026-12-29",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2027-04-20",
+   "deadline": "2027-02-15",
    "deadline_src": "body",
    "attachments": [
     {
@@ -1054,7 +1059,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "…저는 크롬이나 엣지를 활용해 주세요 . 그 외 브라우저에서는 신청이 안될 수 있습니다 . 4.2027학년도 하기방학, 동기방학…"
+   "deadline_ev": "…획 수립 후 모집 3. 모집일정 구 분 기 간 비 고 신청 및 서류제출 2027. 2. 5.(금) 13:00 ~ 2. 15.(월) 14:00 정시 합격자발표: 2. 5. 10:00 2. 6. ~ 2. 9.…",
+   "apply_start": "2027-02-05",
+   "deadline_v": 2
   },
   {
    "id": "dormitory:285017",
@@ -1066,7 +1073,7 @@
    "date": "2026-12-29",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2027-04-20",
+   "deadline": "2027-01-14",
    "deadline_src": "body",
    "attachments": [
     {
@@ -1076,7 +1083,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-29T17:55:10+09:00",
-   "deadline_ev": "…저는 크롬이나 엣지를 활용해 주세요 . 그 외 브라우저에서는 신청이 안될 수 있습니다 . 4.2027학년도 하기방학, 동기방학…"
+   "deadline_ev": "…획 수립 후 모집 3. 모집일정 구 분 기 간 비 고 신청 및 서류제출 2027. 1. 4.(월) 09:00 ~ 1. 14.(목) 23:00 합격자 발표 2027. 1. 20.(수) 16:00 예정 생활관비…",
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "dept:health:285015",
@@ -1171,7 +1180,7 @@
    "date": "2026-12-29",
    "dept": "대전청소년수련마을",
    "dept_board": null,
-   "deadline": "2027-01-18",
+   "deadline": "2027-01-17",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1187,7 +1196,7 @@
    "date": "2026-12-29",
    "dept": "대전과학산업진흥원, 대전청년내일재단, 한남대학교 캠퍼스혁신파크사업단",
    "dept_board": null,
-   "deadline": "2027-01-08",
+   "deadline": "2027-01-07",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1203,7 +1212,7 @@
    "date": "2026-12-29",
    "dept": "대한적십자사 혈액관리본부",
    "dept_board": null,
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-03",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1235,7 +1244,7 @@
    "date": "2026-12-29",
    "dept": "챔피온",
    "dept_board": null,
-   "deadline": "2027-01-11",
+   "deadline": "2027-01-10",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1272,8 +1281,8 @@
    "date": "2026-12-28",
    "dept": "현장실습지원센터",
    "dept_board": null,
-   "deadline": "2027-04-26",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "현장실습 참여기관 모집 안내문.hwpx",
@@ -1286,8 +1295,7 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-28T17:52:44+09:00",
-   "pinned": true,
-   "deadline_ev": "…/forms.gle/AQBukBaNz9wgWfhD9 ) 7. 신청 기간 : 1 차 2027.1. 6.( 수 ) 까지 8. 문의 : 현장…"
+   "pinned": true
   },
   {
    "id": "jnu:284973",
@@ -1406,7 +1414,7 @@
    "date": "2026-12-28",
    "dept": "세이브더칠드런코리아 경인지역본부",
    "dept_board": null,
-   "deadline": "2027-02-10",
+   "deadline": "2027-02-09",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1422,7 +1430,7 @@
    "date": "2026-12-28",
    "dept": "주식회사 레디네스트",
    "dept_board": null,
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-03",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1438,7 +1446,7 @@
    "date": "2026-12-28",
    "dept": "국무조정실",
    "dept_board": null,
-   "deadline": "2027-01-12",
+   "deadline": "2027-01-11",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1662,8 +1670,8 @@
    "date": "2026-12-27",
    "dept": "학생생활",
    "dept_board": null,
-   "deadline": "2026-12-27",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2026 동기방학 특별개관 입주학생 수시 모집 안내(문).pdf",
@@ -1676,8 +1684,7 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-27T17:46:40+09:00",
-   "pinned": true,
-   "deadline_ev": "…입주기간을 신중히 결정 하시어 신청하시기 바랍니다 . 가. 모집일정 및 신청방법 구분 일정 비고 신청 기간 ￭ 1 차 : 2026…"
+   "pinned": true
   },
   {
    "id": "wevity:113099",
@@ -1705,7 +1712,7 @@
    "date": "2026-12-27",
    "dept": "일산서구청소년수련관",
    "dept_board": null,
-   "deadline": "2027-01-18",
+   "deadline": "2027-01-17",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1721,7 +1728,7 @@
    "date": "2026-12-27",
    "dept": "주식회사 갈라랩스",
    "dept_board": null,
-   "deadline": "2027-02-01",
+   "deadline": "2027-01-31",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1792,7 +1799,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-24T18:48:55+09:00",
-   "deadline_ev": "…지원: 왕복 항공료, 체제비(월 200~220만 원), 의료지원비, 여행자보험·비자발급·예방접종비 등 접수 기한: ~ 202…"
+   "deadline_ev": "…지원: 왕복 항공료, 체제비(월 200~220만 원), 의료지원비, 여행자보험·비자발급·예방접종비 등 접수 기한: ~ 202…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284912",
@@ -1804,8 +1812,8 @@
    "date": "2026-12-24",
    "dept": "경영혁신지원실",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "(서식) 2026-2학기 국가근로장학 신청서.hwpx",
@@ -1813,8 +1821,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-24T18:48:55+09:00",
-   "deadline_ev": "…. 지원자격: '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-24T18:48:55+09:00"
   },
   {
    "id": "jnu:284910",
@@ -1826,13 +1833,11 @@
    "date": "2026-12-24",
    "dept": "제주대학교 앵커사업단",
    "dept_board": null,
-   "deadline": "2027-01-21",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [],
    "also_posted": [],
-   "first_seen": "2026-12-24T18:48:55+09:00",
-   "deadline_ev": "…(우수팀 시상) 미래모빌리티 산업을 직접 경험해 보세요! 📌 모집 안내 - 교육기간: 2027.1. 18.(월) ~ 1.21.(…",
-   "apply_start": "2027-01-18"
+   "first_seen": "2026-12-24T18:48:55+09:00"
   },
   {
    "id": "dormitory:284914",
@@ -1883,7 +1888,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-24T18:48:55+09:00",
-   "deadline_ev": "…지원: 왕복 항공료, 체제비(월 200~220만 원), 의료지원비, 여행자보험·비자발급·예방접종비 등 접수 기한: ~ 202…"
+   "deadline_ev": "…지원: 왕복 항공료, 체제비(월 200~220만 원), 의료지원비, 여행자보험·비자발급·예방접종비 등 접수 기한: ~ 202…",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113088",
@@ -1895,7 +1901,7 @@
    "date": "2026-12-24",
    "dept": "독립리서치 밸류파인더, 한국투자신탁운용",
    "dept_board": null,
-   "deadline": "2027-01-15",
+   "deadline": "2027-01-14",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -1959,8 +1965,8 @@
    "date": "2026-12-24",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2-1. 2026학년도 동계방학 국가근로장학 신청서_표선우체국.hwp",
@@ -1968,8 +1974,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-24T11:48:31+09:00",
-   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-24T11:48:31+09:00"
   },
   {
    "id": "jnu:284890",
@@ -2233,13 +2238,12 @@
    "date": "2026-12-23",
    "dept": "제주대학교 앵커사업단(프로젝트교육팀)",
    "dept_board": null,
-   "deadline": "2027-01-20",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-23T14:18:06+09:00",
-   "pinned": true,
-   "deadline_ev": "…정 가산점 ▪️ 총상금 300만원 시상! 📢 모집 안내 ▪️ 모집대상: 제주대학교 재학생 40명 내외 ▪️ 운영기간: 2027…"
+   "pinned": true
   },
   {
    "id": "jnu:284829",
@@ -2310,12 +2314,11 @@
    "date": "2026-12-23",
    "dept": "제주대학교 앵커사업단(프로젝트교육팀)",
    "dept_board": null,
-   "deadline": "2027-01-20",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [],
    "also_posted": [],
-   "first_seen": "2026-12-23T14:18:06+09:00",
-   "deadline_ev": "…정 가산점 ▪️ 총상금 300만원 시상! 📢 모집 안내 ▪️ 모집대상: 제주대학교 재학생 40명 내외 ▪️ 운영기간: 2027…"
+   "first_seen": "2026-12-23T14:18:06+09:00"
   },
   {
    "id": "dept:gsi:284827",
@@ -2414,7 +2417,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-22T20:49:17+09:00",
-   "deadline_ev": "…essional’을 개최합니다. * 선발전형 - 서류 접수 : 2026년 12월 21일(월) - 2027년 1월 3일(일)…"
+   "deadline_ev": "…essional’을 개최합니다. * 선발전형 - 서류 접수 : 2026년 12월 21일(월) - 2027년 1월 3일(일)…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284801",
@@ -2426,8 +2430,8 @@
    "date": "2026-12-22",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2-1. 2026학년도 동계방학 국가근로장학 신청서_제주신용보증재단.hwp",
@@ -2435,8 +2439,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00",
-   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-22T20:49:17+09:00"
   },
   {
    "id": "jnu:284799",
@@ -2448,8 +2451,8 @@
    "date": "2026-12-22",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "1-1. 2026-2학기 국가근로장학 신청서_제주신용보증재단.hwp",
@@ -2457,8 +2460,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00",
-   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-22T20:49:17+09:00"
   },
   {
    "id": "jnu:284793",
@@ -2537,13 +2539,11 @@
    "date": "2026-12-22",
    "dept": "경영대학원 행정실",
    "dept_board": "https://jnumba.jejunu.ac.kr/jnumba/index/community/notice.htm",
-   "deadline": "2026-12-31",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [],
    "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00",
-   "deadline_ev": "…영 규정」 제19조(성적평가) ○ 성적 열람 및 이의(정정) 신청기간 - 1차 : 2026.12.29.(화) 오전 10시 ~ 202…",
-   "apply_start": "2026-12-29"
+   "first_seen": "2026-12-22T20:49:17+09:00"
   },
   {
    "id": "dept:jnumba:284782",
@@ -2624,7 +2624,7 @@
    "date": "2026-12-22",
    "dept": "한국심장재단",
    "dept_board": null,
-   "deadline": "2027-01-18",
+   "deadline": "2027-01-17",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -2650,7 +2650,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-22T12:28:34+09:00",
-   "deadline_ev": "…! 💻 학교에 오지 않아도, 비대면 상담 가능! 📌 개인상담 신청 안내 - 신청기간: ~ 2027.1. 31.(일)까지 - 신청…"
+   "deadline_ev": "…! 💻 학교에 오지 않아도, 비대면 상담 가능! 📌 개인상담 신청 안내 - 신청기간: ~ 2027.1. 31.(일)까지 - 신청…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284769",
@@ -2673,7 +2674,8 @@
    "also_posted": [],
    "first_seen": "2026-12-22T12:28:34+09:00",
    "deadline_ev": "…[ 지역인재 양성을 위한 3D 모델링 CAM 가공 실습 특강 모집안내 ] ㅇ 신청 기간 : 2026.12.23.( 수 ) ~…",
-   "apply_start": "2026-12-23"
+   "apply_start": "2026-12-23",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284765",
@@ -2685,7 +2687,7 @@
    "date": "2026-12-22",
    "dept": "대학원혁신실(일반대학원_행정실)",
    "dept_board": null,
-   "deadline": "2026-12-22",
+   "deadline": "2026-12-28",
    "deadline_src": "body",
    "attachments": [
     {
@@ -2695,7 +2697,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-22T12:28:34+09:00",
-   "deadline_ev": "…겨울방학 기간 대학원혁신실 국가근로장학생을 아래와 같이 추가 모집합니다. 많은 지원 바랍니다. 1. 모집기간 : 2026.12…"
+   "deadline_ev": "…와 같이 추가 모집합니다. 많은 지원 바랍니다. 1. 모집기간 : 2026. 12. 22.(화) ~ 12. 28.(월) 18:00까지 (신청자가 너무 많을 경우 조기마감 가능) 2. 근로기간(예정…",
+   "apply_start": "2026-12-22",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284760",
@@ -2718,7 +2722,8 @@
    "also_posted": [],
    "first_seen": "2026-12-22T12:28:34+09:00",
    "deadline_ev": "…회(2027년도) 일반장학생을 선발하오니 희망학생은 기한 내 신청하시기 바랍니다. 1. 접수기간: 2027.1. 6.(수) ~…",
-   "apply_start": "2027-01-06"
+   "apply_start": "2027-01-06",
+   "deadline_v": 2
   },
   {
    "id": "intl:284763",
@@ -2828,8 +2833,8 @@
    "date": "2026-12-21",
    "dept": "김정훈",
    "dept_board": "https://bioedu.jejunu.ac.kr/bioedu/community/notice.htm",
-   "deadline": "2027-01-22",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "전국 지역인재 7급 수습직원 선발시험 변경에 따른 설명회 참여 및 홍보 협조 요청.pdf",
@@ -2853,9 +2858,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-23T09:00:00+09:00",
-   "deadline_ev": "…ngmuwon.gosi.kr)에접속하여제출할수있습니다. ○ 제출기간 : (심화) 2027.1. 18.(월) 09:00∼ 1.22.(…",
-   "apply_start": "2027-01-18"
+   "first_seen": "2026-12-23T09:00:00+09:00"
   },
   {
    "id": "dept:ce:284742",
@@ -2894,7 +2897,8 @@
    "also_posted": [],
    "first_seen": "2026-12-23T09:00:00+09:00",
    "deadline_ev": "1. 원서접수기간 : 2027.1. 4.( 월 ) 09:00~1.7.(…",
-   "apply_start": "2027-01-04"
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "dept:cms:284722",
@@ -2906,8 +2910,8 @@
    "date": "2026-12-21",
    "dept": "건강뷰티향장학과",
    "dept_board": "https://cms.jejunu.ac.kr/beauty/community/fc_notice.htm",
-   "deadline": "2027-01-04",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2027학년도 정시모집요강(20260901).pdf",
@@ -2915,8 +2919,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-23T07:41:33+09:00",
-   "deadline_ev": "1. 원서접수 및 전형일정 안내 구분 일시 비고 원서접수 2027.1.…"
+   "first_seen": "2026-12-23T07:41:33+09:00"
   },
   {
    "id": "wevity:113029",
@@ -2986,8 +2989,8 @@
    "date": "2026-12-21",
    "dept": "관리자",
    "dept_board": null,
-   "deadline": "2027-01-14",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "26년 동계_Making Speakers 홍보 포스터.jpg",
@@ -2999,9 +3002,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T18:21:29+09:00",
-   "deadline_ev": "…king Speakers(동계-어학연수 및 해외파견) 수강생 모집 안내 □ 강좌기간 : 2027.1. 4.(월) ∼ 1.14.(…",
-   "apply_start": "2027-01-04"
+   "first_seen": "2026-12-21T18:21:29+09:00"
   },
   {
    "id": "clip:284750",
@@ -3050,8 +3051,8 @@
    "date": "2026-12-21",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2026-2학기 국가근로장학 신청서_SDA삼육킨더레스트어학원.hwp",
@@ -3059,8 +3060,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T18:21:29+09:00",
-   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-21T18:21:29+09:00"
   },
   {
    "id": "jnu:284737",
@@ -3114,8 +3114,8 @@
    "date": "2026-12-21",
    "dept": "제주대학교 산학협력단",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "(서식) 2026-2학기 국가근로장학 신청서.hwp",
@@ -3123,8 +3123,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T18:21:29+09:00",
-   "deadline_ev": "…신청자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-21T18:21:29+09:00"
   },
   {
    "id": "dept:history:284753",
@@ -3166,7 +3165,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-21T18:21:29+09:00",
-   "deadline_ev": "…시기 바랍니다** -졸업신청 대상자 : 기수료자 또는 조기졸업신청자 - 졸업신청기간 : 26.12.21(월) ~ 12.30(수…"
+   "deadline_ev": "…시기 바랍니다** -졸업신청 대상자 : 기수료자 또는 조기졸업신청자 - 졸업신청기간 : 26.12.21(월) ~ 12.30(수…",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113022",
@@ -3205,7 +3205,8 @@
    "also_posted": [],
    "first_seen": "2026-12-21T12:50:19+09:00",
    "deadline_ev": "…법 : 등기우편, 국제특급(EMS)우편만 접수 가능 - 우편접수 : 2027 년 1 월 4 일(월)~2 월 3 일(수) (응모서…",
-   "apply_start": "2027-01-04"
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "library:8k6aawze0yfqruv1",
@@ -3251,7 +3252,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-21T12:50:19+09:00",
-   "deadline_ev": "…자 □ 신청 방법: [붙임 3]의 신청서 작성 후 소속학과로 제출 □ 선발 일정 ○ 학생 신청 마감일: ~ 2027.1. 8.(…"
+   "deadline_ev": "…자 □ 신청 방법: [붙임 3]의 신청서 작성 후 소속학과로 제출 □ 선발 일정 ○ 학생 신청 마감일: ~ 2027.1. 8.(…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284698",
@@ -3284,8 +3286,8 @@
    "date": "2026-12-21",
    "dept": "수의예과",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "국가근로장학 신청서.hwpx",
@@ -3293,8 +3295,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T12:50:19+09:00",
-   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-21T12:50:19+09:00"
   },
   {
    "id": "wevity:113015",
@@ -3425,7 +3426,8 @@
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-19T07:50:54+09:00",
-   "deadline_ev": "…요일정 추진 내용 일정 비고 졸업신청 ( 기수료생 , 조기졸업신청자 ) ’26.12.21.( 월 ) ~ 12.30.( 수 )…"
+   "deadline_ev": "…요일정 추진 내용 일정 비고 졸업신청 ( 기수료생 , 조기졸업신청자 ) ’26.12.21.( 월 ) ~ 12.30.( 수 )…",
+   "deadline_v": 2
   },
   {
    "id": "dept:jupiter:284660",
@@ -3448,7 +3450,8 @@
    "also_posted": [],
    "first_seen": "2026-12-19T07:50:54+09:00",
    "deadline_ev": "…자 : 전산통계학과 및 데이터사이언스학과 수료생 2. 졸업 신청기간 : 2026.12.21.(월) ~ 12.30.(수)까지 ※ 기일…",
-   "apply_start": "2026-12-21"
+   "apply_start": "2026-12-21",
+   "deadline_v": 2
   },
   {
    "id": "dept:mls:284637",
@@ -3539,7 +3542,8 @@
    "also_posted": [],
    "first_seen": "2026-12-18T19:00:13+09:00",
    "deadline_ev": "…. 가. 졸업신청 대상 : 졸업을 원하는 기수료자, 조기졸업 신청자 나. 신청기간 : 2026.12.21(월) ~12.30.(…",
-   "apply_start": "2026-12-21"
+   "apply_start": "2026-12-21",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284659",
@@ -3571,7 +3575,8 @@
    "first_seen": "2026-12-18T17:55:55+09:00",
    "pinned": true,
    "deadline_ev": "…음 □ 2027 년 1학기 국가장학금 신청 일정 - (1 차 신청 ): 2026.11.24.( 화 ) ~ 2027.1. 7.(…",
-   "apply_start": "2026-11-24"
+   "apply_start": "2026-11-24",
+   "deadline_v": 2
   },
   {
    "id": "dept:284663",
@@ -3652,7 +3657,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-18T17:55:55+09:00",
-   "deadline_ev": "<신청자가 많아 신청서 접수를 2026.12.18.17시 40분 기…"
+   "deadline_ev": "<신청자가 많아 신청서 접수를 2026.12.18.17시 40분 기…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284670",
@@ -3675,7 +3681,8 @@
    "also_posted": [],
    "first_seen": "2026-12-18T17:55:55+09:00",
    "deadline_ev": "…랍니다 . - 근로종류 : 교외근로 ( 국가근로장학생 ) - 모집기간 : 2026.12.18.( 금 )~12.23.( 수 ) * 기간…",
-   "apply_start": "2026-12-18"
+   "apply_start": "2026-12-18",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284658",
@@ -3714,7 +3721,7 @@
    "date": "2026-12-18",
    "dept": "주식회사 언니의파우치",
    "dept_board": null,
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-03",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -3762,8 +3769,8 @@
    "date": "2026-12-18",
    "dept": "대학일자리플러스센터",
    "dept_board": null,
-   "deadline": "2027-01-22",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "홍보포스터(수정).png",
@@ -3779,9 +3786,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-18T13:23:07+09:00",
-   "deadline_ev": "…ngmuwon.gosi.kr)에접속하여제출할수있습니다. ○ 제출기간 : (심화) 2027.1. 18.(월) 09:00∼ 1.22.(…",
-   "apply_start": "2027-01-18"
+   "first_seen": "2026-12-18T13:23:07+09:00"
   },
   {
    "id": "dept:gsi:284640",
@@ -3971,8 +3976,8 @@
    "date": "2026-12-17",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2026-12-21",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2026 동기방학 특별개관 입주학생 3차 추가 모집 안내(문).pdf",
@@ -3980,8 +3985,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-19T09:00:00+09:00",
-   "deadline_ev": "…기 합격자가 3차 추가 모집에 신청을 원하는 경우 입주포기 신청 후 입주포기 처리가 완료되면 신청이 가능합니다. 12.21.(…"
+   "first_seen": "2026-12-19T09:00:00+09:00"
   },
   {
    "id": "dept:lawschool:284601",
@@ -4030,8 +4034,8 @@
    "date": "2026-12-17",
    "dept": "의과대학",
    "dept_board": "https://medical.jejunu.ac.kr/medical/community/notice/schnotice.htm",
-   "deadline": "2027-03-20",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "성적이의(정정)신청서(학생용).hwpx",
@@ -4043,8 +4047,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-18T19:00:13+09:00",
-   "deadline_ev": "…인할 수 합니다. 2. 이의신청에 따른 정정사항이 있는 경우 신청서 및 증빙자료를 기한 내 제출 하여 주시기 바랍니다 . 3.…"
+   "first_seen": "2026-12-18T19:00:13+09:00"
   },
   {
    "id": "dept:ifdk:284574",
@@ -4067,7 +4070,8 @@
    "also_posted": [],
    "first_seen": "2026-12-18T05:41:23+09:00",
    "deadline_ev": "…및 신청방법을 숙지하여 기간 내 신청 바랍니다. 1. 신청기간: 2026.12.21 .(월) ~ 12.30.(수 ) 2.…",
-   "apply_start": "2026-12-21"
+   "apply_start": "2026-12-21",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284632",
@@ -4079,8 +4083,8 @@
    "date": "2026-12-17",
    "dept": "교육혁신과",
    "dept_board": null,
-   "deadline": "2026-12-31",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "서약서(서식).hwpx",
@@ -4093,9 +4097,7 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-17T17:47:45+09:00",
-   "pinned": true,
-   "deadline_ev": "…제2항(성적열람 및 이의제기) ○ 성적 열람 및 이의(정정) 신청기간 - 1차 : 2026.12.29.(화) 오전 10시 ~ 202…",
-   "apply_start": "2026-12-29"
+   "pinned": true
   },
   {
    "id": "dormitory:284630",
@@ -4482,8 +4484,8 @@
    "date": "2026-12-17",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2026-12-21",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2026 동기방학 특별개관 입주학생 3차 추가 모집 안내(문).pdf",
@@ -4491,8 +4493,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-17T13:25:34+09:00",
-   "deadline_ev": "…기 합격자가 3차 추가 모집에 신청을 원하는 경우 입주포기 신청 후 입주포기 처리가 완료되면 신청이 가능합니다. 12.21.(…"
+   "first_seen": "2026-12-17T13:25:34+09:00"
   },
   {
    "id": "youth:1332",
@@ -4562,7 +4563,8 @@
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-18T05:41:23+09:00",
-   "deadline_ev": "…각 학과 학사학위취득유예 및 학업연장 신청 ’27.1. 12.( 화 ) ~ 1.18.( 월 ) 학…"
+   "deadline_ev": "…각 학과 학사학위취득유예 및 학업연장 신청 ’27.1. 12.( 화 ) ~ 1.18.( 월 ) 학…",
+   "deadline_v": 2
   },
   {
    "id": "dept:lawschool:284422",
@@ -4926,7 +4928,7 @@
    "date": "2026-12-15",
    "dept": "JST공유대학(전북대학교)",
    "dept_board": null,
-   "deadline": "2026-12-28",
+   "deadline": "2026-12-27",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5042,7 +5044,7 @@
    "date": "2026-12-15",
    "dept": "총무과",
    "dept_board": null,
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-21",
    "deadline_src": "body",
    "attachments": [
     {
@@ -5052,8 +5054,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-15T17:48:31+09:00",
-   "deadline_ev": "…자 명단은 제주대학교 홈페이지, 나라일터에 게재 예정 7 응시원서 접수 및 제출서류 안내 □ 접수기간 : 2026.12.17.(…",
-   "apply_start": "2026-12-17"
+   "deadline_ev": "…에 게재 예정 7 응시원서 접수 및 제출서류 안내 □ 접수기간 : 2026. 12. 17.(목) ~ 12. 21.(월) 14:00 □ 접수방법 : 방문(대리접수 가능), 등기우편(퀵서비스, 택배…",
+   "apply_start": "2026-12-17",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284400",
@@ -5192,7 +5195,7 @@
    "date": "2026-12-15",
    "dept": "한국환경공단",
    "dept_board": null,
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-03",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5386,7 +5389,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-14T12:43:02+09:00",
-   "deadline_ev": "…1 명 , 역사 : 1 명 , 영어 : 1 명 ) ◦ 신청접수 1) 접수기간 : 2026.12.10.( 목 ) ～ 2026.…"
+   "deadline_ev": "…1 명 , 역사 : 1 명 , 영어 : 1 명 ) ◦ 신청접수 1) 접수기간 : 2026.12.10.( 목 ) ～ 2026.…",
+   "deadline_v": 2
   },
   {
    "id": "wevity:112262",
@@ -5478,7 +5482,7 @@
    "date": "2026-12-12",
    "dept": "부산광역시 서구청",
    "dept_board": null,
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-16",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5494,7 +5498,7 @@
    "date": "2026-12-12",
    "dept": "시립보라매청소년센터",
    "dept_board": null,
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-03",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5561,7 +5565,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-12T00:01:06+09:00",
-   "deadline_ev": "…년 이상인 재학생(진급 예정자 및 복학 예정자 포함) ❍ ( 신청 기간) 20 26.12.15.(화) 9:00~2027.1. 4.(…"
+   "deadline_ev": "…년 이상인 재학생(진급 예정자 및 복학 예정자 포함) ❍ ( 신청 기간) 20 26.12.15.(화) 9:00~2027.1. 4.(…",
+   "deadline_v": 2
   },
   {
    "id": "youth:1328",
@@ -5855,7 +5860,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-11T12:49:24+09:00",
-   "deadline_ev": "…국가근로 장학생을 아래와 같이 추가 모집합니다. 1. 모집 기간: ~ 2026.12.14.(월) 18:00 2. 선발인원:…"
+   "deadline_ev": "…국가근로 장학생을 아래와 같이 추가 모집합니다. 1. 모집 기간: ~ 2026.12.14.(월) 18:00 2. 선발인원:…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284284",
@@ -5897,7 +5903,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-11T12:49:24+09:00",
-   "deadline_ev": "…년 이상인 재학생(진급 예정자 및 복학 예정자 포함) ❍ ( 신청 기간) 20 26.12.15.(화) 9:00~2027.1. 4.(…"
+   "deadline_ev": "…년 이상인 재학생(진급 예정자 및 복학 예정자 포함) ❍ ( 신청 기간) 20 26.12.15.(화) 9:00~2027.1. 4.(…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284280",
@@ -5992,7 +5999,8 @@
    "also_posted": [],
    "first_seen": "2026-12-11T12:49:24+09:00",
    "deadline_ev": "…원생(신입생 및 재학생), 외국인유학생 구 분 기 간 비 고 신청 및 서류제출 2027.1. 4.(월) 09:00~1. 14.(…",
-   "apply_start": "2027-01-04"
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284273",
@@ -6097,7 +6105,8 @@
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-10T17:52:53+09:00",
-   "deadline_ev": "…교 미래융합대학 207호 3. 수강 신청 안내 - 모집기간: 2026.12.13.(일)까지 - 신청방법: 첨부 홍보…"
+   "deadline_ev": "…교 미래융합대학 207호 3. 수강 신청 안내 - 모집기간: 2026.12.13.(일)까지 - 신청방법: 첨부 홍보…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284240",
@@ -6123,7 +6132,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-10T17:52:53+09:00",
-   "deadline_ev": "…평가 결과를 고려하여 모집인원 내에서 선발 할 수 있음 2. 모집 및 신청 □모집기간 ○ ~ 2026.12.21.(월) 17시…"
+   "deadline_ev": "…평가 결과를 고려하여 모집인원 내에서 선발 할 수 있음 2. 모집 및 신청 □모집기간 ○ ~ 2026.12.21.(월) 17시…",
+   "deadline_v": 2
   },
   {
    "id": "wevity:112821",
@@ -6226,7 +6236,8 @@
    "also_posted": [],
    "first_seen": "2026-12-10T10:50:44+09:00",
    "deadline_ev": "…자 - 청소년 관련 봉사 및 대외활동 유경험자 ■ 모집 기간 - 2026.11.30.( 월 ) ~ 12.21.( 월 ) 2…",
-   "apply_start": "2026-11-30"
+   "apply_start": "2026-11-30",
+   "deadline_v": 2
   },
   {
    "id": "dept:gsse:284225",
@@ -6551,7 +6562,8 @@
    "also_posted": [],
    "first_seen": "2026-12-09T12:44:24+09:00",
    "deadline_ev": "…2명(전공·학년 제한 없음, 전 일정 참여 가능자 ) ○ 접수기간: 2026.12.9.(수) ~ 12.15.(화) 17:00…",
-   "apply_start": "2026-12-09"
+   "apply_start": "2026-12-09",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284167",
@@ -6642,8 +6654,8 @@
    "date": "2026-12-08",
    "dept": "실버케어복지학과",
    "dept_board": "https://cms.jejunu.ac.kr/silverwelfare/community/fc_notice.htm",
-   "deadline": "2027-02-26",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2027학년도 편입생 모집요강.pdf",
@@ -6651,8 +6663,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-10T09:00:00+09:00",
-   "deadline_ev": "…증명서 제출) 졸업(수료)예정증명서, 학위수여예정증명서 등을 제출하여 합격한 자는 2027.2. 26.(금)까지 졸업(수료)…"
+   "first_seen": "2026-12-10T09:00:00+09:00"
   },
   {
    "id": "dept:gs:284147",
@@ -6679,7 +6690,8 @@
    "also_posted": [],
    "first_seen": "2026-12-10T09:00:00+09:00",
    "deadline_ev": "…( 담당 ) 부서 비 고 원서 교부 및 접수 2026.12.10.( 목 ) ∼ 12.21.( 월 )…",
-   "apply_start": "2026-12-10"
+   "apply_start": "2026-12-10",
+   "deadline_v": 2
   },
   {
    "id": "dept:physicaledu:284138",
@@ -6843,8 +6855,8 @@
    "date": "2026-12-08",
    "dept": "인권센터",
    "dept_board": null,
-   "deadline": "2027-04-03",
-   "deadline_src": "body",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [
     {
      "name": "(서식) 2026-2학기 국가근로장학 신청서.hwp",
@@ -6852,8 +6864,7 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-08T17:41:33+09:00",
-   "deadline_ev": "…지원자격 : '26학년도 2학기 한국장학재단 국가근로장학금 신청완료자 중 학자금 지원구간 9구간 이하 및 직전학기 성적 1.…"
+   "first_seen": "2026-12-08T17:41:33+09:00"
   },
   {
    "id": "jnu:284134",
@@ -6876,7 +6887,8 @@
    "also_posted": [],
    "first_seen": "2026-12-08T17:41:33+09:00",
    "deadline_ev": "…kr/www.withedumentor.or.kr ) 7) 신청기간 : 2026.12.3.( 목 ) ~ 2026.12.28.( 월…",
-   "apply_start": "2026-12-03"
+   "apply_start": "2026-12-03",
+   "deadline_v": 2
   },
   {
    "id": "wevity:112777",
@@ -6951,7 +6963,8 @@
    "also_posted": [],
    "first_seen": "2026-12-08T12:10:45+09:00",
    "deadline_ev": "…근로시간은 내부사정에 따라 변동될 수 있습니다. 1. 모집기간: 2026.12.8.(화) ~ 12.11.(금) 18:00…",
-   "apply_start": "2026-12-08"
+   "apply_start": "2026-12-08",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284122",
@@ -7140,7 +7153,8 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-07T18:02:38+09:00",
-   "deadline_ev": "…(해당자에 한함), 학생 통장 사본, 개인정보동의서 6. 제출기한 및 제출처 : 2026.12.14.(월)까지 학과에서 학생복지…"
+   "deadline_ev": "…(해당자에 한함), 학생 통장 사본, 개인정보동의서 6. 제출기한 및 제출처 : 2026.12.14.(월)까지 학과에서 학생복지…",
+   "deadline_v": 2
   },
   {
    "id": "dormitory:284112",
@@ -9207,7 +9221,7 @@
    "date": "2026-12-01",
    "dept": "D-9 SPECIAL 2026 제1회 KIBE 융합디자인 공모전 건축/건설/인테리어, 예체능/미술/음악, 기타",
    "dept_board": null,
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -14090,8 +14104,8 @@
    "date": "2026-11-05",
    "dept": null,
    "dept_board": null,
-   "deadline": "2026-11-06",
-   "deadline_src": "title",
+   "deadline": null,
+   "deadline_src": null,
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-11-07T09:00:00+09:00"

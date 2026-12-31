@@ -1121,6 +1121,11 @@ def main():
             cap = (date.fromisoformat(it["date"]) + timedelta(days=2)).isoformat() + "T09:00:00+09:00"
             if it["first_seen"] > cap:
                 it["first_seen"] = cap
+    # 제목에서 읽은 마감은 늘 지금 규칙으로 다시 읽는다 (첫 페이지에서 밀려난 글에 예전 규칙의 값이 남지 않게, 12/31)
+    for it in all_items:
+        if it.get("deadline_src") == "title":
+            it["deadline"] = deadline_from_title(it["title"], it["date"])
+            it["deadline_src"] = "title" if it["deadline"] else None
     # 마감일이 남은 글은 오래돼도 남긴다 (jedaero 는 접수 시작일이 날짜라서)
     keep_key = lambda it: max(it["date"] or "9999", it.get("deadline") or "")
     all_items = [it for it in all_items if it.get("pinned") or keep_key(it) >= cutoff]
@@ -1235,6 +1240,7 @@ def main():
         import conditions
         prev_c = load_prev("conditions.json") or {}
         prev_ai = prev_c.get("ai") or {}
+        n_old = conditions.drop_stale(prev_c.get("auto") or {}, uniq)      # 예전 규칙이 읽은 마감 지우기 (12/31)
         auto, done, left = conditions.update(f, uniq, prev_c.get("auto"), TODAY.isoformat(), ai_done=prev_ai.keys())
         ids = {it["id"] for it in uniq}
         auto = {k: v for k, v in auto.items() if k in ids}   # 사라진 글은 뺀다
@@ -1253,6 +1259,7 @@ def main():
             a = auto.get(it["id"])
             if a and a.get("deadline") and not it.get("deadline"):
                 it["deadline"], it["deadline_src"], it["deadline_ev"] = a["deadline"], "body", a.get("deadline_ev")
+                it["deadline_v"] = a.get("v")
                 if a.get("apply_start"):
                     it["apply_start"] = a["apply_start"]
                 n_dl += 1
@@ -1262,7 +1269,7 @@ def main():
                 if x.get("apply_start"):
                     it["apply_start"] = x["apply_start"]
                 n_dl += 1
-        if n_dl:
+        if n_dl or n_old:
             for d in OUT_DIRS:
                 (d / "items.json").write_text(json.dumps(items_out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             print(f"  공고문에서 찾은 마감일 {n_dl}건")

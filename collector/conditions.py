@@ -234,7 +234,7 @@ _UNTIL = re.compile(_TIME + r"\s*까지")
 _ACT = r"(?:신청|접수|모집|제출|지원|응모|공모)"
 _KEY = re.compile(_ACT + r"(?:\s*(?:및|·|,)\s*(?:서류\s*)?" + _ACT + r")?\s*(?P<k>기간|기한|마감\s*일?|일정|일시|일자|방법)?")
 _GAP_WORDS = re.compile(r"구\s*분|일\s*시|비\s*고|내용|1\s*차|및\s*제출처|학부|대학원생?")
-_NOT_APPLY = re.compile(r"퇴사|환불|취소|포기|철회|입주기간\s*연장")
+_NOT_APPLY = re.compile(r"퇴사|환불|취소|포기|철회|입주기간\s*연장|수강\s*$")
 
 
 def _year(y):
@@ -337,6 +337,27 @@ DEADLINE_START = [None]   # deadline() 이 마지막으로 찾은 신청 시작�
 
 # ---------- collect.py 에서 부르기 ----------
 
+def drop_stale(auto, items):
+    """예전 규칙(v 가 RULE_V 와 다름)이 본문에서 읽은 마감을 지운다. 글을 다시 열지는 않는다. → 지운 글 수
+    지운 뒤에는 collect.py 가 새 규칙으로 읽은 auto 값으로 다시 채운다"""
+    for a in auto.values():
+        if a.get("deadline") and a.get("v") != RULE_V:
+            for k in ("deadline", "deadline_ev", "apply_start"):
+                a.pop(k, None)
+    n = 0
+    for it in items:
+        if it.get("deadline_src") != "body":
+            continue
+        a = auto.get(it["id"])
+        if it.get("deadline_v") == RULE_V and (a is None or a.get("deadline") == it["deadline"]):
+            continue
+        it["deadline"] = it["deadline_src"] = None
+        for k in ("deadline_ev", "deadline_v", "apply_start"):
+            it.pop(k, None)
+        n += 1
+    return n
+
+
 def needs_ai(a):
     """규칙으로 마감일이나 조건을 못 찾은 글 → AI 에게"""
     return not a.get("deadline") or len(a.get("cond") or {}) < 2
@@ -406,7 +427,7 @@ def update(f, items, prev, today, log=print, ai_done=None):
             for k, v in c.items():
                 if k not in cond:
                     cond[k], ev[k] = v, e[k]
-        auto[it["id"]] = {"title": it["title"], "cond": cond, "ev": ev, "read": read, "checked": today}
+        auto[it["id"]] = {"title": it["title"], "cond": cond, "ev": ev, "read": read, "checked": today, "v": RULE_V}
         for t in texts:
             dl, dev = deadline(t, it.get("date"), it["title"])
             if dl:

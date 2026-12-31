@@ -26,6 +26,7 @@ CASES = [
     ("(증명서 제출) 졸업예정증명서를 제출하여 합격한 자는 2027.2. 26.(금)까지 졸업(수료)증명서를 낸다", None, None),
     ("- 접수기한: 2027.1. 13.(수)까지 - 선정발표: 2027.1. 21.(목)", "2027-01-13", None),
     ("환불금 발생일(퇴사 신청 기한) 2026. 12. 29.까지", None, None),
+    ("수강신청 ○ 2027. 2. 22.(월) 10:00 ~ 2. 24.(수) 17:00 ※ 폐강강좌 공고", None, None),
     # 끝 날짜가 없거나 여러 개라 하나로 못 정하는 것
     ("모집기간 : `26.12.29.( 화 ) ~ 선발 시 2. 근로기간 : 2027. 1. 4. ~ 2. 19.", None, None),
     ("신청 기간 ￭ 1 차 : 2026. 12. 27.( 일 ) 09:00 ~ 2027. 1. 3.( 일 ) ￭ 2 차 : 2027. 1. 4.( 월 ) ~ 종료 안내 시 까지", None, None),
@@ -77,6 +78,25 @@ class Body(unittest.TestCase):
     def test_info_session(self):
         t = "○ 제출기간 : (심화) 2027.1. 18.(월) 09:00∼ 1.22.(금)"
         self.assertIsNone(conditions.deadline(t, POSTED, "지역인재 선발시험 설명회")[0])
+
+
+class Stale(unittest.TestCase):
+    """예전 규칙이 저장한 마감은 버리고, 새 규칙이 읽은 것과 본문에서 온 게 아닌 것은 둔다."""
+    def test_drop_stale(self):
+        V = conditions.RULE_V
+        dl = {"deadline": "2027-04-03", "deadline_ev": "성적 1.4/4.3", "apply_start": "2027-01-01"}
+        auto = {"a": dict(dl, cond={"year": [1]}), "b": dict(dl, v=V), "c": {"cond": {}, "v": V}}
+        body = dict(dl, deadline_src="body")
+        items = [dict(body, id="a"), dict(body, id="b", deadline_v=V), dict(body, id="c", deadline_v=V),
+                 dict(body, id="gone"), dict(body, id="kept", deadline_v=V),
+                 {"id": "t", "deadline": "2027-01-13", "deadline_src": "title"}]
+        self.assertEqual(conditions.drop_stale(auto, items), 3)
+        self.assertEqual(auto["a"], {"cond": {"year": [1]}})
+        self.assertEqual(auto["b"]["deadline"], "2027-04-03")
+        self.assertEqual([i["id"] for i in items if i["deadline"]], ["b", "kept", "t"])
+        self.assertNotIn("deadline_ev", items[0])
+        self.assertNotIn("apply_start", items[0])
+        self.assertIsNone(items[0]["deadline_src"])
 
 
 class Title(unittest.TestCase):
