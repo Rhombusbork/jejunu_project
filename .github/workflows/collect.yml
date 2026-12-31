@@ -39,10 +39,9 @@ jobs:
           print("fresh=" + ("1" if fresh else "0"))
           PY
       - run: pip install -q -r collector/requirements.txt
-        if: steps.pc.outputs.fresh != '1'
       - name: collect
         id: run
-        if: steps.pc.outputs.fresh != '1'
+        # PC 가 최근에 모았으면 열쇠가 있어야 하는 공공 API 만, 하루 한 번 (PC 에는 열쇠가 없다. 12/31)
         # 공공 API 키 (12/1). 저장소 Settings → Secrets 에만 있고 코드·데이터에는 남기지 않는다. 없으면 그 정보원만 건너뛴다
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
@@ -51,8 +50,13 @@ jobs:
           AI_QUEUE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' && 'ai_queue' || '' }}
           SKIP_SCHOOL: "1"
           COLLECTOR_BY: github
+          PC_FRESH: ${{ steps.pc.outputs.fresh }}
         run: |
           set +e
+          if [ "$PC_FRESH" = "1" ]; then
+            if [ -n "$DATA_GO_KR_KEY$YOUTHCENTER_API_KEY" ]; then python collector/collect.py --only-keyed; echo "status=$?" >> "$GITHUB_OUTPUT"; fi
+            exit 0
+          fi
           python collector/collect.py
           echo "status=$?" >> "$GITHUB_OUTPUT"
           n=$(ls ai_queue/*.txt 2>/dev/null | wc -l)
@@ -85,7 +89,6 @@ jobs:
           rm -rf site/data && cp -r "$RUNNER_TEMP/data_keep" site/data
           python collector/ai_merge.py ai_queue || echo "::warning::AI 결과 넣기 실패 (수집 데이터는 그대로)"
       - name: commit data
-        if: steps.pc.outputs.fresh != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -110,15 +113,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      # 실패하면 이슈를 하나 열어 조원 모두가 보게 한다 (이미 열려 있으면 댓글만). 다시 성공하면 닫는다.
+      # 문제가 있으면 이슈를 하나 열어 조원 모두가 보게 한다. 이미 열려 있으면 목록이 달라졌을 때만 고치고 댓글을 단다. 다 풀리면 닫는다.
+      # 문제는 이번 실행이 아니라 데이터에서 찾는다 (collector/health.py). 그래서 PC 가 모은 것, 열쇠 없음, 갑자기 줄어듦도 잡힌다 (12/31)
       - name: 이슈 열기·닫기
         run: |
+          st="${{ needs.collect.outputs.status }}"
+          errs=$(python3 collector/health.py) || errs="- 상태 검사(collector/health.py)가 돌지 못함"
+          if [ "$st" = "2" ]; then errs=$(printf '%s\n%s' "- 규칙 시험(collector/tests)이 실패해 이번에는 모으지 않음" "$errs"); fi
+          if [ -z "$errs" ] && [ "$st" != "0" ]; then errs="- 수집이 실패로 끝남 (로그 확인)"; fi
           open=$(gh issue list --state open --search "in:title $TITLE" --json number --jq '.[0].number' || true)
-          if [ "${{ needs.collect.outputs.status }}" != "0" ]; then
-            errs=$(python3 -c "import json;d=json.load(open('site/data/items.json'));print('\n'.join(f'- {k}: {v.get(\"error\")}' for k,v in d['sources'].items() if not v.get('ok')) or '- (공지 말고 학식·학사일정 쪽일 수 있음, 로그 확인)')")
-            if [ "${{ needs.collect.outputs.status }}" = "2" ]; then errs="- 규칙 시험(collector/tests)이 실패해 이번에는 모으지 않음"; fi
-            body=$(printf '실패한 곳:\n%s\n\n실패한 곳은 이전 데이터를 그대로 보여 주고 있다. 로그: %s\n\n고치는 법은 README 의 "수집기 돌리기".' "$errs" "$RUN_URL")
-            if [ -n "$open" ]; then gh issue comment "$open" --body "$body"; else gh issue create --title "$TITLE" --body "$body"; fi
+          if [ -n "$errs" ]; then
+            body=$(printf '문제가 있는 곳:\n%s\n\n이전 데이터를 그대로 보여 주고 있다. 로그: %s\n\n고치는 법은 docs/유지_안내.md.' "$errs" "$RUN_URL")
+            if [ -z "$open" ]; then gh issue create --title "$TITLE" --body "$body"
+            else
+              was=$(gh issue view "$open" --json body --jq .body | tr -d '\r' | grep '^- ' || true)
+              if [ "$was" != "$errs" ]; then gh issue edit "$open" --body "$body"; gh issue comment "$open" --body "$body"; fi
+            fi
           elif [ -n "$open" ]; then
             gh issue close "$open" --comment "다시 정상으로 수집됨: $RUN_URL"
           fi

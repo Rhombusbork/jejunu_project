@@ -24,6 +24,7 @@ MAX_ITEMS = 6            # 한 번 돌 때 새로 읽을 글 수 (요청 = 글�
 AI_FIELDS = ["income_max", "gpa_min", "year", "intl", "level", "status", "gender", "age_max", "jeju"]
 AI_MAX_CHARS = 14000     # 글 하나에서 Claude 에게 넘기는 글자 수
 MAX_FILES = 2
+MAX_TRIES = 3            # 본문을 못 받은 글을 몇 번까지 다시 열어 볼까
 MAX_BYTES = 10 * 1024 * 1024
 SOURCES = {"jnu", "dept", "dormitory", "intl", "clip"}   # 같은 학교 CMS(act=view·download)
 WANT = ["장학", "근로", "모집", "선발", "지원", "신청", "참가자", "참여자", "교류수학", "인턴", "연수"]
@@ -443,6 +444,11 @@ def json_dump(o):
     return json.dumps(o, ensure_ascii=False)
 
 
+def unread(a):
+    """본문을 못 받아 아직 안 읽은 글인가 (12/31: 전에는 읽은 것으로 적혀 다시는 열지 않았다)"""
+    return not a.get("same_as") and not a.get("read") and a.get("fails", MAX_TRIES) < MAX_TRIES
+
+
 def update(f, items, prev, today, log=print, ai_done=None):
     """prev: 이전 conditions.json 의 auto ({id: {...}}). 새 글을 MAX_ITEMS 개까지 읽어 더한 dict 를 돌려준다.
     AI_QUEUE 가 있으면 규칙으로 덜 읽힌 글을 AI 줄에 넣는다. 예전에 읽은 글도 남는 몫(MAX_ITEMS)만큼 다시 열어 넣는다.
@@ -453,9 +459,9 @@ def update(f, items, prev, today, log=print, ai_done=None):
     auto = dict(prev or {})
     by_title = {}
     for k, v in auto.items():
-        if v.get("title"):
+        if v.get("title") and v.get("read"):
             by_title[v["title"]] = k
-    todo = [it for it in items if is_target(it) and it["id"] not in auto]
+    todo = [it for it in items if is_target(it) and (it["id"] not in auto or unread(auto[it["id"]]))]
     todo.sort(key=lambda it: it.get("date") or "", reverse=True)
     done = 0
     for it in todo:
@@ -470,7 +476,11 @@ def update(f, items, prev, today, log=print, ai_done=None):
             texts.append(body_text(f.get(it["url"])))
             read.append("본문")
         except Exception as e:
-            log(f"  조건 {it['id']}: 본문 실패 {e}")
+            # 첨부만 읽으면 본문과 어긋날 수 있으니 통째로 다음에 다시. 아예 두드리지 않은 때(호스트 건너뜀)는 세지 않는다
+            log(f"  조건 {it['id']}: 본문 실패, 다음에 다시 {e}"[:160])
+            n = (auto.get(it["id"]) or {}).get("fails", 0) + ("건너뜀" not in str(e))
+            auto[it["id"]] = {"title": it["title"], "cond": {}, "ev": {}, "read": [], "fails": n, "checked": today, "v": RULE_V, "cv": COND_V}
+            continue
         for a in [a for a in it.get("attachments", []) if re.search(r"\.(pdf|hwp|hwpx)$", a["name"], re.I)][:MAX_FILES]:
             try:
                 b = f.get_bytes(a["url"], MAX_BYTES)
@@ -494,11 +504,11 @@ def update(f, items, prev, today, log=print, ai_done=None):
         log(f"  조건 {it['id']}: {cond or '못 찾음'} ({', '.join(read) or '못 읽음'})")
         if qdir and needs_ai(auto[it["id"]]) and queue_for_ai(qdir, it, texts, auto[it["id"]]):
             auto[it["id"]]["ai_q"] = today
-    left = len([it for it in todo if it["id"] not in auto])
+    left = len([it for it in todo if it["id"] not in auto or unread(auto[it["id"]])])
     # 예전에 규칙으로만 읽은 글: 남은 몫만큼 다시 열어 AI 줄에 (글마다 한 번, ai_q 로 표시)
     if qdir:
         old = [it for it in items if it["id"] in auto and not auto[it["id"]].get("same_as")
-               and not auto[it["id"]].get("ai_q") and it["id"] not in ai_done and needs_ai(auto[it["id"]])]
+               and auto[it["id"]].get("read") and not auto[it["id"]].get("ai_q") and it["id"] not in ai_done and needs_ai(auto[it["id"]])]
         old.sort(key=lambda it: it.get("date") or "", reverse=True)
         for it in old[: max(0, MAX_ITEMS - done)]:
             texts = []

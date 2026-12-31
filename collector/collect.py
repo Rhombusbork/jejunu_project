@@ -36,6 +36,7 @@ from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 
 import check
+import health
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIRS = [ROOT / "site" / "data"]
@@ -970,6 +971,41 @@ def only_chef(f):
     return 0
 
 
+def only_keyed(f):
+    """열쇠가 있는 공공 API 만 하루 한 번 모은다. PC 에는 열쇠가 없고, GitHub 는 PC 가 최근에 모았으면 통째로 건너뛰어서
+    열쇠를 넣어도 아무도 모으지 않게 되므로 따로 돈다 (12/31). 누가 언제 모았는지(generated_at·collector)는 건드리지 않는다."""
+    cfg = json.loads((ROOT / "collector" / "sources.json").read_text(encoding="utf-8"))
+    prev = load_prev("items.json")
+    if not prev:
+        return 0
+    get, rc, src = {"kmooc": collect_kmooc, "ontong": collect_ontong}, 0, prev["sources"]
+    for sid, env in health.KEYED.items():
+        key, old = os.environ.get(env, "").strip(), src.get(sid) or {}
+        if not cfg.get(sid) or not key or (old.get("ok") and not health.older(old.get("updated"), NOW, hours=health.KEY_HOURS)):
+            continue
+        name = cfg[sid]["name"]
+        try:
+            got = get[sid](f, cfg[sid], key)
+            add, why = health.count_state(len(got), old, NOW)
+            src[sid] = {"name": name, "updated": NOW_S, "ok": not why, "count": len(got), **({"error": why} if why else {}), **add}
+        except Exception as e:
+            got, rc = [], 1
+            src[sid] = dict(old, name=name, ok=False, error=f"{type(e).__name__}: {e}"[:200], updated=old.get("updated"))
+        print(f"  {sid}: {len(got)}건 {src[sid].get('error', '')}")
+        had = {it["id"]: it for it in prev["items"]}
+        for it in got:
+            if it["id"] in had:
+                it["first_seen"] = had[it["id"]].get("first_seen", it["first_seen"])
+                if sid == "ontong" and had[it["id"]].get("date"):
+                    it["date"] = had[it["id"]]["date"]
+        got, _ = check.check_items(got, deadline_from_title, NOW, fresh={it["id"] for it in got})
+        new = {it["id"] for it in got}
+        prev["items"] = sorted([it for it in prev["items"] if it["id"] not in new] + got,
+                               key=lambda x: (x["date"] or "", x["first_seen"]), reverse=True)
+        write_json("items.json", prev)
+    return rc
+
+
 def rules_ok():
     """규칙 시험(collector/tests, 1초 안쪽, 요청 없음)을 먼저 돌린다. 규칙이 깨졌으면 모으지 않고 지난 데이터를 그대로 둔다 (12/31).
     PC·GitHub·손으로 돌릴 때 모두 여기를 지나므로 부르는 쪽 스크립트가 옛것이어도 걸린다."""
@@ -985,11 +1021,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache")
     ap.add_argument("--only-chef", action="store_true", help="1호관(업체 사이트)만 다시 읽어 meals.json 의 one 만 바꾼다. 학교 사이트에는 요청하지 않음")
+    ap.add_argument("--only-keyed", action="store_true", help="열쇠가 있는 공공 API 만 하루 한 번 모은다. 학교 사이트에는 요청하지 않음")
     args = ap.parse_args()
     if args.only_chef:
         return only_chef(Fetcher(args.cache))
     if not rules_ok():
         return 2
+    if args.only_keyed:
+        return only_keyed(Fetcher(args.cache))
 
     cfg = json.loads((ROOT / "collector" / "sources.json").read_text(encoding="utf-8"))
     deps = json.loads((OUT_DIRS[0] / "departments.json").read_text(encoding="utf-8"))
@@ -1021,6 +1060,12 @@ def main():
                 cur["count"] = len(fresh[sid])
             else:
                 sources[sid] = {"name": name, "updated": NOW_S, "ok": True, "count": len(fresh[sid])}
+                if not label:        # 갑자기 확 줄었으면 '됐다'고 적지 않는다. 학과는 게시판마다 따로 본다(board_state)
+                    add, why = health.count_state(len(got), prev_src.get(sid, {}), NOW)
+                    sources[sid].update(add)
+                    if why:
+                        sources[sid].update(ok=False, error=why)
+                        failed.append(who)
             print(f"  {who}: {len(got)}건")
         except Exception as e:  # 한 곳이 실패해도 나머지는 계속
             failed.append(who)
@@ -1032,6 +1077,8 @@ def main():
                 old = prev_src.get(sid, {})
                 sources[sid] = {"name": name, "updated": old.get("updated"), "ok": False, "error": err,
                                 "count": len(fresh.get(sid, []))}
+                usual = old.get("usual") or (old.get("count") if old.get("ok") else None)
+                sources[sid].update({k: v for k, v in (("usual", usual), ("low_since", old.get("low_since"))) if v})
             print(f"  {who}: 실패 {e}", file=sys.stderr)
 
     school_sids = {b["id"] for b in cfg["boards"]} | {"dept"}
@@ -1048,13 +1095,26 @@ def main():
         if d.get("board"):
             board_name.setdefault(d["board"], d["name"])
     dept_names, boards_done = {}, set()
+    # 학과 게시판마다 마지막으로 제대로 받은 때와 글 수. 돌아가며 받는 곳은 실패해도 수집 실패로 치지 않아서,
+    # 계속 못 받는 학과를 health.py 가 여기서 찾는다 (12/31)
+    old_dept = prev_src.get("dept", {})
+    boards_at = dict(old_dept.get("boards_at") or {b: NOW_S for b in prev.get("dept_boards", [])})
+    boards_n = dict(old_dept.get("boards_n") or {})
+
+    def dept_board(b):
+        got = parse_artpq_table(f.get(b), b, "dept", "학과 게시판", dept_board=b)
+        if got and not health.dropped(len(got), boards_n.get(b)):
+            boards_at[b], boards_n[b] = NOW_S, len(got)
+        elif got and health.older(boards_at.get(b), NOW, days=health.LOW_DAYS):
+            boards_at[b], boards_n[b] = NOW_S, len(got)      # 줄어든 채 일주일이면 그 수를 새 평소로
+        return got
     for did in cfg["departments"]:
         d = next((x for x in deps if x["id"] == did), None)
         if not d or not d.get("board") or d["board"] in boards_done:
             continue
         boards_done.add(d["board"])
         dept_names[d["board"]] = d["name"]
-        run("dept", "학과 게시판", lambda d=d: parse_artpq_table(f.get(d["board"]), d["board"], "dept", "학과 게시판", dept_board=d["board"]), d["name"])
+        run("dept", "학과 게시판", lambda d=d: dept_board(d["board"]), d["name"])
     dept_soft = {}
     if SKIP_SCHOOL:
         for b in prev.get("dept_boards", []):
@@ -1066,7 +1126,7 @@ def main():
         print(f"  학과 돌아가며 받기: {len(rot)}곳 중 묶음 {slot} ({len(mine)}곳)")
         for b in mine:
             try:
-                got = parse_artpq_table(f.get(b), b, "dept", "학과 게시판", dept_board=b)
+                got = dept_board(b)
                 if not got:
                     raise RuntimeError("0건")
                 # 학과 홈페이지마다 글 번호가 따로라서 id 에 학과 주소를 넣는다 (약학·간호는 옛 id 그대로)
@@ -1087,6 +1147,9 @@ def main():
         for b in prev.get("dept_boards", []):
             if b in board_name:
                 dept_names.setdefault(b, board_name[b])
+    if "dept" in sources and not SKIP_SCHOOL:
+        sources["dept"]["boards_at"] = {b: at for b, at in sorted(boards_at.items()) if b in board_name}
+        sources["dept"]["boards_n"] = {b: n for b, n in sorted(boards_n.items()) if b in board_name}
 
     # jedaero 는 robots.txt 가 없다(404, 11/26 확인). 한 쪽 10건 중 교수·기업용이 많아 3쪽까지 본다.
     j = cfg["jedaero"]
@@ -1102,20 +1165,22 @@ def main():
     wv = cfg.get("wevity")
     if wv:
         run("wevity", wv["name"], lambda: parse_wevity(f.get(wv["url"]), wv))
-    # 공공 API (12/1). 키는 GitHub Secrets → 환경변수. 키가 없으면 건너뛴다
-    km, kkey = cfg.get("kmooc"), os.environ.get("DATA_GO_KR_KEY", "").strip()
-    if km and kkey:
-        run("kmooc", km["name"], lambda: collect_kmooc(f, km, kkey))
-    on, okey = cfg.get("ontong"), os.environ.get("YOUTHCENTER_API_KEY", "").strip()
-    if on and okey:
-        run("ontong", on["name"], lambda: collect_ontong(f, on, okey), allow_empty=True)
+    # 공공 API (12/1). 키는 GitHub Secrets → 환경변수. 키가 없으면 '열쇠 없음'으로 적는다
+    # (12/31: 전에는 말없이 건너뛰어 12/13 이사 뒤로 아무도 몰랐다). 실패로 치지는 않고 health.py 가 이슈로 알린다
+    for sid, fn in (("kmooc", collect_kmooc), ("ontong", collect_ontong)):
+        c, key = cfg.get(sid), os.environ.get(health.KEYED[sid], "").strip()
+        if c and key:
+            run(sid, c["name"], lambda fn=fn, c=c, key=key: fn(f, c, key), allow_empty=sid == "ontong")
+        elif c:
+            sources[sid] = health.no_key(sid, c["name"], prev_src.get(sid, {}), NOW)
+            print(f"  {sid}: 열쇠가 없어 건너뜀")
     # 학교 밖: 제주청년센터 (robots 허용, 11/27 확인)
     yc = cfg.get("youth")
     if yc:
         run("youth", yc["name"], lambda: drop_new_closed(parse_gnuboard(f.get(yc["url"]), yc), prev_items))
 
     # 끊겨서 실패한 학교 게시판은 마지막에 한 번 더 (12/1). 학교 CMS 는 잠깐 끊었다가 다시 받아 주는 일이 많다.
-    again = [b for b in cfg["boards"] if b["id"] in failed] if not SKIP_SCHOOL else []
+    again = [b for b in cfg["boards"] if b["id"] in failed and b["id"] not in fresh] if not SKIP_SCHOOL else []
     if again:
         print(f"  끊긴 게시판 {len(again)}곳, 90초 쉬고 한 번 더")
         time.sleep(90)
@@ -1266,6 +1331,7 @@ def main():
     write_json("meals.json", meals_out)
     # 공고문 읽어 대상 조건 뽑기 (11/29 사용자 결정: 장학·모집 글은 본문·첨부까지 연다). 실패해도 수집은 성공으로 둔다
     print("공고문 조건")
+    soft = []
     try:
         if SKIP_SCHOOL:   # 공고문도 학교 사이트라 PC 가 읽는다. 지난 결과(conditions.json)는 그대로
             raise SystemExit
@@ -1310,6 +1376,7 @@ def main():
     except SystemExit:
         print("  건너뜀")
     except Exception as e:
+        soft.append(f"공고문 조건 읽기 실패 {type(e).__name__}")
         print(f"  조건 읽기 실패 {type(e).__name__}: {e}"[:200], file=sys.stderr)
     old_bad = (load_prev("rejects.json") or {}).get("rejects")
     log = check.merge_log(old_bad, bad, {it["id"] for it in uniq}, TODAY.isoformat())
@@ -1321,7 +1388,10 @@ def main():
         write_feeds(uniq, acad_out or load_prev("academic.json"), site_cfg, deps)
     except Exception as e:
         failed.append("feeds")
+        soft.append(f"구독 파일 실패 {type(e).__name__}")
         print(f"  구독 파일 실패 {e}", file=sys.stderr)
+    write_json("health.json", {"_note": "마지막 수집에서 데이터에 안 남는 실패(collector/health.py 가 읽음). 화면에는 쓰지 않는다.",
+                               "at": NOW_S, "by": COLLECTOR_BY, "failed": soft})
     print(f"글 {len(uniq)}건, 요청 {f.count}번, 실패 {failed or '없음'}")
     return 1 if failed else 0
 
