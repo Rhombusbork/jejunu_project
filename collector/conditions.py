@@ -219,57 +219,116 @@ def extract(text):
 
 # ---------- 마감일 (12/1) ----------
 # 제목에 마감일이 없는 글이 많다(214건 중 25건만 있음). 본문·첨부의 "신청기간 … ~ 12. 5.(금)" 에서 끝 날짜를 뽑는다.
-_D = r"(?:(20\d\d)\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*일?\.?"
-_KEY = re.compile(r"(신청|접수|모집|제출|지원|응모|원서)\s*(기간|기한|마감|일정|일시|일)?\s*[:：]?")
-_DATE = re.compile(_D)
+# 12/31 다시 씀: 잘못된 마감은 없는 것보다 나쁘다. 신청 말 바로 뒤의, 모양이 확실한 날짜만 읽고 애매하면 비운다.
+#  - 읽지 않는 것: 성적(1.4/4.3, 2.4 이상), 항목 번호("4. 2027학년도"), 교육·운영·강좌 기간, 발표일, 증명서 내는 날
+#  - 범위의 끝이 날짜가 아니거나("~ 선발 시") 2차가 이어지면 하나로 못 정하니 비운다
+# 시험: collector/tests/test_deadlines.py
+RULE_V = 2               # 규칙을 바꾸면 올린다. 저장된 결과의 v 가 이보다 낮으면 믿지 않는다
+_WD = r"(?:\s*\(\s*[월화수목금토일]\s*\))?"
+_SEP = r"\s*[.\-/월]\s*"
+_DATE = re.compile(r"(?<![\d./])(?:[’'`‘]?((?:20)?\d\d)\s*[.\-/년]\s*)?(\d{1,2})" + _SEP + r"(\d{1,2})(?!\d|\s*학년|\s*[/:]\s*\d|\.\d)\s*일?\s*\.?" + _WD)
+_DAY = re.compile(r"(\d{1,2})(?!\d)\s*(?:일|\.)\s*" + _WD)     # "12.23. ~ 28.(월)" 의 28
+_TIME = r"(?:[\s,]*(?:오전|오후|낮|밤)?\s*\d{1,2}\s*(?::\s*\d\d|시(?:\s*\d{1,2}\s*분)?))?"
+_TILDE = re.compile(_TIME + r"\s*(?:부터)?\s*[~∼～〜˜–—\-]\s*")
+_UNTIL = re.compile(_TIME + r"\s*까지")
+_ACT = r"(?:신청|접수|모집|제출|지원|응모|공모)"
+_KEY = re.compile(_ACT + r"(?:\s*(?:및|·|,)\s*(?:서류\s*)?" + _ACT + r")?\s*(?P<k>기간|기한|마감\s*일?|일정|일시|일자|방법)?")
+_GAP_WORDS = re.compile(r"구\s*분|일\s*시|비\s*고|내용|1\s*차|및\s*제출처|학부|대학원생?")
+_NOT_APPLY = re.compile(r"퇴사|환불|취소|포기|철회|입주기간\s*연장")
 
 
-def _mk(y, mo, d, base):
-    from datetime import date, timedelta
-    mo, d = int(mo), int(d)
-    if not (1 <= mo <= 12 and 1 <= d <= 31):
+def _year(y):
+    return None if not y else int(y) if len(y) == 4 else 2000 + int(y)
+
+
+def _near(y, mo, d, base):
+    """연도가 없으면 base 와 가장 가까운 해"""
+    from datetime import date
+    out = []
+    for yr in ([_year(y)] if y else [base.year - 1, base.year, base.year + 1]):
+        try:
+            out.append(date(yr, int(mo), int(d)))
+        except ValueError:
+            pass
+    return min(out, key=lambda x: abs((x - base).days)) if out else None
+
+
+def _read(t, k, base):
+    """신청 말 k 뒤를 읽는다 → (시작, 끝) / None(여기엔 날짜 없음, 다음 말로) / False(날짜는 있는데 하나로 못 정함)"""
+    from datetime import timedelta
+    kind = re.sub(r"\s|일$", "", k.group("k") or "")
+    win = t[k.end(): k.end() + 160]
+    m = _DATE.search(win)
+    if not m or m.start() > 40:
         return None
-    yr = int(y) if y else base.year
-    try:
-        dl = date(yr, mo, d)
-        if not y and dl < base - timedelta(days=7):
-            dl = date(yr + 1, mo, d)
-    except ValueError:
+    gap = win[: m.start()]
+    lead = re.search(r"[~∼～〜]\s*$", gap)
+    gap = re.sub(r"\([^()\d]{0,30}\)", "", gap)      # "졸업신청 (기수료생, 조기졸업신청자) 12.21."
+    if re.search(r"[가-힣A-Za-z0-9]", _GAP_WORDS.sub("", gap)):
+        return None              # 사이에 다른 말이 끼면 그 날짜는 신청 날짜가 아닐 수 있다
+    d1 = _near(m.group(1), m.group(2), m.group(3), base)
+    if not d1:
         return None
-    return dl if base - timedelta(days=1) <= dl <= base + timedelta(days=200) else None
+    rest = win[m.end():]
+    if lead or (u := _UNTIL.match(rest)):
+        st, end, after = None, d1, rest
+    elif kind == "방법":
+        return None
+    elif (w := _TILDE.match(rest)):
+        r = rest[w.end():]
+        if (m2 := _DATE.match(r)):
+            end = _near(m2.group(1), m2.group(2), m2.group(3), d1 + timedelta(days=60))
+        elif (m2 := _DAY.match(r)):
+            end = _near(str(d1.year), d1.month, m2.group(1), d1)
+        else:
+            return False         # "~ 선발 시", "~ 종료 안내 시"
+        if not end or end < d1 or (end - d1).days > 250:
+            return False
+        st, after = d1, r[m2.end():]
+    elif kind in ("기한", "마감"):
+        st, end, after = None, d1, rest
+    else:
+        return False if kind else None        # 날짜 하나뿐: 시작인지 끝인지 모른다
+    if re.search(r"(?<!\d)2\s*차[^가-힣]{0,12}\d", after[:90]):
+        return False             # 2차 접수가 이어진다: 1차 끝을 마감이라 하면 안 된다
+    if (c := re.match(r"\s*,\s*", after)) and _DATE.match(after[c.end():]):
+        return False             # "1.29.(금), 2.1.(월), 2.2.(화)" 날짜 여러 개
+    return st, end
 
 
-def deadline(text, posted):
-    """→ (YYYY-MM-DD, 근거 조각) 또는 (None, None). posted 는 글 날짜(문자열)"""
+def mask(t):
+    """근거 조각은 공개 저장소에 올라간다: 전화번호·메일 주소는 가린다"""
+    t = re.sub(r"\(?0\d{1,2}\)?\s*[-.)]\s*\d{3,4}\s*[-.]\s*\d{4}(?:\s*[,~]\s*\d{4})*", "(전화)", t)
+    return re.sub(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", "(메일)", t)
+
+
+def deadline(text, posted, title=""):
+    """→ (YYYY-MM-DD, 근거 조각), 못 찾으면 (None, None), 있는데 하나로 못 정하면 (None, ""). posted 는 글 날짜(문자열)"""
     from datetime import date, timedelta
     try:
         base = date.fromisoformat(posted) if posted else date.today()
     except ValueError:
         base = date.today()
-    t = norm(text)
-    for k in _KEY.finditer(t):
-        win = t[k.end(): k.end() + 70].split("\n")[0] if "기간" in k.group(0) or "마감" in k.group(0) or "기한" in k.group(0) \
-            else t[k.end(): k.end() + 40].split("\n")[0]
-        ds = list(_DATE.finditer(win))
-        if not ds:
-            continue
-        # 범위(~)면 물결 뒤 날짜, 아니면 마지막 날짜. 물결 뒤 날짜에 연도·월이 빠지는 "11.24.~ 5." 꼴은 드물어 무시
-        tail = win.find("~") if "~" in win else win.find("∼")
-        cand = [m for m in ds if tail >= 0 and m.start() > tail] or ds[-1:]
-        m = cand[0]
-        dl = _mk(m.group(1), m.group(2), m.group(3), base)
-        if dl:
-            # 신청 시작일 (12/1): "기간 12.2.~12.8." 처럼 물결 앞 날짜가 있으면. 화면에 '12/2~12/8'
-            st = None
-            before = [x for x in ds if tail >= 0 and x.start() < tail]
-            if before:
-                b0 = before[-1]
-                sd = _mk(b0.group(1), b0.group(2), b0.group(3), dl - timedelta(days=100))  # 시작일은 게시일보다 앞설 수 있다
-                if sd and sd <= dl and (dl - sd).days <= 120:
-                    st = sd.isoformat()
-            DEADLINE_START[0] = st
-            return dl.isoformat(), snip(t, k)
+    t = re.sub(r"\s+", " ", text.replace("\xa0", " "))
+    t = re.sub(r"(?<!\d)20 (\d\d)(?=\s*[.년])", r"20\1", t)     # "20 26.12.15" 로 갈라진 연도
     DEADLINE_START[0] = None
+    for k in _KEY.finditer(t):
+        if _NOT_APPLY.search(t[max(0, k.start() - 14): k.start()]):
+            continue
+        if "설명회" in title and k.group(0).startswith("제출"):
+            continue             # 설명회 글의 '제출기간'은 시험 서류 기간
+        r = _read(t, k, base)
+        if r is None:
+            continue
+        if r is False:
+            return None, ""
+        st, end = r
+        if not base - timedelta(days=1) <= end <= base + timedelta(days=200):
+            continue
+        if st and (end - st).days <= 120:
+            DEADLINE_START[0] = st.isoformat()
+        a, b = max(0, k.start() - 30), k.end() + 75        # 끝 날짜까지 보이게
+        return end.isoformat(), ("…" if a else "") + mask(t[a:b].strip()) + ("…" if b < len(t) else "")
     return None, None
 
 
@@ -349,11 +408,13 @@ def update(f, items, prev, today, log=print, ai_done=None):
                     cond[k], ev[k] = v, e[k]
         auto[it["id"]] = {"title": it["title"], "cond": cond, "ev": ev, "read": read, "checked": today}
         for t in texts:
-            dl, dev = deadline(t, it.get("date"))
+            dl, dev = deadline(t, it.get("date"), it["title"])
             if dl:
                 auto[it["id"]]["deadline"], auto[it["id"]]["deadline_ev"] = dl, dev
                 if DEADLINE_START[0]:
                     auto[it["id"]]["apply_start"] = DEADLINE_START[0]
+                break
+            if dev == "":        # 본문에서 하나로 못 정했으면 첨부의 다른 날짜로 메우지 않는다
                 break
         by_title[it["title"]] = it["id"]
         log(f"  조건 {it['id']}: {cond or '못 찾음'} ({', '.join(read) or '못 읽음'})")

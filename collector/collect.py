@@ -204,13 +204,13 @@ def norm_title(t):
 
 # 제목 속 마감일: "(~11.18.)", "~12. 5.(금)", "12.5.까지", "마감 12/5"
 DEADLINE_RES = [
-    re.compile(r"~\s*(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})"),
-    re.compile(r"(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})\.?\s*(?:\([월화수목금토일]\))?\s*까지"),
+    re.compile(r"~\s*(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})(?!\d|\s*만점)"),
+    re.compile(r"(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})\.?\s*(?:\([월화수목금토일]\))?\s*(?:\d{1,2}(?::\d\d|시)\s*)?(?:까지|마감)"),
     re.compile(r"마감\s*:?\s*(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})"),
 ]
 
 
-PERIOD_WORDS = ("개방", "운영 안내", "운행", "휴관", "점검", "공사", "단수", "정전")
+PERIOD_WORDS = ("개방", "운영 안내", "운행", "휴관", "점검", "공사", "단수", "정전", "박람회")
 
 
 def deadline_from_title(title, posted):
@@ -399,7 +399,9 @@ def parse_jiles(text, cfg):
 
 def parse_wevity(text, cfg):
     """위비티 공모전·대외활동 목록 (12/1, 04 3절). 줄마다 제목(…gbn=view…&ix=N)·분야·주최사·D-N 현황·조회수.
-    제목·주최·마감·링크만 가져오고 포스터·본문은 가져오지 않는다. 마감(D-N)은 오늘 + N."""
+    제목·주최·마감·링크만 가져오고 포스터·본문은 가져오지 않는다. 마감(D-N)은 기준일 + N.
+    D-N 은 오전 9시(UTC 자정)에 바뀐다. 그래서 기준일은 UTC 날짜 (12/31: 9시 전 수집이 마감을 하루 늦게 적던 것)."""
+    base = NOW.astimezone(timezone.utc).date()
     soup = BeautifulSoup(text, "html.parser")
     out, seen = [], set()
     for a in soup.select("a[href*='gbn=view']"):
@@ -420,7 +422,7 @@ def parse_wevity(text, cfg):
         host = cols[1].get_text(" ", strip=True) if len(cols) > 1 else None
         field = re.search(r"분야\s*:\s*([^\n]+?)(?=\s{2,}|$)", cols[0].get_text(" ", strip=True)) if cols else None
         # '접수예정' 글의 D-N 은 접수 시작까지인지 마감까지인지 알 수 없어 마감일을 비운다
-        dl = None if "접수예정" in row else (TODAY + timedelta(days=int(d[1]) if d else 0)).isoformat()
+        dl = None if "접수예정" in row else (base + timedelta(days=int(d[1]) if d else 0)).isoformat()
         out.append(item("wevity", cfg["name"], title, f"{cfg['view']}{m[1]}", TODAY.isoformat(), id=f"wevity:{m[1]}",
                         dept=host, deadline=dl, deadline_src="field" if dl else None,
                         category=(field[1].split(",")[0].strip() if field else None)))
