@@ -1,68 +1,221 @@
 {
  "_note": "collector/collect.py 가 만든 실제 수집 데이터. 제목·날짜·링크만 저장한다. 원문은 링크에서.",
- "generated_at": "2026-12-31T18:22:44+09:00",
+ "generated_at": "2026-12-31T22:41:00+09:00",
  "collector": "pc",
- "school_at": "2026-12-31T18:22:44+09:00",
+ "school_at": "2026-12-31T22:41:00+09:00",
  "sources": {
   "jnu": {
    "name": "본부 공지사항",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 64
+   "count": 64,
+   "usual": 64
   },
   "dormitory": {
    "name": "학생생활관",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 32
+   "count": 32,
+   "usual": 32
   },
   "intl": {
    "name": "국제교류",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 35
+   "count": 35,
+   "usual": 35
   },
   "clip": {
    "name": "진로취업 clip",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 20
+   "count": 20,
+   "usual": 20
   },
   "dept": {
    "name": "학과 게시판",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 534
+   "count": 534,
+   "boards_at": {
+    "https://abs.jejunu.ac.kr/aquatic/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://accounting.jejunu.ac.kr/accounting/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://admini.jejunu.ac.kr/admini/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://ai.jejunu.ac.kr/artificial/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://animal.jejunu.ac.kr/animal/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://archidesign.jejunu.ac.kr/archidesign/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://archieng.jejunu.ac.kr/archieng/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://artdesign.jejunu.ac.kr/artsdesign/index/information/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://bioedu.jejunu.ac.kr/bioedu/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://biomater.jejunu.ac.kr/biomaterhtml/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://biomedical.jejunu.ac.kr/biomedical/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://biz.jejunu.ac.kr/biz/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://ce.jejunu.ac.kr/ce/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://chemcos.jejunu.ac.kr/chemcos/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://chemeng.jejunu.ac.kr/chemeng/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://chinese.jejunu.ac.kr/chinese/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://civil.jejunu.ac.kr/civil/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://cms.jejunu.ac.kr/beauty/community/fc_notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://cms.jejunu.ac.kr/globalfree/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://cms.jejunu.ac.kr/realestate/community/fc_notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://cms.jejunu.ac.kr/silverwelfare/community/fc_notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://cms.jejunu.ac.kr/tc/community/fc_notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://coastguard.jejunu.ac.kr/coastguard/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://comdol.jejunu.ac.kr/comdol/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://culture.jejunu.ac.kr/culture/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://dba.jejunu.ac.kr/dba/index/degree/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://earthocean.jejunu.ac.kr/earth/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://econ.jejunu.ac.kr/econ/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://education.jejunu.ac.kr/education/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://educom.jejunu.ac.kr/educom/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://eduethics.jejunu.ac.kr/eduethics/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://eduphysics.jejunu.ac.kr/eduphysics/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://elec.jejunu.ac.kr/elec/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://engedu.jejunu.ac.kr/engedu/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://english.jejunu.ac.kr/english/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://engr.jejunu.ac.kr/engr/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://environ.jejunu.ac.kr/environ/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://fc.jejunu.ac.kr/fc/community/fc_notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://fineart.jejunu.ac.kr/fineart/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://fnt.jejunu.ac.kr/fashion/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://foodnutrition.jejunu.ac.kr/foodnutrition/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://foodse.jejunu.ac.kr/foodse/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://geoedu.jejunu.ac.kr/geoedu/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://graduate.jejunu.ac.kr/graduate/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://gs.jejunu.ac.kr/gs/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://gsedu.jejunu.ac.kr/gsedu/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://gsi.jejunu.ac.kr/gsi/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://gsind.jejunu.ac.kr/gsind/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://gspa.jejunu.ac.kr/gspa/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://gsse.jejunu.ac.kr/gsse/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://health.jejunu.ac.kr/health/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://history.jejunu.ac.kr/history/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://homemanagement.jejunu.ac.kr/fhew/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://hort.jejunu.ac.kr/hort/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://humanities.jejunu.ac.kr/humanities/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://iae.jejunu.ac.kr/iae/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://ifdk.jejunu.ac.kr/ifdk/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://japanese.jejunu.ac.kr/japanese/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://jejusports.jejunu.ac.kr/jejusports/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://jnumba.jejunu.ac.kr/jnumba/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://journalism.jejunu.ac.kr/journalism/index/degree/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://jupiter.jejunu.ac.kr/computer/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://justice.jejunu.ac.kr/justice/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://korean.jejunu.ac.kr/korean/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://koredu.jejunu.ac.kr/koredu/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://lifescience.jejunu.ac.kr/lifescience/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://math.jejunu.ac.kr/math/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://mathedu.jejunu.ac.kr/mathedu/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://mechanic.jejunu.ac.kr/mechanic/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://mechatronic.jejunu.ac.kr/mechatronic/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://medical.jejunu.ac.kr/medical/community/notice/schnotice.htm": "2026-12-31T22:41:00+09:00",
+    "https://mis.jejunu.ac.kr/mis/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://mls.jejunu.ac.kr/mlsjeju/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://molecular.jejunu.ac.kr/molecula/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://mse.jejunu.ac.kr/mechsys/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://multi.jejunu.ac.kr/multi/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://music.jejunu.ac.kr/music/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://ns.jejunu.ac.kr/ns/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://nuclear.jejunu.ac.kr/nuclear/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://nursing.jejunu.ac.kr/nursing/degree/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://ocean.jejunu.ac.kr/ocean/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://openmajor.jejunu.ac.kr/free/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://ose.jejunu.ac.kr/osejeju/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://pharmacy.jejunu.ac.kr/pharmacy/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://physicaledu.jejunu.ac.kr/physicaledu/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://physics.jejunu.ac.kr/physics/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://plant.jejunu.ac.kr/plant/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://politics.jejunu.ac.kr/politics/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://prevetmed.jejunu.ac.kr/prevetmedmain/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://sara.jejunu.ac.kr/sara/square/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://sociology.jejunu.ac.kr/sociology/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://sophia.jejunu.ac.kr/sophia/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://sse.jejunu.ac.kr/sse/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://td.jejunu.ac.kr/td/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://telecom.jejunu.ac.kr/telecom/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://todaud.jejunu.ac.kr/life/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://tourism.jejunu.ac.kr/tourism/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://trade.jejunu.ac.kr/trade/index/community/notice.htm": "2026-12-31T22:41:00+09:00",
+    "https://vetmed.jejunu.ac.kr/vetmedmain/community/notice.htm": "2026-12-31T22:41:00+09:00"
+   },
+   "boards_n": {
+    "https://ai.jejunu.ac.kr/artificial/index/community/notice.htm": 16,
+    "https://artdesign.jejunu.ac.kr/artsdesign/index/information/notice.htm": 6,
+    "https://biz.jejunu.ac.kr/biz/index/community/notice.htm": 2,
+    "https://chinese.jejunu.ac.kr/chinese/community/notice.htm": 22,
+    "https://cms.jejunu.ac.kr/realestate/community/fc_notice.htm": 21,
+    "https://comdol.jejunu.ac.kr/comdol/community/notice.htm": 28,
+    "https://econ.jejunu.ac.kr/econ/index/community/notice.htm": 31,
+    "https://eduphysics.jejunu.ac.kr/eduphysics/index/community/notice.htm": 27,
+    "https://engr.jejunu.ac.kr/engr/community/notice.htm": 4,
+    "https://fnt.jejunu.ac.kr/fashion/index/community/notice.htm": 23,
+    "https://graduate.jejunu.ac.kr/graduate/community/notice.htm": 20,
+    "https://gsind.jejunu.ac.kr/gsind/community/notice.htm": 18,
+    "https://history.jejunu.ac.kr/history/community/notice.htm": 25,
+    "https://iae.jejunu.ac.kr/iae/index/community/notice.htm": 20,
+    "https://jnumba.jejunu.ac.kr/jnumba/index/community/notice.htm": 20,
+    "https://korean.jejunu.ac.kr/korean/community/notice.htm": 20,
+    "https://math.jejunu.ac.kr/math/index/community/notice.htm": 20,
+    "https://medical.jejunu.ac.kr/medical/community/notice/schnotice.htm": 30,
+    "https://mse.jejunu.ac.kr/mechsys/community/notice.htm": 23,
+    "https://nuclear.jejunu.ac.kr/nuclear/community/notice.htm": 20,
+    "https://nursing.jejunu.ac.kr/nursing/degree/notice.htm": 29,
+    "https://pharmacy.jejunu.ac.kr/pharmacy/community/notice.htm": 20,
+    "https://physicaledu.jejunu.ac.kr/physicaledu/community/notice.htm": 20,
+    "https://prevetmed.jejunu.ac.kr/prevetmedmain/community/notice.htm": 22,
+    "https://sse.jejunu.ac.kr/sse/community/notice.htm": 21,
+    "https://tourism.jejunu.ac.kr/tourism/index/community/notice.htm": 26
+   }
   },
   "jedaero": {
    "name": "제대로 산학1번지",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 8
+   "count": 8,
+   "usual": 8
   },
   "library": {
    "name": "중앙도서관",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 20
+   "count": 20,
+   "usual": 20
   },
   "jiles": {
    "name": "제주평생교육장학진흥원",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 3
+   "count": 3,
+   "usual": 3
   },
   "wevity": {
    "name": "위비티 공모전·대외활동",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 15
+   "count": 15,
+   "usual": 15
+  },
+  "kmooc": {
+   "name": "K-MOOC 새 강좌",
+   "updated": null,
+   "ok": false,
+   "count": 0,
+   "error": "열쇠 없음 (저장소 Settings → Secrets 에 DATA_GO_KR_KEY)"
+  },
+  "ontong": {
+   "name": "온통청년 제주 청년정책",
+   "updated": null,
+   "ok": false,
+   "count": 0,
+   "error": "열쇠 없음 (저장소 Settings → Secrets 에 YOUTHCENTER_API_KEY)"
   },
   "youth": {
    "name": "제주청년센터",
-   "updated": "2026-12-31T18:22:44+09:00",
+   "updated": "2026-12-31T22:41:00+09:00",
    "ok": true,
-   "count": 7
+   "count": 15,
+   "usual": 15
   }
  },
  "dept_boards": [
@@ -1241,8 +1394,8 @@
    "also_posted": [],
    "first_seen": "2026-12-29T17:55:10+09:00",
    "deadline_ev": "…획 수립 후 모집 3. 모집일정 구 분 기 간 비 고 신청 및 서류제출 2027. 2. 5.(금) 13:00 ~ 2. 15.(월) 14:00 정시 합격자발표: 2. 5. 10:00 2. 6. ~ 2. 9.…",
-   "apply_start": "2027-02-05",
-   "deadline_v": 2
+   "deadline_v": 2,
+   "apply_start": "2027-02-05"
   },
   {
    "id": "dormitory:285017",
@@ -2006,8 +2159,8 @@
    "also_posted": [],
    "first_seen": "2026-12-24T18:48:55+09:00",
    "deadline_ev": "…1. 11.(월) ~ 2027. 2.19.(금) 5. 접수기간: 2026. 12. 24.(목) ~ 12. 29.(화) 18:00까지, 방문 접수 (마감) ※ 접수기간 내에 선발인원 미달 시 수시…",
-   "apply_start": "2026-12-24",
-   "deadline_v": 2
+   "deadline_v": 2,
+   "apply_start": "2026-12-24"
   },
   {
    "id": "jnu:284910",
@@ -2160,8 +2313,8 @@
    "also_posted": [],
    "first_seen": "2026-12-24T11:48:31+09:00",
    "deadline_ev": "…: 주당 40 시간 / 시간당 12,790 원 7. 신청기간 : 2026. 12. 24.( 금 ) ~ 12. 29.( 화 ) 8. 신청방법 : (메일) ( 참여신청서 제출 )…",
-   "apply_start": "2026-12-24",
-   "deadline_v": 2
+   "deadline_v": 2,
+   "apply_start": "2026-12-24"
   },
   {
    "id": "jnu:284890",
@@ -2614,8 +2767,8 @@
    "also_posted": [],
    "first_seen": "2026-12-22T20:49:17+09:00",
    "deadline_ev": "…: 주당 40 시간 / 시간당 12,790 원 7. 신청기간 : 2026. 12. 22.( 화 ) ~ 2026. 12. 24.( 목 ) 8. 신청방법 : (메일) 로…",
-   "apply_start": "2026-12-22",
-   "deadline_v": 2
+   "deadline_v": 2,
+   "apply_start": "2026-12-22"
   },
   {
    "id": "jnu:284799",
@@ -2638,8 +2791,8 @@
    "also_posted": [],
    "first_seen": "2026-12-22T20:49:17+09:00",
    "deadline_ev": "…: 주당 40 시간 / 시간당 13,290 원 7. 신청기간 : 2026. 12. 22.( 화 ) ~ 2026. 12. 24.( 목 ) 8. 신청방법 : (메일) 로…",
-   "apply_start": "2026-12-22",
-   "deadline_v": 2
+   "deadline_v": 2,
+   "apply_start": "2026-12-22"
   },
   {
    "id": "jnu:284793",
@@ -3144,8 +3297,8 @@
    "also_posted": [],
    "first_seen": "2026-12-21T18:21:29+09:00",
    "deadline_ev": "…외파견) ※무료강좌 □ 장 소: 아라뮤즈홀 강의실 □ 접 수 : 2026. 12. 21.(월) 13:00 ~ 12. 30.(수) 18:00 □접수방법 : ①제주대학교 포털-교내활동-언어교육원-수…",
-   "apply_start": "2026-12-21",
-   "deadline_v": 2
+   "deadline_v": 2,
+   "apply_start": "2026-12-21"
   },
   {
    "id": "clip:284750",
@@ -4515,6 +4668,23 @@
    "pinned": true
   },
   {
+   "id": "youth:1332",
+   "source": "youth",
+   "source_name": "제주청년센터",
+   "category": "모집마감",
+   "title": "제주대학교 앵커사업단 / 우리 NEW 괸당이 될 수 있을까요?(~12.19.)",
+   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1332",
+   "date": "2026-12-17",
+   "dept": null,
+   "dept_board": null,
+   "deadline": "2026-12-19",
+   "deadline_src": "title",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-17T13:25:34+09:00",
+   "state": "모집마감"
+  },
+  {
    "id": "dept:gsi:284584",
    "source": "dept",
    "source_name": "학과 게시판",
@@ -4524,8 +4694,8 @@
    "date": "2026-12-17",
    "dept": "통역번역대학원_행정실",
    "dept_board": "https://gsi.jejunu.ac.kr/gsi/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-20",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2027학년도 신입생(석사과정2차)모집요강.pdf",
@@ -4537,7 +4707,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-17T13:25:34+09:00"
+   "first_seen": "2026-12-17T13:25:34+09:00",
+   "deadline_ev": "…Ⅱ 전형일정 구 분 일 시 장 소 비 고 인터넷 원서접수 2027.01.11.(월)09:00 ~ 01.20.(수) 18:00 •제주대학교 대학원 입학안내 홈페이지(http://ibsi2.jej…",
+   "deadline_v": 2,
+   "apply_start": "2027-01-11"
   },
   {
    "id": "dept:lifescience:284569",
@@ -4565,8 +4738,8 @@
    "date": "2026-12-17",
    "dept": "생물학과",
    "dept_board": "https://lifescience.jejunu.ac.kr/lifescience/index/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-30",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2026학년도 전기 졸업업무 추진 계획.hwpx",
@@ -4574,7 +4747,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-17T13:25:34+09:00"
+   "first_seen": "2026-12-17T13:25:34+09:00",
+   "deadline_ev": "…세부일정 < 붙임 1> 참고 추진 내용 일정 비고 졸업신청 ( 기수료생 , 조기졸업신청자 ) ’26. 12. 21.( 월 ) ~ 12. 30.( 수 ) 학생 졸업신청 ( 기수료생 , 조기졸업신청…",
+   "deadline_v": 2,
+   "apply_start": "2026-12-21"
   },
   {
    "id": "jnu:284579",
@@ -4607,8 +4783,8 @@
    "date": "2026-12-17",
    "dept": "법학전문대학원",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-22",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2026학년도 2학기 법학전문대학원 국가근로장학 추가 신청서.hwp",
@@ -4616,7 +4792,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-17T13:25:34+09:00"
+   "first_seen": "2026-12-17T13:25:34+09:00",
+   "deadline_ev": "…7. 1. 4.(월 ) ∼ 2. 19.( 금 ) 5. 신청기간 : 2026. 12. 17.(목 ) ∼ 12. 22.(화 ) 17:00까지 ※ 접수 상황에 따라 조기마감 가능 6. 신청방법 : 제출…",
+   "deadline_v": 2,
+   "apply_start": "2026-12-17"
   },
   {
    "id": "jnu:284565",
@@ -4628,8 +4807,8 @@
    "date": "2026-12-17",
    "dept": "대학일자리플러스센터",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-27",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2027년 신진인력 광소자 기술교육생 모집안내.hwpx",
@@ -4637,7 +4816,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-17T13:25:34+09:00"
+   "first_seen": "2026-12-17T13:25:34+09:00",
+   "deadline_ev": "…한 취업지원 프로그램 Ⅱ 지원방법 1. 모집일정 가. 신청기간 : 26년 12월 14일(월) ~ 12월 27일(일), 18시까지 나. 모집전형 : (1차)서류전형 → (2차)면접전형 다. 서류발표…",
+   "deadline_v": 2,
+   "apply_start": "2026-12-14"
   },
   {
    "id": "dormitory:284563",
@@ -4657,22 +4839,6 @@
      "url": "https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=download&seq=284563&no=1"
     }
    ],
-   "also_posted": [],
-   "first_seen": "2026-12-17T13:25:34+09:00"
-  },
-  {
-   "id": "youth:1332",
-   "source": "youth",
-   "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "제주대학교 앵커사업단 / 우리 NEW 괸당이 될 수 있을까요?(~12.19.)",
-   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1332",
-   "date": "2026-12-17",
-   "dept": null,
-   "dept_board": null,
-   "deadline": "2026-12-19",
-   "deadline_src": "title",
-   "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-17T13:25:34+09:00"
   },
@@ -5556,22 +5722,6 @@
    "first_seen": "2026-12-14T12:43:02+09:00"
   },
   {
-   "id": "wevity:112262",
-   "source": "wevity",
-   "source_name": "위비티 공모전·대외활동",
-   "category": null,
-   "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112262",
-   "date": "2026-12-14",
-   "dept": "D-22 SPECIAL 폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전 디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
-   "dept_board": null,
-   "deadline": "2027-01-22",
-   "deadline_src": "field",
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-14T07:42:30+09:00"
-  },
-  {
    "id": "wevity:112240",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
@@ -5582,6 +5732,22 @@
    "dept": "D-10 SPECIAL 제1회 ALONA 웹소설 공모전 문학/글/시나리오, 예체능/미술/음악, 기타",
    "dept_board": null,
    "deadline": "2027-01-10",
+   "deadline_src": "field",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-14T07:42:30+09:00"
+  },
+  {
+   "id": "wevity:112262",
+   "source": "wevity",
+   "source_name": "위비티 공모전·대외활동",
+   "category": null,
+   "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112262",
+   "date": "2026-12-14",
+   "dept": "D-22 SPECIAL 폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전 디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
+   "dept_board": null,
+   "deadline": "2027-01-22",
    "deadline_src": "field",
    "attachments": [],
    "also_posted": [],
@@ -5701,6 +5867,40 @@
    "first_seen": "2026-12-12T09:43:09+09:00"
   },
   {
+   "id": "youth:1329",
+   "source": "youth",
+   "source_name": "제주청년센터",
+   "category": "모집마감",
+   "title": "제주AX단 / 2026 제주 AX 오픈 포럼(~12.20)",
+   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1329",
+   "date": "2026-12-11",
+   "dept": null,
+   "dept_board": null,
+   "deadline": "2026-12-20",
+   "deadline_src": "title",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-12T00:01:06+09:00",
+   "state": "모집마감"
+  },
+  {
+   "id": "youth:1328",
+   "source": "youth",
+   "source_name": "제주청년센터",
+   "category": "모집마감",
+   "title": "한국산업인력공단 / Google AI Pro 기반 실무 홍보영상 제작 원데이 과정(~12.18.)",
+   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1328",
+   "date": "2026-12-11",
+   "dept": null,
+   "dept_board": null,
+   "deadline": "2026-12-18",
+   "deadline_src": "title",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-12T00:01:06+09:00",
+   "state": "모집마감"
+  },
+  {
    "id": "dept:ifdk:284297",
    "source": "dept",
    "source_name": "학과 게시판",
@@ -5730,38 +5930,6 @@
    "first_seen": "2026-12-12T00:01:06+09:00",
    "deadline_ev": "…년 이상인 재학생(진급 예정자 및 복학 예정자 포함) ❍ ( 신청 기간) 20 26.12.15.(화) 9:00~2027.1. 4.(…",
    "deadline_v": 2
-  },
-  {
-   "id": "youth:1328",
-   "source": "youth",
-   "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "한국산업인력공단 / Google AI Pro 기반 실무 홍보영상 제작 원데이 과정(~12.18.)",
-   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1328",
-   "date": "2026-12-11",
-   "dept": null,
-   "dept_board": null,
-   "deadline": "2026-12-18",
-   "deadline_src": "title",
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-12T00:01:06+09:00"
-  },
-  {
-   "id": "youth:1329",
-   "source": "youth",
-   "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "제주AX단 / 2026 제주 AX 오픈 포럼(~12.20)",
-   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1329",
-   "date": "2026-12-11",
-   "dept": null,
-   "dept_board": null,
-   "deadline": "2026-12-20",
-   "deadline_src": "title",
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-12T00:01:06+09:00"
   },
   {
    "id": "intl:284308",
@@ -6893,8 +7061,8 @@
    "id": "youth:1326",
    "source": "youth",
    "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "제주한라대 앵커사업단 / [추가모집] 2026 제주 AX 해커톤 - 제주의 문제, AI로 풀다!(~12.16.)",
+   "category": "모집마감",
+   "title": "AI특화 공동훈련센터 / [추가모집] 2026 제주 AX 해커톤 - 제주의 문제, AI로 풀다!(~12.16.)",
    "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1326",
    "date": "2026-12-08",
    "dept": null,
@@ -6903,7 +7071,8 @@
    "deadline_src": "title",
    "attachments": [],
    "also_posted": [],
-   "first_seen": "2026-12-08T21:19:06+09:00"
+   "first_seen": "2026-12-08T21:19:06+09:00",
+   "state": "모집마감"
   },
   {
    "id": "wevity:112785",
@@ -7098,6 +7267,23 @@
    "first_seen": "2026-12-08T17:41:33+09:00"
   },
   {
+   "id": "youth:1325",
+   "source": "youth",
+   "source_name": "제주청년센터",
+   "category": "모집마감",
+   "title": "제주신용보증재단 / 2026 업종특화 교육·외식업(~12.13.)",
+   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1325",
+   "date": "2026-12-08",
+   "dept": null,
+   "dept_board": null,
+   "deadline": "2026-12-13",
+   "deadline_src": "title",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-08T12:10:45+09:00",
+   "state": "모집마감"
+  },
+  {
    "id": "jnu:284125",
    "source": "jnu",
    "source_name": "본부 공지사항",
@@ -7143,22 +7329,6 @@
      "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284122&no=1"
     }
    ],
-   "also_posted": [],
-   "first_seen": "2026-12-08T12:10:45+09:00"
-  },
-  {
-   "id": "youth:1325",
-   "source": "youth",
-   "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "제주신용보증재단 / 2026 업종특화 교육·외식업(~12.13.)",
-   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1325",
-   "date": "2026-12-08",
-   "dept": null,
-   "dept_board": null,
-   "deadline": "2026-12-13",
-   "deadline_src": "title",
-   "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-08T12:10:45+09:00"
   },
@@ -7404,6 +7574,23 @@
    "first_seen": "2026-12-07T12:51:30+09:00"
   },
   {
+   "id": "youth:1324",
+   "source": "youth",
+   "source_name": "제주청년센터",
+   "category": "모집마감",
+   "title": "제주특별자치도 / 일상 속 나의 혁신 경험 쇼츠 공모전(~12.14.)",
+   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1324",
+   "date": "2026-12-07",
+   "dept": null,
+   "dept_board": null,
+   "deadline": "2026-12-14",
+   "deadline_src": "title",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-07T12:51:30+09:00",
+   "state": "모집마감"
+  },
+  {
    "id": "dept:gsi:284094",
    "source": "dept",
    "source_name": "학과 게시판",
@@ -7571,22 +7758,6 @@
      "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284076&no=1"
     }
    ],
-   "also_posted": [],
-   "first_seen": "2026-12-07T12:51:30+09:00"
-  },
-  {
-   "id": "youth:1324",
-   "source": "youth",
-   "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "제주특별자치도 / 일상 속 나의 혁신 경험 쇼츠 공모전(~12.14.)",
-   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1324",
-   "date": "2026-12-07",
-   "dept": null,
-   "dept_board": null,
-   "deadline": "2026-12-14",
-   "deadline_src": "title",
-   "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-07T12:51:30+09:00"
   },
@@ -8010,8 +8181,8 @@
    "id": "youth:1323",
    "source": "youth",
    "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "제주한라대 앵커사업단 / 2026 제주 AX 해커톤 - 제주의 문제, AI로 풀다!(~12.6.)",
+   "category": "모집마감",
+   "title": "AI특화 공동훈련센터 / 2026 제주 AX 해커톤 - 제주의 문제, AI로 풀다!(~12.6.)",
    "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1323",
    "date": "2026-12-03",
    "dept": null,
@@ -8020,7 +8191,8 @@
    "deadline_src": "title",
    "attachments": [],
    "also_posted": [],
-   "first_seen": "2026-12-03T22:55:43+09:00"
+   "first_seen": "2026-12-03T22:55:43+09:00",
+   "state": "모집마감"
   },
   {
    "id": "dept:ai:283985",
@@ -8509,6 +8681,23 @@
    "first_seen": "2026-12-02T19:51:30+09:00"
   },
   {
+   "id": "youth:1322",
+   "source": "youth",
+   "source_name": "제주청년센터",
+   "category": "모집마감",
+   "title": "서귀포시 / 제8기 서귀포시 청년정책협의체 청년위원 모집(~12.15.)",
+   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1322",
+   "date": "2026-12-02",
+   "dept": null,
+   "dept_board": null,
+   "deadline": "2026-12-15",
+   "deadline_src": "title",
+   "attachments": [],
+   "also_posted": [],
+   "first_seen": "2026-12-02T19:51:30+09:00",
+   "state": "모집마감"
+  },
+  {
    "id": "jnu:283964",
    "source": "jnu",
    "source_name": "본부 공지사항",
@@ -8586,22 +8775,6 @@
    "dept_board": null,
    "deadline": null,
    "deadline_src": null,
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-02T19:51:30+09:00"
-  },
-  {
-   "id": "youth:1322",
-   "source": "youth",
-   "source_name": "제주청년센터",
-   "category": "모집공고",
-   "title": "서귀포시 / 제8기 서귀포시 청년정책협의체 청년위원 모집(~12.15.)",
-   "url": "https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1322",
-   "date": "2026-12-02",
-   "dept": null,
-   "dept_board": null,
-   "deadline": "2026-12-15",
-   "deadline_src": "title",
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-02T19:51:30+09:00"
