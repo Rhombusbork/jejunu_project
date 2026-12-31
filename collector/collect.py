@@ -204,7 +204,13 @@ def norm_title(t):
     """중복 찾기용: [11.26. 내용추가] 같은 머리말, 공백·기호를 지운다."""
     # [추가모집]·[기간연장]·[재공고] 는 지우지 않는다: 원래 글과 합치면 새로 열린 모집이 사라진다 (12/31)
     t = re.sub(r"^\s*(\[(?![^\]]*(?:추가\s*(?:모집|선발|공모|접수)|재\s*공고|연장))[^\]]*(수정|추가|변경)[^\]]*\]\s*)+", "", t)
+    t = DATED_NOTE.sub(" ", t)
     return re.sub(r"[\s\W_]+", "", t).lower()
+
+
+# 앞이나 뒤에 붙은 '[1.4.부터 모집]' '[12.22. 09:05 기준]'. 같은 글을 두 게시판이 다르게 붙인다. '(~12.6.)' 같은 마감은 지우지 않는다:
+# 마감이 다르면 다른 모집이다 (12/31)
+DATED_NOTE = re.compile(r"\[\s*\d{1,2}\s*\.\s*\d{1,2}\s*\.?[^\]~∼～가-힣]*(?:부터\s*)?(?:모집(?:\s*시작)?|기준)\s*\]")
 
 
 # 제목 속 마감일: "(~11.18.)", "~12. 5.(금)", "12.5.까지", "마감 12/5"
@@ -272,6 +278,18 @@ def item(source, source_name, title, url, posted, **kw):
             it["deadline"], it["deadline_src"] = dl, "title"
     it.update(kw)
     return it
+
+
+WEEK = "월화수목금토일"
+
+
+def right_day(d, text, what):
+    """표에 적힌 요일이 그 날짜의 요일인가. 어긋나면 연도나 칸을 잘못 읽은 것이라 쓰지 않는다 (12/31). 요일이 없으면 그냥 믿는다"""
+    m = re.search(r"\(\s*([월화수목금토일])\s*(?:요일)?\s*\)", text or "") or re.match(r"\s*([월화수목금토일])\s*\(", text or "")
+    if not m or WEEK[d.weekday()] == m[1]:
+        return True
+    print(f"  {what}: 요일이 안 맞아 뺌 {d} {text.strip()[:30]}", file=sys.stderr)
+    return False
 
 
 # ---------- 파서 ----------
@@ -569,9 +587,12 @@ def parse_meals(text, cfg, year):
         mo, d = int(m[1]), int(m[2])
         y = year + 1 if (TODAY.month == 12 and mo == 1) else year - 1 if (TODAY.month == 1 and mo == 12) else year
         try:
-            key = date(y, mo, d).isoformat()
+            day = date(y, mo, d)
         except ValueError:
             continue
+        if not right_day(day, th.get_text(), "학식 " + cfg["label"]):
+            continue
+        key = day.isoformat()
         rows = []
         for name, td in zip(meals, tr.find_all("td")):
             lines = [l.strip() for l in td.get_text("\n").split("\n") if l.strip()]
@@ -593,6 +614,17 @@ def parse_meals(text, cfg, year):
         if rows:
             days[key] = rows
     return days
+
+
+def keep_week(new, old):
+    """학교 페이지가 주말 전에 다음 주 식단으로 넘어가면 이번 주 남은 날이 사라진다. 새 표보다 앞선 이번 주 날은 지난 것을 그대로 둔다 (12/31)"""
+    monday = (TODAY - timedelta(days=TODAY.weekday())).isoformat()
+    return dict(sorted(({d: v for d, v in (old or {}).items() if new and monday <= d < min(new)} | new).items()))
+
+
+def near_days(days):
+    """오늘에서 보름 넘게 떨어진 날은 월·일을 잘못 읽은 것으로 보고 뺀다"""
+    return {d: v for d, v in days.items() if abs((date.fromisoformat(d) - TODAY).days) <= 15}
 
 
 # ---------- 1호관 (쉐프스키스) ----------
@@ -654,7 +686,10 @@ def parse_chef_morning(text, start, url=None):
             menu = [m for m in (x.strip() for x in menu) if m]
             if not menu or menu in (["휴무"], ["미운영"], ["-"]):
                 continue
-            key = (start + timedelta(days=i)).isoformat()
+            day = start + timedelta(days=i)
+            if i < len(heads) and not right_day(day, heads[i], "1호관 아침"):
+                continue
+            key = day.isoformat()
             row = {"meal": name, "menu": menu}
             if url:
                 row["url"] = url
@@ -751,7 +786,7 @@ def collect_chef(f, prev):
     for v in days.values():
         v.sort(key=lambda x: order.get(x["meal"], 9))
     if days:
-        r["days"] = dict(sorted(days.items()))
+        r["days"] = dict(sorted(near_days(days).items()))
         r["updated"] = NOW_S
         r["got"] = got
         if notices:
@@ -767,7 +802,7 @@ def collect_chef(f, prev):
 
 
 ACAD_URL = "https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year={y}"
-ACAD_RE = re.compile(r"^(\d{1,2})\.\s*(\d{1,2})\s*\([^)]*\)(?:\s*~\s*(\d{1,2})\.\s*(\d{1,2})\s*\([^)]*\))?$")
+ACAD_RE = re.compile(r"^(\d{1,2})\.\s*(\d{1,2})\s*(\([^)]*\))(?:\s*~\s*(\d{1,2})\.\s*(\d{1,2})\s*(\([^)]*\)))?$")
 
 
 def parse_academic(text, year):
@@ -783,12 +818,14 @@ def parse_academic(text, year):
         if ACAD_RE.match(title) or not title:
             continue
         try:
+            wrap = bool(m[4]) and int(m[4]) < int(m[1])       # 12월에 시작해 1월에 끝남
             start = date(year, int(m[1]), int(m[2]))
-            end = start
-            if m[3]:
-                ey = year + 1 if int(m[3]) < int(m[1]) else year
-                end = date(ey, int(m[3]), int(m[4]))
+            if wrap and m[3].strip("() ") in WEEK and WEEK[start.weekday()] != m[3].strip("() "):
+                start = date(year - 1, int(m[1]), int(m[2]))  # 새해 페이지에 남은 작년 일정
+            end = date(start.year + wrap, int(m[4]), int(m[5])) if m[4] else start
         except ValueError:
+            continue
+        if not right_day(start, m[3], "학사일정") or not right_day(end, m[6] or m[3], "학사일정"):
             continue
         out.append({"start": start.isoformat(), "end": end.isoformat(), "title": title})
     return out
@@ -824,6 +861,19 @@ def cat_match(cat, it, cfg=None):
     if it["source"] == "jnu" and it.get("category") in m.get("source_category", []):
         return True
     return any(k in it["title"] for k in m.get("keywords", []))
+
+
+def ics_fold(line):
+    """달력 파일 규격(RFC 5545)은 한 줄이 75바이트까지다. 글자 가운데서 끊지 않고 다음 줄 앞에 빈칸 하나를 둔다 (12/31)"""
+    out, n = [], 0
+    for ch in line:
+        w = len(ch.encode("utf-8"))
+        if n + w > 75:
+            out.append("\r\n ")
+            n = 1
+        out.append(ch)
+        n += w
+    return "".join(out)
 
 
 def write_feeds(items, academic, cfg, deps):
@@ -862,6 +912,11 @@ def write_feeds(items, academic, cfg, deps):
         slug = "dept-" + re.sub(r"^https?://([^./]+).*", r"\1", board)  # 화면도 같은 규칙 (app.js subLinks)
         rss(slug, d["name"] if d else slug, [i for i in by_seen if i.get("dept_board") == board])
         made.append((slug, d["name"] if d else slug))
+    # 남은 글이 없는 곳의 파일도 비워서 다시 쓴다. 그대로 두면 구독한 사람에게 사라진 글과 지난 마감이 계속 보인다 (12/31)
+    for p in out.glob("*.xml"):
+        if p.stem not in {n for n, _ in made}:
+            t = re.search(r"<title>제주대 모아보기 · ([^<]*)</title>", p.read_text(encoding="utf-8"))
+            rss(p.stem, html.unescape(t[1]) if t else p.stem, [])
 
     def ics_text(s):
         return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", " ")
@@ -886,7 +941,7 @@ def write_feeds(items, academic, cfg, deps):
             lines += ["BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT15H", f"DESCRIPTION:{ics_text(title)}", "END:VALARM"]
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
-    (out / "deadlines.ics").write_text("\r\n".join(lines) + "\r\n", encoding="utf-8")
+    (out / "deadlines.ics").write_bytes("".join(ics_fold(l) + "\r\n" for l in lines).encode("utf-8"))
     (out / "index.json").write_text(json.dumps({"rss": made, "ics": "deadlines.ics"}, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"  구독: RSS {len(made)}개, .ics 일정 {len(ev)}개")
 
@@ -916,10 +971,16 @@ def load_prev(name):
 
 def merge_dupes(items, dept_names):
     """학과가 본부 글을 다시 올리면 seq 가 달라서 제목으로 찾는다 (07 7절). 본부 글에 '함께 게시'로 붙이고 학과 글은 뺀다."""
-    by_title = {}
-    for it in items:
-        if it["source"] != "dept":
-            by_title.setdefault(norm_title(it["title"]), it)
+    # 같은 게시판에 사흘 안에 같은 제목으로 다시 올린 글은 나중 것만 남긴다 (12/31). 더 뒤에 올라온 것은 새 모집일 수 있어 둔다
+    age = lambda it: (it["date"] or "", int(it["id"].split(":")[-1]) if it["id"].split(":")[-1].isdigit() else 0)
+    last, old = {}, set()
+    for it in sorted((i for i in items if i["source"] in ("jnu", "dept") and i["date"]), key=age, reverse=True):
+        k = (it["source"], it.get("dept_board"), norm_title(it["title"]))
+        new = last.get(k)
+        if new and new["id"] != it["id"] and (date.fromisoformat(new["date"]) - date.fromisoformat(it["date"])).days <= 3:
+            old.add(it["id"])
+        last[k] = it
+    items = [it for it in items if it["id"] not in old]
     # 본부 글과 전용 게시판(국제교류·생활관·clip·도서관) 글이 같으면 하나만 남긴다.
     # 본부 분류가 '일반'이면 전용 게시판 쪽을, 장학·학사처럼 분류가 있으면 본부 쪽을 남긴다.
     jnu = {norm_title(it["title"]): it for it in items if it["source"] == "jnu"}
@@ -1266,7 +1327,9 @@ def main():
             days = parse_meals(f.get(m["url"]), m, TODAY.year)
             if not days:
                 raise RuntimeError("0일")
-            r["days"] = days
+            r["days"] = days = keep_week(near_days(days), (prev_meals["restaurants"].get(m["id"]) or {}).get("days"))
+            if not days:
+                raise RuntimeError("날짜가 모두 오늘에서 멂")
             r["updated"] = NOW_S
             if max(days) < monday.isoformat():
                 r["stale"] = True
@@ -1277,6 +1340,8 @@ def main():
             old = prev_meals["restaurants"].get(m["id"], {})
             r["days"] = old.get("days", {})
             r["updated"] = old.get("updated")
+            if r["days"] and max(r["days"]) < monday.isoformat():
+                r["stale"], r["stale_note"] = True, m.get("stale_note") or "학교 페이지가 아직 이번 주 식단이 아니에요."
             r["error"] = f"{type(e).__name__}: {e}"[:200]
             print(f"  {m['id']}: 실패 {e}", file=sys.stderr)
         rest[m["id"]] = r

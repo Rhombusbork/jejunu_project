@@ -956,30 +956,6 @@
    "first_seen": "2026-12-30T12:54:50+09:00"
   },
   {
-   "id": "jnu:285026",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "일반",
-   "title": "[1.4.부터 모집] 2027학년도 입주학생(학부재학생, 대학원생, 외국인) 모집 안내",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285026",
-   "date": "2026-12-29",
-   "dept": "학생생활관",
-   "dept_board": null,
-   "deadline": "2027-01-14",
-   "deadline_src": "body",
-   "attachments": [
-    {
-     "name": "2027학년도 입주학생(학부재학생_ 대학원생_ 외국인) 모집 안내(문).pdf",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=285026&no=1"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-30T12:54:50+09:00",
-   "deadline_ev": "…획 수립 후 모집 3. 모집일정 구 분 기 간 비 고 신청 및 서류제출 2027. 1. 4.(월) 09:00 ~ 1. 14.(목) 23:00 합격자 발표 2027. 1. 20.(수) 16:00 예정 생활관비…",
-   "deadline_v": 2,
-   "apply_start": "2027-01-04"
-  },
-  {
    "id": "wevity:113144",
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
@@ -1254,8 +1230,8 @@
    "date": "2026-12-29",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-02-15",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2027학년도 입주학생(학부신입생_ 신규편입생_ 국내교류학생) 모집 안내(문).pdf",
@@ -1263,7 +1239,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-29T17:55:10+09:00"
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "…획 수립 후 모집 3. 모집일정 구 분 기 간 비 고 신청 및 서류제출 2027. 2. 5.(금) 13:00 ~ 2. 15.(월) 14:00 정시 합격자발표: 2. 5. 10:00 2. 6. ~ 2. 9.…",
+   "apply_start": "2027-02-05",
+   "deadline_v": 2
   },
   {
    "id": "dormitory:285017",
@@ -2270,7 +2249,7 @@
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
    "category": "봉사활동",
-   "title": "2028 G20 정상회의 인천유치 넥스트(청년) 서포터즈단 모집﻿",
+   "title": "2028 G20 정상회의 인천유치 넥스트(청년) 서포터즈단 모집",
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113066",
    "date": "2026-12-24",
    "dept": "인천광역시",
@@ -2510,22 +2489,6 @@
    "first_seen": "2026-12-23T14:18:06+09:00",
    "deadline_ev": "…가 ’ 구간 이하 ( 중위소득 70% 이하 ) 다 . 접수기한 : 2027 년 1 월 15 일 ( 금 ) 까지 라 . 제출 및 구비서류 (26 년 12 월 1 일 이후 발급본 ) ① 장학금신청서…",
    "deadline_v": 2
-  },
-  {
-   "id": "jnu:284839",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "일반",
-   "title": "[앵커사업단] 제주SK FC와 함께하는 지역상생 리빙랩 아이디어톤 참가자 모집!",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284839",
-   "date": "2026-12-23",
-   "dept": "제주대학교 앵커사업단(프로젝트교육팀)",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-23T14:18:06+09:00"
   },
   {
    "id": "wevity:113058",
@@ -2784,7 +2747,7 @@
    "source": "wevity",
    "source_name": "위비티 공모전·대외활동",
    "category": "대외활동/서포터즈",
-   "title": "2027년 iM대학생홍보대사 ﻿모집",
+   "title": "2027년 iM대학생홍보대사 모집",
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113048",
    "date": "2026-12-22",
    "dept": "iM뱅크/iM사회공헌재단",
@@ -3691,22 +3654,6 @@
    "first_seen": "2026-12-19T07:50:54+09:00"
   },
   {
-   "id": "dept:mls:284636",
-   "source": "dept",
-   "source_name": "학과 게시판",
-   "category": null,
-   "title": "2026년 전기 졸업 안내(2027년 2월 졸업)",
-   "url": "https://mls.jejunu.ac.kr/mlsjeju/index/community/notice.htm?act=view&seq=284636",
-   "date": "2026-12-18",
-   "dept": "해양생명과학과",
-   "dept_board": "https://mls.jejunu.ac.kr/mlsjeju/index/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [],
-   "also_posted": [],
-   "first_seen": "2026-12-19T07:50:54+09:00"
-  },
-  {
    "id": "dept:abs:284649",
    "source": "dept",
    "source_name": "학과 게시판",
@@ -4185,27 +4132,6 @@
    "attachments": [],
    "also_posted": [],
    "first_seen": "2026-12-18T03:27:23+09:00"
-  },
-  {
-   "id": "jnu:284564",
-   "source": "jnu",
-   "source_name": "본부 공지사항",
-   "category": "일반",
-   "title": "[12.21.모집] 2026 동기방학 특별개관 입주학생 3차 추가 모집 안내",
-   "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284564",
-   "date": "2026-12-17",
-   "dept": "학생생활관",
-   "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "2026 동기방학 특별개관 입주학생 3차 추가 모집 안내(문).pdf",
-     "url": "https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=download&seq=284564&no=1"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-12-19T09:00:00+09:00"
   },
   {
    "id": "dept:lawschool:284601",
@@ -10063,39 +9989,6 @@
     {
      "name": "2027학년도 1학기 법전원 장학금 학생 신청 매뉴얼.pdf",
      "url": "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm?act=download&seq=283772&no=4"
-    }
-   ],
-   "also_posted": [],
-   "first_seen": "2026-11-29T09:00:00+09:00"
-  },
-  {
-   "id": "dept:lawschool:283771",
-   "source": "dept",
-   "source_name": "학과 게시판",
-   "category": null,
-   "title": "[장학] 2027학년도 1학기 법학전문대학원 취약계층 장학금 신청 알림(예비신입생 포함)",
-   "url": "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm?act=view&seq=283771",
-   "date": "2026-11-27",
-   "dept": "법학전문대학원",
-   "dept_board": "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm",
-   "deadline": null,
-   "deadline_src": null,
-   "attachments": [
-    {
-     "name": "'27년-1학기_법학전문대학원_포스터.jpg",
-     "url": "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm?act=download&seq=283771&no=1"
-    },
-    {
-     "name": "'27년-1학기_법학전문대학원_리플릿.pdf",
-     "url": "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm?act=download&seq=283771&no=2"
-    },
-    {
-     "name": "학자금 지원구간 체계 개편 안내(세부).jpg",
-     "url": "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm?act=download&seq=283771&no=3"
-    },
-    {
-     "name": "2027학년도 1학기 법전원 장학금 학생 신청 매뉴얼.pdf",
-     "url": "https://lawschool.jejunu.ac.kr/lawschool/community/notice.htm?act=download&seq=283771&no=4"
     }
    ],
    "also_posted": [],

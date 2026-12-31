@@ -7,96 +7,117 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:dl-jnu:285094@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:[마감] 2027학년도 1학기 경상국립대학교 교류수학 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285094
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285094
+SUMMARY:[마감] 2027학년도 1학기 경상국립대학교 교류수학 
+ 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285
+ 094
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=285094
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 1학기 경상국립대학교 교류수학 안내
+DESCRIPTION:[마감] 2027학년도 1학기 경상국립대학교 교류수
+ 학 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113186@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:[마감] 2027년 제12대 금천구 청소년의회 대학생 보좌관 모집
+SUMMARY:[마감] 2027년 제12대 금천구 청소년의회 대학생 보
+ 좌관 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113186
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113186
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113186
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 제12대 금천구 청소년의회 대학생 보좌관 모집
+DESCRIPTION:[마감] 2027년 제12대 금천구 청소년의회 대학생 
+ 보좌관 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113184@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:[마감] 2027 대구광역시청소년수련원 청소년봉사단 또바기 10기 모집
+SUMMARY:[마감] 2027 대구광역시청소년수련원 청소년봉사단 
+ 또바기 10기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113184
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113184
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113184
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027 대구광역시청소년수련원 청소년봉사단 또바기 10기 모집
+DESCRIPTION:[마감] 2027 대구광역시청소년수련원 청소년봉사
+ 단 또바기 10기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113180@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] [피자먹다] 생성형 AI 영상 공모전 - 1인 피자 과거시험
+SUMMARY:[마감] [피자먹다] 생성형 AI 영상 공모전 - 1인 피자
+  과거시험
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113180
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113180
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113180
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [피자먹다] 생성형 AI 영상 공모전 - 1인 피자 과거시험
+DESCRIPTION:[마감] [피자먹다] 생성형 AI 영상 공모전 - 1인 
+ 피자 과거시험
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dormitory:285081@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[마감] 2027학년도 학생생활관 기혼자숙소 입주학생 모집 안내
-URL:https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285081
-DESCRIPTION:원문에서 꼭 확인하세요. https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285081
+SUMMARY:[마감] 2027학년도 학생생활관 기혼자숙소 입주학생
+  모집 안내
+URL:https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq
+ =285081
+DESCRIPTION:원문에서 꼭 확인하세요. https://dormitory.jejunu.ac.k
+ r/dormitory/notice/notice.htm?act=view&seq=285081
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 학생생활관 기혼자숙소 입주학생 모집 안내
+DESCRIPTION:[마감] 2027학년도 학생생활관 기혼자숙소 입주
+ 학생 모집 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113178@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:[마감] 2027 ACT STAGE 젊은 클래식 연주자를 위한 무대 공모
+SUMMARY:[마감] 2027 ACT STAGE 젊은 클래식 연주자를 위한 무대
+  공모
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113178
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113178
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113178
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027 ACT STAGE 젊은 클래식 연주자를 위한 무대 공모
+DESCRIPTION:[마감] 2027 ACT STAGE 젊은 클래식 연주자를 위한 
+ 무대 공모
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112523@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] 2027 협성장학생 선발
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112523
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112523
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112523
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -105,26 +126,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dept:cms:285051@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[마감] 제주대학교 부동산관리학과 정시 모집 안내
-URL:https://cms.jejunu.ac.kr/realestate/community/fc_notice.htm?act=view&seq=285051
-DESCRIPTION:원문에서 꼭 확인하세요. https://cms.jejunu.ac.kr/realestate/community/fc_notice.htm?act=view&seq=285051
+URL:https://cms.jejunu.ac.kr/realestate/community/fc_notice.htm?act=view&se
+ q=285051
+DESCRIPTION:원문에서 꼭 확인하세요. https://cms.jejunu.ac.kr/real
+ estate/community/fc_notice.htm?act=view&seq=285051
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 제주대학교 부동산관리학과 정시 모집 안내
+DESCRIPTION:[마감] 제주대학교 부동산관리학과 정시 모집 
+ 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113160@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:[마감] 디아트원 협연자 콩쿠르 (2027)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113160
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113160
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113160
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -133,54 +158,64 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113157@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] 2027년 인문사회·예체능 AI 아이디어 경진대회
+SUMMARY:[마감] 2027년 인문사회·예체능 AI 아이디어 경진대
+ 회
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113157
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113157
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113157
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 인문사회·예체능 AI 아이디어 경진대회
+DESCRIPTION:[마감] 2027년 인문사회·예체능 AI 아이디어 경진
+ 대회
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113156@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:[마감] 한국대학교육협의회 제5기 미디어 서포터즈단 모집
+SUMMARY:[마감] 한국대학교육협의회 제5기 미디어 서포터즈
+ 단 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113156
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113156
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113156
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 한국대학교육협의회 제5기 미디어 서포터즈단 모집
+DESCRIPTION:[마감] 한국대학교육협의회 제5기 미디어 서포
+ 터즈단 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:285047@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] 2027학년도 1학기 서울대학교 교류수학 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285047
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285047
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285
+ 047
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=285047
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 1학기 서울대학교 교류수학 안내
+DESCRIPTION:[마감] 2027학년도 1학기 서울대학교 교류수학 안
+ 내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113153@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[마감] [EASTPAK] EASTPAK PACKERS 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113153
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113153
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113153
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -189,26 +224,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113152@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:[마감] 마포구학교밖청소년지원센터 정서멘토링 온기종기 6기 멘토 모집
+SUMMARY:[마감] 마포구학교밖청소년지원센터 정서멘토링 
+ 온기종기 6기 멘토 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113152
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113152
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113152
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 마포구학교밖청소년지원센터 정서멘토링 온기종기 6기 멘토 모집
+DESCRIPTION:[마감] 마포구학교밖청소년지원센터 정서멘토
+ 링 온기종기 6기 멘토 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113151@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 이비터짐 서포터즈(앱 테스터) 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113151
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113151
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113151
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -216,125 +255,156 @@ DESCRIPTION:[마감] 이비터짐 서포터즈(앱 테스터) 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dl-jnu:285026@jnu-moa
-DTSTAMP:20261231T093114Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:[마감] [1.4.부터 모집] 2027학년도 입주학생(학부재학생\, 대학원생\, 외국인) 모집 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285026
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15H
-DESCRIPTION:[마감] [1.4.부터 모집] 2027학년도 입주학생(학부재학생\, 대학원생\, 외국인) 모집 안내
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:dl-wevity:113144@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] [누코드] 제품 마케팅부터 행사 운영까지\, 누코더스 3기 앰버서더 모집
+SUMMARY:[마감] [누코드] 제품 마케팅부터 행사 운영까지\, 
+ 누코더스 3기 앰버서더 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113144
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113144
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113144
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [누코드] 제품 마케팅부터 행사 운영까지\, 누코더스 3기 앰버서더 모집
+DESCRIPTION:[마감] [누코드] 제품 마케팅부터 행사 운영까지
+ \, 누코더스 3기 앰버서더 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:285040@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:[마감] 2027학년도 1학기 부산외국어대학교 교류수학 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285040
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285040
+SUMMARY:[마감] 2027학년도 1학기 부산외국어대학교 교류수
+ 학 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285
+ 040
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=285040
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 1학기 부산외국어대학교 교류수학 안내
+DESCRIPTION:[마감] 2027학년도 1학기 부산외국어대학교 교류
+ 수학 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:285031@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] 2027학년도 1학기 전남대학교 교류수학 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285031
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285031
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285
+ 031
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=285031
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 1학기 전남대학교 교류수학 안내
+DESCRIPTION:[마감] 2027학년도 1학기 전남대학교 교류수학 안
+ 내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:285030@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:[마감] 2027학년도 1학기 강원대학교(춘천/삼척캠퍼스) 교류수학 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285030
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285030
+SUMMARY:[마감] 2027학년도 1학기 강원대학교(춘천/삼척캠퍼
+ 스) 교류수학 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285
+ 030
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=285030
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 1학기 강원대학교(춘천/삼척캠퍼스) 교류수학 안내
+DESCRIPTION:[마감] 2027학년도 1학기 강원대학교(춘천/삼척캠
+ 퍼스) 교류수학 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:285029@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:[마감] 2027학년도 직장어린이집 신입원아 모집 공고
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285029
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285029
+SUMMARY:[마감] 2027학년도 직장어린이집 신입원아 모집 공
+ 고
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285
+ 029
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=285029
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 직장어린이집 신입원아 모집 공고
+DESCRIPTION:[마감] 2027학년도 직장어린이집 신입원아 모집 
+ 공고
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:285027@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:[마감] 2027 학생생활관 입주학생(학부신입생\, 신규편입생\, 국내교류학생) 모집 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285027
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285027
+SUMMARY:[마감] 2027 학생생활관 입주학생(학부신입생\, 신규
+ 편입생\, 국내교류학생) 모집 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=285
+ 027
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=285027
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027 학생생활관 입주학생(학부신입생\, 신규편입생\, 국내교류학생) 모집 안내
+DESCRIPTION:[마감] 2027 학생생활관 입주학생(학부신입생\, 
+ 신규편입생\, 국내교류학생) 모집 안내
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-dormitory:285018@jnu-moa
+DTSTAMP:20261231T094746Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:[마감] 2027학년도 입주학생(학부신입생\, 신규편입
+ 생\, 국내교류학생) 모집 안내 [2.5.부터 모집시작]
+URL:https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq
+ =285018
+DESCRIPTION:원문에서 꼭 확인하세요. https://dormitory.jejunu.ac.k
+ r/dormitory/notice/notice.htm?act=view&seq=285018
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:[마감] 2027학년도 입주학생(학부신입생\, 신규편
+ 입생\, 국내교류학생) 모집 안내 [2.5.부터 모집시작]
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dormitory:285017@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:[마감] 2027학년도 입주학생(학부재학생\, 대학원생\, 외국인) 모집 안내 [1.4.부터 모집]
-URL:https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285017
-DESCRIPTION:원문에서 꼭 확인하세요. https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=285017
+SUMMARY:[마감] 2027학년도 입주학생(학부재학생\, 대학원생\
+ , 외국인) 모집 안내 [1.4.부터 모집]
+URL:https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq
+ =285017
+DESCRIPTION:원문에서 꼭 확인하세요. https://dormitory.jejunu.ac.k
+ r/dormitory/notice/notice.htm?act=view&seq=285017
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 입주학생(학부재학생\, 대학원생\, 외국인) 모집 안내 [1.4.부터 모집]
+DESCRIPTION:[마감] 2027학년도 입주학생(학부재학생\, 대학원
+ 생\, 외국인) 모집 안내 [1.4.부터 모집]
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113138@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] 2026 제 2회 김복남맥주 BOK PLAY 영상공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113138
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113138
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113138
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -343,54 +413,66 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113131@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:[마감] 대전청소년수련마을 청소년운영위원회 19기 신규 위원 모집
+SUMMARY:[마감] 대전청소년수련마을 청소년운영위원회 19기
+  신규 위원 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113131
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113131
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113131
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 대전청소년수련마을 청소년운영위원회 19기 신규 위원 모집
+DESCRIPTION:[마감] 대전청소년수련마을 청소년운영위원회 1
+ 9기 신규 위원 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113130@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] 대전 청년 IxR LAB 참가팀 모집 (팀 활동비 60만 원)
+SUMMARY:[마감] 대전 청년 IxR LAB 참가팀 모집 (팀 활동비 60
+ 만 원)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113130
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113130
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113130
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 대전 청년 IxR LAB 참가팀 모집 (팀 활동비 60만 원)
+DESCRIPTION:[마감] 대전 청년 IxR LAB 참가팀 모집 (팀 활동비 
+ 60만 원)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113129@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] 2027년도 통·번역 서포터즈 모집(대한적십자사 혈액관리본부) - 2027년 혈액관리본부 통·번역 서포터즈(11기) 모집
+SUMMARY:[마감] 2027년도 통·번역 서포터즈 모집(대한적십자
+ 사 혈액관리본부) - 2027년 혈액관리본부 통·번역 서포터
+ 즈(11기) 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113129
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113129
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113129
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년도 통·번역 서포터즈 모집(대한적십자사 혈액관리본부) - 2027년 혈액관리본부 통·번역 서포터즈(11기) 모집
+DESCRIPTION:[마감] 2027년도 통·번역 서포터즈 모집(대한적
+ 십자사 혈액관리본부) - 2027년 혈액관리본부 통·번역 서
+ 포터즈(11기) 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113116@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] [Champion] Team C 2기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113116
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113116
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113116
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -399,250 +481,309 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284978@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:[마감] 2027년 표준 현장실습 참여기관(기업) 모집 안내(사전조사)
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284978
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284978
+SUMMARY:[마감] 2027년 표준 현장실습 참여기관(기업) 모집 
+ 안내(사전조사)
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 978
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284978
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 표준 현장실습 참여기관(기업) 모집 안내(사전조사)
+DESCRIPTION:[마감] 2027년 표준 현장실습 참여기관(기업) 모
+ 집 안내(사전조사)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113123@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] 2027년 당진소년문화의집 청소년운영위원회 꿈아리 신규위원 모집
+SUMMARY:[마감] 2027년 당진소년문화의집 청소년운영위원회 
+ 꿈아리 신규위원 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113123
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113123
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113123
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 당진소년문화의집 청소년운영위원회 꿈아리 신규위원 모집
+DESCRIPTION:[마감] 2027년 당진소년문화의집 청소년운영위원
+ 회 꿈아리 신규위원 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113122@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:[마감] 세이브더칠드런 경인지역본부 인천/경기지역 아동권리옹호 서포터즈 활동 영세이버 18기 모집
+SUMMARY:[마감] 세이브더칠드런 경인지역본부 인천/경기지
+ 역 아동권리옹호 서포터즈 활동 영세이버 18기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113122
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113122
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113122
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 세이브더칠드런 경인지역본부 인천/경기지역 아동권리옹호 서포터즈 활동 영세이버 18기 모집
+DESCRIPTION:[마감] 세이브더칠드런 경인지역본부 인천/경기
+ 지역 아동권리옹호 서포터즈 활동 영세이버 18기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113120@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] [레디네스트] 간호대학생·간호사 대상 온라인 임상 시뮬레이션 ReadySim 서포터즈 1기 모집
+SUMMARY:[마감] [레디네스트] 간호대학생·간호사 대상 온라
+ 인 임상 시뮬레이션 ReadySim 서포터즈 1기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113120
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113120
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113120
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [레디네스트] 간호대학생·간호사 대상 온라인 임상 시뮬레이션 ReadySim 서포터즈 1기 모집
+DESCRIPTION:[마감] [레디네스트] 간호대학생·간호사 대상 
+ 온라인 임상 시뮬레이션 ReadySim 서포터즈 1기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113117@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:[마감] 규제합리화 청년 서포터즈 규리어스 2기 모집
+SUMMARY:[마감] 규제합리화 청년 서포터즈 규리어스 2기 모
+ 집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113117
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113117
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113117
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 규제합리화 청년 서포터즈 규리어스 2기 모집
+DESCRIPTION:[마감] 규제합리화 청년 서포터즈 규리어스 2기 
+ 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284956@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:[마감] 【교수학습지원센터】 2026학년도 온라인 콘텐츠 수강자\, 「우수 에세이 공모전」 참여자 모집(~1.13.)
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284956
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284956
+SUMMARY:[마감] 【교수학습지원센터】 2026학년도 온라인 콘
+ 텐츠 수강자\, 「우수 에세이 공모전」 참여자 모집(~1.13
+ .)
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 956
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284956
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 【교수학습지원센터】 2026학년도 온라인 콘텐츠 수강자\, 「우수 에세이 공모전」 참여자 모집(~1.13.)
+DESCRIPTION:[마감] 【교수학습지원센터】 2026학년도 온라인
+  콘텐츠 수강자\, 「우수 에세이 공모전」 참여자 모집(~
+ 1.13.)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284940@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:[마감] 2026학년도 2학기 사물인터넷혁신융합대학 교과목 이수자 대상 만족도 조사 참여 이벤트(~1.4.(월))
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284940
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284940
+SUMMARY:[마감] 2026학년도 2학기 사물인터넷혁신융합대학 
+ 교과목 이수자 대상 만족도 조사 참여 이벤트(~1.4.(월))
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 940
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284940
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2026학년도 2학기 사물인터넷혁신융합대학 교과목 이수자 대상 만족도 조사 참여 이벤트(~1.4.(월))
+DESCRIPTION:[마감] 2026학년도 2학기 사물인터넷혁신융합대
+ 학 교과목 이수자 대상 만족도 조사 참여 이벤트(~1.4.(월
+ ))
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113113@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:[마감] 스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)
+SUMMARY:[마감] 스마트플레이 로블록스 윈터 잼 (로블록스 
+ 게임 개발 공모전)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113113
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113113
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113113
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)
+DESCRIPTION:[마감] 스마트플레이 로블록스 윈터 잼 (로블록
+ 스 게임 개발 공모전)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113112@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:[마감] [LG유니참 쏘피] 대학생 브랜드 마케터 이지메이트 1기 모집
+SUMMARY:[마감] [LG유니참 쏘피] 대학생 브랜드 마케터 이지
+ 메이트 1기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113112
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113112
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113112
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [LG유니참 쏘피] 대학생 브랜드 마케터 이지메이트 1기 모집
+DESCRIPTION:[마감] [LG유니참 쏘피] 대학생 브랜드 마케터 이
+ 지메이트 1기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113108@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[마감] 성동구자원봉사센터 19기 교육강사 전문봉사단 모집
+SUMMARY:[마감] 성동구자원봉사센터 19기 교육강사 전문봉
+ 사단 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113108
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113108
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113108
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 성동구자원봉사센터 19기 교육강사 전문봉사단 모집
+DESCRIPTION:[마감] 성동구자원봉사센터 19기 교육강사 전문
+ 봉사단 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113106@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:[마감] 별거 아닌 경험 공모전 (총상금 30만원\, 50자부터 응모)
+SUMMARY:[마감] 별거 아닌 경험 공모전 (총상금 30만원\, 50자
+ 부터 응모)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113106
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113106
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113106
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 별거 아닌 경험 공모전 (총상금 30만원\, 50자부터 응모)
+DESCRIPTION:[마감] 별거 아닌 경험 공모전 (총상금 30만원\, 5
+ 0자부터 응모)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113096@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:[마감] 2027년 고양시대학생멘토단 GOYANG UNIV. 11기 모집
+SUMMARY:[마감] 2027년 고양시대학생멘토단 GOYANG UNIV. 11기 모
+ 집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113096
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113096
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113096
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 고양시대학생멘토단 GOYANG UNIV. 11기 모집
+DESCRIPTION:[마감] 2027년 고양시대학생멘토단 GOYANG UNIV. 11기
+  모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113095@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] AI 에이전트 갈비스 베타테스터 모집 (서포터즈 1기) - 신입 AI 집사 길들이기
+SUMMARY:[마감] AI 에이전트 갈비스 베타테스터 모집 (서포
+ 터즈 1기) - 신입 AI 집사 길들이기
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113095
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113095
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113095
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] AI 에이전트 갈비스 베타테스터 모집 (서포터즈 1기) - 신입 AI 집사 길들이기
+DESCRIPTION:[마감] AI 에이전트 갈비스 베타테스터 모집 (서
+ 포터즈 1기) - 신입 AI 집사 길들이기
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113089@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] 6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)
+SUMMARY:[마감] 6주만에 책쓰기 프로젝트 60기 모집 (2027 신
+ 년 작가 모집)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113089
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113089
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113089
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)
+DESCRIPTION:[마감] 6주만에 책쓰기 프로젝트 60기 모집 (2027 
+ 신년 작가 모집)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284925@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] <2027 지방청년인재 재외공관 파견자 모집 안내>
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284925
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284925
+SUMMARY:[마감] <2027 지방청년인재 재외공관 파견자 모집 안
+ 내>
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 925
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284925
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] <2027 지방청년인재 재외공관 파견자 모집 안내>
+DESCRIPTION:[마감] <2027 지방청년인재 재외공관 파견자 모집
+  안내>
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-clip:284924@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] <2027 지방청년인재 재외공관 파견자 모집 안내>(모집 기한 ~27년 1월 7일)
+SUMMARY:[마감] <2027 지방청년인재 재외공관 파견자 모집 안
+ 내>(모집 기한 ~27년 1월 7일)
 URL:https://clip.jejunu.ac.kr/clip/community/notice.htm?act=view&seq=284924
-DESCRIPTION:원문에서 꼭 확인하세요. https://clip.jejunu.ac.kr/clip/community/notice.htm?act=view&seq=284924
+DESCRIPTION:원문에서 꼭 확인하세요. https://clip.jejunu.ac.kr/cli
+ p/community/notice.htm?act=view&seq=284924
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] <2027 지방청년인재 재외공관 파견자 모집 안내>(모집 기한 ~27년 1월 7일)
+DESCRIPTION:[마감] <2027 지방청년인재 재외공관 파견자 모집
+  안내>(모집 기한 ~27년 1월 7일)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113088@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:[마감] 제 1회 밸류파인더 X 한국투자신탁운용 ACE ETF 대학생 리서치 챌린지 대회
+SUMMARY:[마감] 제 1회 밸류파인더 X 한국투자신탁운용 ACE ET
+ F 대학생 리서치 챌린지 대회
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113088
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113088
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113088
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 제 1회 밸류파인더 X 한국투자신탁운용 ACE ETF 대학생 리서치 챌린지 대회
+DESCRIPTION:[마감] 제 1회 밸류파인더 X 한국투자신탁운용 AC
+ E ETF 대학생 리서치 챌린지 대회
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113085@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:[마감] 우분투하우스 AI 영상 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113085
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113085
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113085
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -651,12 +792,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113081@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] [타라티피에스] 툴디 서포터즈 15기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113081
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113081
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113081
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -665,68 +807,81 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113066@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:[마감] 2028 G20 정상회의 인천유치 넥스트(청년) 서포터즈단 모집﻿
+SUMMARY:[마감] 2028 G20 정상회의 인천유치 넥스트(청년) 서
+ 포터즈단 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113066
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113066
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113066
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2028 G20 정상회의 인천유치 넥스트(청년) 서포터즈단 모집﻿
+DESCRIPTION:[마감] 2028 G20 정상회의 인천유치 넥스트(청년) 
+ 서포터즈단 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113060@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] 신세계백화점 커뮤니티 대학생 서포터즈 7기 모집
+SUMMARY:[마감] 신세계백화점 커뮤니티 대학생 서포터즈 7
+ 기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113060
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113060
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113060
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 신세계백화점 커뮤니티 대학생 서포터즈 7기 모집
+DESCRIPTION:[마감] 신세계백화점 커뮤니티 대학생 서포터즈
+  7기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113059@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 대학생신재생에너지기자단 31기 단원 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113059
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113059
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113059
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 대학생신재생에너지기자단 31기 단원 모집
+DESCRIPTION:[마감] 대학생신재생에너지기자단 31기 단원 모
+ 집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284841@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:[마감] [우양재단] 2027년 우양재단 신규장학생(마루\, 나래\, 다솜) 모집 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284841
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284841
+SUMMARY:[마감] [우양재단] 2027년 우양재단 신규장학생(마루
+ \, 나래\, 다솜) 모집 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 841
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284841
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [우양재단] 2027년 우양재단 신규장학생(마루\, 나래\, 다솜) 모집 안내
+DESCRIPTION:[마감] [우양재단] 2027년 우양재단 신규장학생(
+ 마루\, 나래\, 다솜) 모집 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113058@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] VIVID RE:PLAY 2.5 AI 영상 창작 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113058
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113058
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113058
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -735,54 +890,63 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113053@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[마감] 서울특별시 치과의사회 대학생 홍보단 설덴프(서울덴탈프렌즈) 4기 모집
+SUMMARY:[마감] 서울특별시 치과의사회 대학생 홍보단 설덴
+ 프(서울덴탈프렌즈) 4기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113053
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113053
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113053
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 서울특별시 치과의사회 대학생 홍보단 설덴프(서울덴탈프렌즈) 4기 모집
+DESCRIPTION:[마감] 서울특별시 치과의사회 대학생 홍보단 
+ 설덴프(서울덴탈프렌즈) 4기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284819@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] EY한영-JA Growth to Professional 2027 대학생 참여자 모집 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284819
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284819
+SUMMARY:[마감] EY한영-JA Growth to Professional 2027 대학생 참여
+ 자 모집 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 819
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284819
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] EY한영-JA Growth to Professional 2027 대학생 참여자 모집 안내
+DESCRIPTION:[마감] EY한영-JA Growth to Professional 2027 대학생 참
+ 여자 모집 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113048@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:[마감] 2027년 iM대학생홍보대사 ﻿모집
+SUMMARY:[마감] 2027년 iM대학생홍보대사 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113048
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113048
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113048
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 iM대학생홍보대사 ﻿모집
+DESCRIPTION:[마감] 2027년 iM대학생홍보대사 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113047@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 제20기 행복공감봉사단 모집 (~01/03)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113047
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113047
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113047
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -791,124 +955,152 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113043@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:[마감] 세이브더칠드런 서부지역본부 전북지역 아동권리옹호 서포터즈 활동 영세이버 18기 모집
+SUMMARY:[마감] 세이브더칠드런 서부지역본부 전북지역 아
+ 동권리옹호 서포터즈 활동 영세이버 18기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113043
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113043
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113043
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 세이브더칠드런 서부지역본부 전북지역 아동권리옹호 서포터즈 활동 영세이버 18기 모집
+DESCRIPTION:[마감] 세이브더칠드런 서부지역본부 전북지역 
+ 아동권리옹호 서포터즈 활동 영세이버 18기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113040@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:[마감] 한국심장재단 대학생기자단 10기 모집 (내용수정)
+SUMMARY:[마감] 한국심장재단 대학생기자단 10기 모집 (내용
+ 수정)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113040
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113040
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113040
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 한국심장재단 대학생기자단 10기 모집 (내용수정)
+DESCRIPTION:[마감] 한국심장재단 대학생기자단 10기 모집 (
+ 내용수정)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284774@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] [학생상담센터] 겨울방학맞이 개인상담 신청 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284774
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284774
+SUMMARY:[마감] [학생상담센터] 겨울방학맞이 개인상담 신
+ 청 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 774
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284774
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [학생상담센터] 겨울방학맞이 개인상담 신청 안내
+DESCRIPTION:[마감] [학생상담센터] 겨울방학맞이 개인상담 
+ 신청 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284760@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:[마감] 제31회 (재)부산진구장학회 일반장학생 선발계획 알림
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284760
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284760
+SUMMARY:[마감] 제31회 (재)부산진구장학회 일반장학생 선발
+ 계획 알림
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 760
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284760
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 제31회 (재)부산진구장학회 일반장학생 선발계획 알림
+DESCRIPTION:[마감] 제31회 (재)부산진구장학회 일반장학생 
+ 선발계획 알림
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-youth:1335@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] 그랜드하얏트제주 / 호텔 객실부 프론트 경력사원 채용(~1.31.)
+SUMMARY:[마감] 그랜드하얏트제주 / 호텔 객실부 프론트 경
+ 력사원 채용(~1.31.)
 URL:https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1335
-DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1335
+DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/boa
+ rd.php?bo_table=1_2_2_1&wr_id=1335
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 그랜드하얏트제주 / 호텔 객실부 프론트 경력사원 채용(~1.31.)
+DESCRIPTION:[마감] 그랜드하얏트제주 / 호텔 객실부 프론트 
+ 경력사원 채용(~1.31.)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-youth:1334@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] 그랜드하얏트제주 / 호텔 식음료부(F&B) 사원 채용(~1.31.)
+SUMMARY:[마감] 그랜드하얏트제주 / 호텔 식음료부(F&B) 사원
+  채용(~1.31.)
 URL:https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1334
-DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1334
+DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/boa
+ rd.php?bo_table=1_2_2_1&wr_id=1334
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 그랜드하얏트제주 / 호텔 식음료부(F&B) 사원 채용(~1.31.)
+DESCRIPTION:[마감] 그랜드하얏트제주 / 호텔 식음료부(F&B) 
+ 사원 채용(~1.31.)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-youth:1333@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] 그랜드하얏트제주 / 호텔 급여담당 주임~대리급 경력직 채용(~1.31.)
+SUMMARY:[마감] 그랜드하얏트제주 / 호텔 급여담당 주임~대
+ 리급 경력직 채용(~1.31.)
 URL:https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1333
-DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1333
+DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/boa
+ rd.php?bo_table=1_2_2_1&wr_id=1333
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 그랜드하얏트제주 / 호텔 급여담당 주임~대리급 경력직 채용(~1.31.)
+DESCRIPTION:[마감] 그랜드하얏트제주 / 호텔 급여담당 주임~
+ 대리급 경력직 채용(~1.31.)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dept:cms:284701@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] [ 미래융합대학 - 실버케어복지학과 ] 2027학년도 미래융합대학 실버케어복지학과 정시모집 안내
-URL:https://cms.jejunu.ac.kr/silverwelfare/community/fc_notice.htm?act=view&seq=284701
-DESCRIPTION:원문에서 꼭 확인하세요. https://cms.jejunu.ac.kr/silverwelfare/community/fc_notice.htm?act=view&seq=284701
+SUMMARY:[마감] [ 미래융합대학 - 실버케어복지학과 ] 2027학
+ 년도 미래융합대학 실버케어복지학과 정시모집 안내
+URL:https://cms.jejunu.ac.kr/silverwelfare/community/fc_notice.htm?act=view
+ &seq=284701
+DESCRIPTION:원문에서 꼭 확인하세요. https://cms.jejunu.ac.kr/silv
+ erwelfare/community/fc_notice.htm?act=view&seq=284701
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [ 미래융합대학 - 실버케어복지학과 ] 2027학년도 미래융합대학 실버케어복지학과 정시모집 안내
+DESCRIPTION:[마감] [ 미래융합대학 - 실버케어복지학과 ] 2027
+ 학년도 미래융합대학 실버케어복지학과 정시모집 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113029@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 더말로지카 서포터즈 4기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113029
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113029
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113029
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -917,68 +1109,83 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284741@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] (농협은행 제주본부) Nㄷ돌핀 대학생 서포터즈 15기 모집 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284741
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284741
+SUMMARY:[마감] (농협은행 제주본부) Nㄷ돌핀 대학생 서포터
+ 즈 15기 모집 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 741
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284741
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] (농협은행 제주본부) Nㄷ돌핀 대학생 서포터즈 15기 모집 안내
+DESCRIPTION:[마감] (농협은행 제주본부) Nㄷ돌핀 대학생 서
+ 포터즈 15기 모집 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113022@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[마감] 대전광역시개발위원회 개발위 서포터즈 모집
+SUMMARY:[마감] 대전광역시개발위원회 개발위 서포터즈 모
+ 집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113022
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113022
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113022
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 대전광역시개발위원회 개발위 서포터즈 모집
+DESCRIPTION:[마감] 대전광역시개발위원회 개발위 서포터즈 
+ 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dept:gsi:284716@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:[마감] [장학] 2027년도 재일동포 장학생 모집 안내 (재일한국인본국투자협회)
+SUMMARY:[마감] [장학] 2027년도 재일동포 장학생 모집 안내 (
+ 재일한국인본국투자협회)
 URL:https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=view&seq=284716
-DESCRIPTION:원문에서 꼭 확인하세요. https://gsi.jejunu.ac.kr/gsi/community/notice.htm?act=view&seq=284716
+DESCRIPTION:원문에서 꼭 확인하세요. https://gsi.jejunu.ac.kr/gsi/
+ community/notice.htm?act=view&seq=284716
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [장학] 2027년도 재일동포 장학생 모집 안내 (재일한국인본국투자협회)
+DESCRIPTION:[마감] [장학] 2027년도 재일동포 장학생 모집 안
+ 내 (재일한국인본국투자협회)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284700@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[마감] 2027학년도 1학기 삼성꿈장학재단 신규 글로벌 희망 장학생 모집 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284700
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284700
+SUMMARY:[마감] 2027학년도 1학기 삼성꿈장학재단 신규 글로
+ 벌 희망 장학생 모집 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 700
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284700
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 1학기 삼성꿈장학재단 신규 글로벌 희망 장학생 모집 안내
+DESCRIPTION:[마감] 2027학년도 1학기 삼성꿈장학재단 신규 글
+ 로벌 희망 장학생 모집 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113015@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 키움증권 대학생 앰버서더 1기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113015
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113015
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113015
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -987,12 +1194,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113013@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2027 뉴니콘스 크리에이터(기자단) 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113013
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113013
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113013
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1001,68 +1209,82 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113010@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:[마감] 외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비
+SUMMARY:[마감] 외국어 자격증 취득하고 취업·진학 경쟁력 
+ 높이자! 대교랭귀지스퀘어 외국어 자격증 준비
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113010
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113010
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113010
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비
+DESCRIPTION:[마감] 외국어 자격증 취득하고 취업·진학 경쟁
+ 력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:113001@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] 강남청소년센터 2027년 대학생서포터즈 포롱 6기 모집
+SUMMARY:[마감] 강남청소년센터 2027년 대학생서포터즈 포롱
+  6기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=113001
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=113001
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=113001
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 강남청소년센터 2027년 대학생서포터즈 포롱 6기 모집
+DESCRIPTION:[마감] 강남청소년센터 2027년 대학생서포터즈 
+ 포롱 6기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112995@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:[마감] 제3회 화성시 영아티스트 콩쿠르 참가자 모집
+SUMMARY:[마감] 제3회 화성시 영아티스트 콩쿠르 참가자 모
+ 집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112995
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112995
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112995
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 제3회 화성시 영아티스트 콩쿠르 참가자 모집
+DESCRIPTION:[마감] 제3회 화성시 영아티스트 콩쿠르 참가자 
+ 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284659@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] 2027년 「지방 국립대학 전액 장학금」 시행 안내 (2027년 이후 신입학생 대상)
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284659
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284659
+SUMMARY:[마감] 2027년 「지방 국립대학 전액 장학금」 시행 
+ 안내 (2027년 이후 신입학생 대상)
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 659
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284659
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 「지방 국립대학 전액 장학금」 시행 안내 (2027년 이후 신입학생 대상)
+DESCRIPTION:[마감] 2027년 「지방 국립대학 전액 장학금」 시
+ 행 안내 (2027년 이후 신입학생 대상)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112991@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 언니의파우치 서포터즈 15기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112991
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112991
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112991
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1071,12 +1293,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112989@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2027년 나를 그리다 청.사.진. 참여자 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112989
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112989
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112989
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1085,40 +1308,46 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112978@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 2026 남이섬 AI 영상 광고 숏폼 겨울 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112978
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112978
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112978
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2026 남이섬 AI 영상 광고 숏폼 겨울 공모전
+DESCRIPTION:[마감] 2026 남이섬 AI 영상 광고 숏폼 겨울 공모
+ 전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112588@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:[마감] 창업천재를 찾습니다. 3억원의 주인공이 되세요
+SUMMARY:[마감] 창업천재를 찾습니다. 3억원의 주인공이 되
+ 세요
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112588
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112588
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112588
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 창업천재를 찾습니다. 3억원의 주인공이 되세요
+DESCRIPTION:[마감] 창업천재를 찾습니다. 3억원의 주인공이 
+ 되세요
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112972@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 제25회 시작신인상 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112972
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112972
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112972
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1127,40 +1356,48 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dept:journalism:284529@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:[마감] [중요] 2026학년도 전기(2027. 2. 19.) 졸업-학사학위취득유예 및 학업연장 신청 안내
-URL:https://journalism.jejunu.ac.kr/journalism/index/degree/notice.htm?act=view&seq=284529
-DESCRIPTION:원문에서 꼭 확인하세요. https://journalism.jejunu.ac.kr/journalism/index/degree/notice.htm?act=view&seq=284529
+SUMMARY:[마감] [중요] 2026학년도 전기(2027. 2. 19.) 졸업-학사
+ 학위취득유예 및 학업연장 신청 안내
+URL:https://journalism.jejunu.ac.kr/journalism/index/degree/notice.htm?act=
+ view&seq=284529
+DESCRIPTION:원문에서 꼭 확인하세요. https://journalism.jejunu.ac.
+ kr/journalism/index/degree/notice.htm?act=view&seq=284529
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [중요] 2026학년도 전기(2027. 2. 19.) 졸업-학사학위취득유예 및 학업연장 신청 안내
+DESCRIPTION:[마감] [중요] 2026학년도 전기(2027. 2. 19.) 졸업-학
+ 사학위취득유예 및 학업연장 신청 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112937@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[마감] 2027 대구핫페스티벌 시민기획단 핫메이커스 모집
+SUMMARY:[마감] 2027 대구핫페스티벌 시민기획단 핫메이커스
+  모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112937
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112937
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112937
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027 대구핫페스티벌 시민기획단 핫메이커스 모집
+DESCRIPTION:[마감] 2027 대구핫페스티벌 시민기획단 핫메이
+ 커스 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112930@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] World ARTFESTA 2027 아트링커 7기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112930
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112930
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112930
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1169,82 +1406,98 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112929@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:[마감] 한국AI융합사회복지평생교육협회 자원봉사자(경기북부) 모집
+SUMMARY:[마감] 한국AI융합사회복지평생교육협회 자원봉사
+ 자(경기북부) 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112929
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112929
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112929
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 한국AI융합사회복지평생교육협회 자원봉사자(경기북부) 모집
+DESCRIPTION:[마감] 한국AI융합사회복지평생교육협회 자원봉
+ 사자(경기북부) 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-youth:1331@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:[마감] 제주더큰내일센터 / 탐나는인재 14기 모집(~1.15.)
+SUMMARY:[마감] 제주더큰내일센터 / 탐나는인재 14기 모집(~1
+ .15.)
 URL:https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1331
-DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/board.php?bo_table=1_2_2_1&wr_id=1331
+DESCRIPTION:원문에서 꼭 확인하세요. https://jejuyouth.com/bbs/boa
+ rd.php?bo_table=1_2_2_1&wr_id=1331
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 제주더큰내일센터 / 탐나는인재 14기 모집(~1.15.)
+DESCRIPTION:[마감] 제주더큰내일센터 / 탐나는인재 14기 모
+ 집(~1.15.)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112917@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:[마감] [문화체육관광부] 대한민국 바로알림단 22기 모집
+SUMMARY:[마감] [문화체육관광부] 대한민국 바로알림단 22기
+  모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112917
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112917
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112917
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [문화체육관광부] 대한민국 바로알림단 22기 모집
+DESCRIPTION:[마감] [문화체육관광부] 대한민국 바로알림단 2
+ 2기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112911@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[마감] 제 16기 한국환경공단 대학생 기자단 푸루미(美) 모집
+SUMMARY:[마감] 제 16기 한국환경공단 대학생 기자단 푸루미
+ (美) 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112911
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112911
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112911
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 제 16기 한국환경공단 대학생 기자단 푸루미(美) 모집
+DESCRIPTION:[마감] 제 16기 한국환경공단 대학생 기자단 푸
+ 루미(美) 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112908@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] 2027년 DB김준기문화재단 장학생 드림리더 4기 모집
+SUMMARY:[마감] 2027년 DB김준기문화재단 장학생 드림리더 4
+ 기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112908
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112908
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112908
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 DB김준기문화재단 장학생 드림리더 4기 모집
+DESCRIPTION:[마감] 2027년 DB김준기문화재단 장학생 드림리더
+  4기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112262@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[마감] 폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112262
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112262
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112262
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1253,12 +1506,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112240@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 제1회 ALONA 웹소설 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112240
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112240
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112240
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1267,68 +1521,80 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:111899@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-SUMMARY:[마감] 농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전
+SUMMARY:[마감] 농업가치 확산을 위한 농심천심 대학(원)생 
+ 논문 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=111899
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=111899
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=111899
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전
+DESCRIPTION:[마감] 농업가치 확산을 위한 농심천심 대학(원)
+ 생 논문 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112862@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:[마감] 제6회 전국 장애-비장애 대학(원)생 창업경진대회
+SUMMARY:[마감] 제6회 전국 장애-비장애 대학(원)생 창업경
+ 진대회
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112862
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112862
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112862
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 제6회 전국 장애-비장애 대학(원)생 창업경진대회
+DESCRIPTION:[마감] 제6회 전국 장애-비장애 대학(원)생 창업
+ 경진대회
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112853@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:[마감] 무신사 스튜디오 대학생 AI 브랜드 필름 공모전
+SUMMARY:[마감] 무신사 스튜디오 대학생 AI 브랜드 필름 공
+ 모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112853
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112853
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112853
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 무신사 스튜디오 대학생 AI 브랜드 필름 공모전
+DESCRIPTION:[마감] 무신사 스튜디오 대학생 AI 브랜드 필름 
+ 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112851@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 2027 청소년 활동 기획단 유닛(YOUNIT) 1기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112851
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112851
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112851
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027 청소년 활동 기획단 유닛(YOUNIT) 1기 모집
+DESCRIPTION:[마감] 2027 청소년 활동 기획단 유닛(YOUNIT) 1기 
+ 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dept:ifdk:284297@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] 2027학년도 1학기 복수전공 신청 안내
 URL:https://ifdk.jejunu.ac.kr/ifdk/community/notice.htm?act=view&seq=284297
-DESCRIPTION:원문에서 꼭 확인하세요. https://ifdk.jejunu.ac.kr/ifdk/community/notice.htm?act=view&seq=284297
+DESCRIPTION:원문에서 꼭 확인하세요. https://ifdk.jejunu.ac.kr/ifd
+ k/community/notice.htm?act=view&seq=284297
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1337,12 +1603,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112840@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[마감] 계란공룡 동화 리메이크 스토리 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112840
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112840
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112840
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1351,54 +1618,67 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284284@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:[마감] 2027학년도 1학기 복수전공(융합전공) 신청 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284284
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284284
+SUMMARY:[마감] 2027학년도 1학기 복수전공(융합전공) 신청 
+ 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 284
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284284
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 1학기 복수전공(융합전공) 신청 안내
+DESCRIPTION:[마감] 2027학년도 1학기 복수전공(융합전공) 신
+ 청 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284280@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:[마감] [용운장학재단] 2027학년도 40기 장학생(학부 2학년) 공개 모집 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284280
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284280
+SUMMARY:[마감] [용운장학재단] 2027학년도 40기 장학생(학부 
+ 2학년) 공개 모집 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 280
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284280
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [용운장학재단] 2027학년도 40기 장학생(학부 2학년) 공개 모집 안내
+DESCRIPTION:[마감] [용운장학재단] 2027학년도 40기 장학생(학
+ 부 2학년) 공개 모집 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jnu:284264@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:[마감] 2027학년도 학생생활관 입주학생 모집 일정 및 제출서류 사전 안내
-URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284264
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284264
+SUMMARY:[마감] 2027학년도 학생생활관 입주학생 모집 일정 
+ 및 제출서류 사전 안내
+URL:https://www.jejunu.ac.kr/ara/noticesurvey/outEvent.htm?act=view&seq=284
+ 264
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/ara/
+ noticesurvey/outEvent.htm?act=view&seq=284264
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 학생생활관 입주학생 모집 일정 및 제출서류 사전 안내
+DESCRIPTION:[마감] 2027학년도 학생생활관 입주학생 모집 일
+ 정 및 제출서류 사전 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112821@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:[마감] [GIORDANO] 2027 GIO CREW 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112821
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112821
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112821
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1407,26 +1687,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112820@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
-SUMMARY:[마감] 2027학년도 학교폭력 피해학생 정서지원 대학생 멘토 모집(전남광주통합특별시)
+SUMMARY:[마감] 2027학년도 학교폭력 피해학생 정서지원 대
+ 학생 멘토 모집(전남광주통합특별시)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112820
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112820
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112820
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027학년도 학교폭력 피해학생 정서지원 대학생 멘토 모집(전남광주통합특별시)
+DESCRIPTION:[마감] 2027학년도 학교폭력 피해학생 정서지원 
+ 대학생 멘토 모집(전남광주통합특별시)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112817@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 아르콘의 AI디어 어워즈
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112817
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112817
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112817
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1435,26 +1719,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112805@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:[마감] 2026 천안시 AI 기본사회를 위한 아이디어 경진대회
+SUMMARY:[마감] 2026 천안시 AI 기본사회를 위한 아이디어 경
+ 진대회
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112805
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112805
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112805
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2026 천안시 AI 기본사회를 위한 아이디어 경진대회
+DESCRIPTION:[마감] 2026 천안시 AI 기본사회를 위한 아이디어 
+ 경진대회
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112785@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 봄날엔 Ai런 맛 어때 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112785
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112785
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112785
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1463,68 +1751,81 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112777@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:[마감] [전국] 아름다운가게 대학생 자원봉사자 모집
+SUMMARY:[마감] [전국] 아름다운가게 대학생 자원봉사자 모
+ 집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112777
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112777
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112777
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [전국] 아름다운가게 대학생 자원봉사자 모집
+DESCRIPTION:[마감] [전국] 아름다운가게 대학생 자원봉사자 
+ 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112772@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:[마감] [크리에이터클럽] 포트폴리오 뽐내기 챌린지
+SUMMARY:[마감] [크리에이터클럽] 포트폴리오 뽐내기 챌린
+ 지
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112772
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112772
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112772
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [크리에이터클럽] 포트폴리오 뽐내기 챌린지
+DESCRIPTION:[마감] [크리에이터클럽] 포트폴리오 뽐내기 챌
+ 린지
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112768@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:[마감] 가지고 있던 원고\, 복붙했더니 내 책이 나왔다!
+SUMMARY:[마감] 가지고 있던 원고\, 복붙했더니 내 책이 나
+ 왔다!
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112768
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112768
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112768
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 가지고 있던 원고\, 복붙했더니 내 책이 나왔다!
+DESCRIPTION:[마감] 가지고 있던 원고\, 복붙했더니 내 책이 
+ 나왔다!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112750@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
-SUMMARY:[마감] 더매진 비영리 장학플랫폼 창업 멤버 상시 모집
+SUMMARY:[마감] 더매진 비영리 장학플랫폼 창업 멤버 상시 
+ 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112750
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112750
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112750
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 더매진 비영리 장학플랫폼 창업 멤버 상시 모집
+DESCRIPTION:[마감] 더매진 비영리 장학플랫폼 창업 멤버 상
+ 시 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112736@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] ZENprep Global AI Marketing Challenge
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112736
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112736
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112736
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1533,12 +1834,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112722@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] 2027년 안성시청소년참여위원회 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112722
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112722
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112722
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1547,26 +1849,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:110179@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:[마감] 7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)
+SUMMARY:[마감] 7th Da-Ho Award Asian International Short Film Competition
+ (단편영화 공모전)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=110179
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=110179
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=110179
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)
+DESCRIPTION:[마감] 7th Da-Ho Award Asian International Short Film Competi
+ tion(단편영화 공모전)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112589@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112589
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112589
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1575,26 +1881,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:111812@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:[마감] 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!
+SUMMARY:[마감] 공모전 준비 중이라면? AI 교정 서비스 [교정
+ 의 신]과 함께!
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=111812
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!
+DESCRIPTION:[마감] 공모전 준비 중이라면? AI 교정 서비스 [
+ 교정의 신]과 함께!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:110826@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2026 제1회 KIBE 융합디자인 공모전
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=110826
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=110826
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=110826
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1603,26 +1913,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112663@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[마감] 2027년 대구광역시청소년수련원 청소년운영위원회 리어카 22기 모집
+SUMMARY:[마감] 2027년 대구광역시청소년수련원 청소년운영
+ 위원회 리어카 22기 모집
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112663
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112663
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112663
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] 2027년 대구광역시청소년수련원 청소년운영위원회 리어카 22기 모집
+DESCRIPTION:[마감] 2027년 대구광역시청소년수련원 청소년운
+ 영위원회 리어카 22기 모집
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112658@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 내가 다녀온 핫플 영상 공모전 (2차)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112658
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112658
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112658
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1631,12 +1945,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-wevity:112646@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] 2027 제17회 DB보험 금융 공모전 (IFC)
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112646
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=find&s=1&gbn=view&ix=112646
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.wevity.com/?c=fin
+ d&s=1&gbn=view&ix=112646
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
@@ -1645,97 +1960,119 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-dormitory:283595@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:[마감] [11.24.~1.7.]2027년 1학기 국가장학금 1차 신청 안내
-URL:https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=283595
-DESCRIPTION:원문에서 꼭 확인하세요. https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq=283595
+SUMMARY:[마감] [11.24.~1.7.]2027년 1학기 국가장학금 1차 신청 
+ 안내
+URL:https://dormitory.jejunu.ac.kr/dormitory/notice/notice.htm?act=view&seq
+ =283595
+DESCRIPTION:원문에서 꼭 확인하세요. https://dormitory.jejunu.ac.k
+ r/dormitory/notice/notice.htm?act=view&seq=283595
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15H
-DESCRIPTION:[마감] [11.24.~1.7.]2027년 1학기 국가장학금 1차 신청 안내
+DESCRIPTION:[마감] [11.24.~1.7.]2027년 1학기 국가장학금 1차 신
+ 청 안내
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2026-12-28-9f9d1cd9@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270119
 SUMMARY:[학사] 동기계절수업 개강
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-01-04-17cf15d7@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:[학사] (대학원) 2학기 석·박사학위논문 제출
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-01-05-bd5c6fc5@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270109
 SUMMARY:[학사] 2027학년도 전과 신청 기간
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-01-06-81ec9afc@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270114
 SUMMARY:[학사] 2027학년도 1학기 재입학 신청 기간
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-01-18-6d134487@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:[학사] 동기계절수업 종강
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-02-02-cb4bf5d2@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270205
 SUMMARY:[학사] 2027학년도 1학기 희망과목담기 기간(재학생)
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-02-10-0f3d57bb@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270213
 SUMMARY:[학사] 2027학년도 1학기 수강신청 기간(재학생)
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-02-19-2392c63d@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:[학사] 2026학년도 전기 학위수여식(제71회)
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ac-2027-02-24-3ad3a01f@jnu-moa
-DTSTAMP:20261231T093114Z
+DTSTAMP:20261231T094746Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270227
 SUMMARY:[학사] 2027학년도 1학기 수강신청 기간(신입생)
-URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
-DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/academic.htm?year=2026
+URL:https://www.jejunu.ac.kr/admission/eduguide/degree/academyschedule/acad
+ emic.htm?year=2026
+DESCRIPTION:원문에서 꼭 확인하세요. https://www.jejunu.ac.kr/admi
+ ssion/eduguide/degree/academyschedule/academic.htm?year=2026
 END:VEVENT
 END:VCALENDAR

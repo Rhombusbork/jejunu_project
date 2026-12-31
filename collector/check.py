@@ -187,6 +187,9 @@ def blocked(items):
     return out
 
 
+_UNSEEN = re.compile("[\x00-\x1f\x7f\u200b\u200c\u2060\ufeff]")      # 눈에 안 보이는 글자. RSS 가 깨지고 검색이 안 된다 (\u200d 는 이모지를 잇는 글자라 둔다)
+
+
 def check_items(items, title_deadline, now, fresh=()):
     """글 목록을 검사해 틀린 칸을 비운다 → (남긴 글, 걸린 것 [(번호, 칸, 값, 이유)]).
     title_deadline: collect.deadline_from_title. fresh: 이번에 새로 받은 글 번호(위비티 D-N 대조용)"""
@@ -196,6 +199,11 @@ def check_items(items, title_deadline, now, fresh=()):
         iid = it.get("id")
         if not iid or not str(it.get("title") or "").strip() or not re.match(r"https?://", str(it.get("url") or "")):
             bad.append((iid or "?", "item", None, "번호·제목·링크가 없음"))
+            continue
+        it["title"] = re.sub(r"\s+", " ", _UNSEEN.sub(lambda m: " " if m[0] < " " else "", it["title"])).strip()
+        n, link = iid.split(":")[-1], re.search(r"[?&](?:seq|ix|wr_id)=(\d+)", it["url"])
+        if link and n.isdigit() and link[1] != n:
+            bad.append((iid, "item", None, "링크가 다른 글임"))
             continue
         p = _iso(it.get("date"))
         limit = today + timedelta(days=200 if it["source"] == "jedaero" else 1)     # jedaero 의 날짜는 접수 시작일

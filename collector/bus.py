@@ -29,6 +29,8 @@ def valid(tables):
     for k, v in tables.items():
         if not re.match(r"^[AB]_\w+$", k) or not isinstance(v, list) or not all(isinstance(t, str) and re.match(TIME, t) for t in v):
             return False
+        if any(t >= "24:00" or t[3:] > "59" for t in v) or v != sorted(set(v)):     # 없는 시각, 뒤섞이거나 겹친 시각 (12/31)
+            return False
     return any(len(v) for v in tables.values())
 
 
