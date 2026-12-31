@@ -13,7 +13,7 @@ sources.json 에 적힌 곳의 첫 페이지만 받아 site/data/items.json, mea
 쓰는 법:
   python collector/collect.py            # 수집해서 site/data 에 씀
   python collector/collect.py --cache D  # 받은 원본을 D 에 저장하고, 있으면 다시 받지 않음 (개발용)
-끝날 때 실패한 곳이 있으면 종료 코드 1 (Actions 가 실패 메일을 보내게).
+끝날 때 실패한 곳이 있으면 종료 코드 1 (Actions 가 실패 메일을 보내게). 규칙 시험이 깨져 있으면 아무것도 쓰지 않고 2.
 """
 import argparse
 import hashlib
@@ -22,6 +22,7 @@ import json
 import os
 import re
 import ssl
+import subprocess
 import sys
 import tempfile
 import time
@@ -33,6 +34,8 @@ import certifi
 import requests
 from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
+
+import check
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIRS = [ROOT / "site" / "data"]
@@ -203,10 +206,12 @@ def norm_title(t):
 
 
 # 제목 속 마감일: "(~11.18.)", "~12. 5.(금)", "12.5.까지", "마감 12/5"
+_TY = r"(?:(20\d\d(?=\s*[.\-/년])|(?<!\d)\d\d(?=\s*년)|(?<=[’'‘`])\d\d(?=\s*[.년]))\s*[.\-/년]\s*)?"    # 2027. · 27년 · '27.
+_TMD = r"(\d{1,2})\s*[.\-/월]\s*(\d{1,2})"
 DEADLINE_RES = [
-    re.compile(r"~\s*(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})(?!\d|\s*만점)"),
-    re.compile(r"(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})\.?\s*(?:\([월화수목금토일]\))?\s*(?:\d{1,2}(?::\d\d|시)\s*)?(?:까지|마감)"),
-    re.compile(r"마감\s*:?\s*(?:(20\d\d)\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})"),
+    re.compile(r"~\s*[’'‘`]?" + _TY + _TMD + r"(?!\d|\s*만점)"),
+    re.compile(_TY + _TMD + r"\s*일?\.?\s*(?:\([월화수목금토일]\))?\s*(?:\d{1,2}(?::\d\d|시)\s*)?(?:까지|마감)"),
+    re.compile(r"마감\s*:?\s*[’'‘`]?" + _TY + _TMD + r"(?!\d)"),
 ]
 
 
@@ -227,7 +232,7 @@ def deadline_from_title(title, posted):
             y, mo, d = m.group(1), int(m.group(2)), int(m.group(3))
             if not (1 <= mo <= 12 and 1 <= d <= 31):
                 continue
-            year = int(y) if y else p.year
+            year = (int(y) if len(y) == 4 else 2000 + int(y)) if y else p.year
             try:
                 dl = date(year, mo, d)
             except ValueError:
@@ -424,7 +429,7 @@ def parse_wevity(text, cfg):
         # '접수예정' 글의 D-N 은 접수 시작까지인지 마감까지인지 알 수 없어 마감일을 비운다
         dl = None if "접수예정" in row else (base + timedelta(days=int(d[1]) if d else 0)).isoformat()
         out.append(item("wevity", cfg["name"], title, f"{cfg['view']}{m[1]}", TODAY.isoformat(), id=f"wevity:{m[1]}",
-                        dept=host, deadline=dl, deadline_src="field" if dl else None,
+                        dn=int(d[1]) if d else 0, dept=host, deadline=dl, deadline_src="field" if dl else None,
                         category=(field[1].split(",")[0].strip() if field else None)))
     return out
 
@@ -881,6 +886,16 @@ def write_feeds(items, academic, cfg, deps):
 
 # ---------- 합치기 ----------
 
+def write_json(name, o):
+    """다 쓴 뒤 바꿔치기한다. 쓰다가 실패해도 지난 파일이 반쪽이 되지 않게 (12/31)"""
+    text = json.dumps(o, ensure_ascii=False, indent=1) + "\n"
+    for d in OUT_DIRS:
+        d.mkdir(parents=True, exist_ok=True)
+        tmp = d / (name + ".tmp")
+        tmp.write_text(text, encoding="utf-8")
+        os.replace(tmp, d / name)
+
+
 def load_prev(name):
     p = OUT_DIRS[0] / name
     try:
@@ -945,9 +960,19 @@ def only_chef(f):
         return 0
     print("1호관만")
     prev["restaurants"]["one"] = collect_chef(f, prev["restaurants"])
-    for d in OUT_DIRS:
-        (d / "meals.json").write_text(json.dumps(prev, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    write_json("meals.json", prev)
     return 0
+
+
+def rules_ok():
+    """규칙 시험(collector/tests, 1초 안쪽, 요청 없음)을 먼저 돌린다. 규칙이 깨졌으면 모으지 않고 지난 데이터를 그대로 둔다 (12/31).
+    PC·GitHub·손으로 돌릴 때 모두 여기를 지나므로 부르는 쪽 스크립트가 옛것이어도 걸린다."""
+    r = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", str(ROOT / "collector" / "tests")],
+                       capture_output=True, text=True, cwd=ROOT)
+    if r.returncode:
+        print(r.stderr[-3000:], file=sys.stderr)
+        print("규칙 시험 실패 — 이번에는 모으지 않음 (지난 데이터 그대로)", file=sys.stderr)
+    return r.returncode == 0
 
 
 def main():
@@ -957,6 +982,8 @@ def main():
     args = ap.parse_args()
     if args.only_chef:
         return only_chef(Fetcher(args.cache))
+    if not rules_ok():
+        return 2
 
     cfg = json.loads((ROOT / "collector" / "sources.json").read_text(encoding="utf-8"))
     deps = json.loads((OUT_DIRS[0] / "departments.json").read_text(encoding="utf-8"))
@@ -1139,6 +1166,8 @@ def main():
             uniq.append(it)
     uniq.sort(key=lambda x: (x["date"] or "", x["first_seen"]), reverse=True)
 
+    # 저장 전 검사 (12/31): 모든 정보원의 글이 여기를 지난다. 틀린 칸은 비우고 이유는 rejects.json 에
+    uniq, bad = check.check_items(uniq, deadline_from_title, NOW, fresh={it["id"] for got in fresh.values() for it in got})
     items_out = {
         "_note": "collector/collect.py 가 만든 실제 수집 데이터. 제목·날짜·링크만 저장한다. 원문은 링크에서.",
         "generated_at": NOW_S,
@@ -1225,12 +1254,10 @@ def main():
     else:
         print("  오늘 이미 받음")
 
-    for d in OUT_DIRS:
-        d.mkdir(parents=True, exist_ok=True)
-        if acad_out:
-            (d / "academic.json").write_text(json.dumps(acad_out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        (d / "items.json").write_text(json.dumps(items_out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        (d / "meals.json").write_text(json.dumps(meals_out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if acad_out:
+        write_json("academic.json", acad_out)
+    write_json("items.json", items_out)
+    write_json("meals.json", meals_out)
     # 공고문 읽어 대상 조건 뽑기 (11/29 사용자 결정: 장학·모집 글은 본문·첨부까지 연다). 실패해도 수집은 성공으로 둔다
     print("공고문 조건")
     try:
@@ -1245,13 +1272,15 @@ def main():
         ids = {it["id"] for it in uniq}
         auto = {k: v for k, v in auto.items() if k in ids}   # 사라진 글은 뺀다
         ai = {k: v for k, v in prev_ai.items() if k in ids}
+        by_id = {it["id"]: it for it in uniq}
+        for got in (auto, ai):
+            bad += check.check_conds(got, by_id, deadline_from_title)
         cond_out = {"_note": prev_c.get("_note", ""), "items": prev_c.get("items", []),
                     "_auto_note": "collector/conditions.py 가 본문·첨부(PDF·HWP)를 읽고 규칙으로 뽑은 조건. ev 는 근거 문장 조각. 화면엔 '공고문 자동'",
                     "auto": auto,
                     "_ai_note": "Actions 에서 Claude 가 공고문 글자를 읽고 채운 것(collector/ai_merge.py). 규칙이 못 찾은 칸만 쓴다. 화면엔 'AI 추정'",
                     "ai": ai}
-        for d in OUT_DIRS:
-            (d / "conditions.json").write_text(json.dumps(cond_out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        write_json("conditions.json", cond_out)
         print(f"  새로 읽음 {done}건, 남은 것 {left}건")
         # 본문·첨부에서 찾은 마감일을 제목에 마감일이 없는 글에 넣는다 (12/1). 화면엔 '공고문에서' 표시
         n_dl = 0
@@ -1270,13 +1299,17 @@ def main():
                     it["apply_start"] = x["apply_start"]
                 n_dl += 1
         if n_dl or n_old:
-            for d in OUT_DIRS:
-                (d / "items.json").write_text(json.dumps(items_out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            write_json("items.json", items_out)
             print(f"  공고문에서 찾은 마감일 {n_dl}건")
     except SystemExit:
         print("  건너뜀")
     except Exception as e:
         print(f"  조건 읽기 실패 {type(e).__name__}: {e}"[:200], file=sys.stderr)
+    old_bad = (load_prev("rejects.json") or {}).get("rejects")
+    log = check.merge_log(old_bad, bad, {it["id"] for it in uniq}, TODAY.isoformat())
+    if log != old_bad:
+        write_json("rejects.json", {"_note": "저장 전 검사(collector/check.py)가 비운 칸. 화면에는 쓰지 않는다.", "rejects": log})
+    print(f"검사에서 걸림 {len(bad)}건 (쌓인 것 {len(log)}건)")
     try:
         site_cfg = json.loads((OUT_DIRS[0] / "config.json").read_text(encoding="utf-8"))
         write_feeds(uniq, acad_out or load_prev("academic.json"), site_cfg, deps)

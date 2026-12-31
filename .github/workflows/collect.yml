@@ -116,6 +116,7 @@ jobs:
           open=$(gh issue list --state open --search "in:title $TITLE" --json number --jq '.[0].number' || true)
           if [ "${{ needs.collect.outputs.status }}" != "0" ]; then
             errs=$(python3 -c "import json;d=json.load(open('site/data/items.json'));print('\n'.join(f'- {k}: {v.get(\"error\")}' for k,v in d['sources'].items() if not v.get('ok')) or '- (공지 말고 학식·학사일정 쪽일 수 있음, 로그 확인)')")
+            if [ "${{ needs.collect.outputs.status }}" = "2" ]; then errs="- 규칙 시험(collector/tests)이 실패해 이번에는 모으지 않음"; fi
             body=$(printf '실패한 곳:\n%s\n\n실패한 곳은 이전 데이터를 그대로 보여 주고 있다. 로그: %s\n\n고치는 법은 README 의 "수집기 돌리기".' "$errs" "$RUN_URL")
             if [ -n "$open" ]; then gh issue comment "$open" --body "$body"; else gh issue create --title "$TITLE" --body "$body"; fi
           elif [ -n "$open" ]; then

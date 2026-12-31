@@ -1,0 +1,22 @@
+# 마감·조건을 읽는 규칙과 저장 전 검사의 시험 (12/31). 인터넷에 요청하지 않고 1초 안쪽.
+# 같은 시험을 collect.py 도 모으기 전에 돌린다. 깨져 있으면 모으지 않고 지난 데이터를 그대로 둔다.
+name: test
+on:
+  push:
+    paths: ["collector/**", ".github/workflows/test.yml"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r collector/requirements.txt
+      - run: python -m unittest discover -s collector/tests
+      - name: 데이터 파일이 읽히는가
+        run: python -c "import json,glob; [json.load(open(p)) for p in glob.glob('site/data/*.json')]"

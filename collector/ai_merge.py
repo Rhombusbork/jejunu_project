@@ -15,6 +15,9 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import check
+import collect
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = Path(os.environ.get("AI_DATA") or ROOT / "site" / "data")   # 시험할 때 다른 폴더
 TODAY = datetime.now(timezone(timedelta(hours=9))).date()
@@ -121,9 +124,11 @@ def main(qdir):
         r = clean_one(o, by_id[iid].get("date"))
         if not r:
             continue
+        it = by_id[iid]
+        for _, field, value, why in check.check_conds({iid: r}, by_id, collect.deadline_from_title):   # 저장 전 검사 (12/31)
+            print(f"  AI {iid}: {field} {value} 버림 ({why})")
         ai[iid] = r
         n += 1
-        it = by_id[iid]
         if r.get("deadline") and not it.get("deadline"):
             it["deadline"], it["deadline_src"], it["deadline_ev"] = r["deadline"], "ai", r.get("deadline_ev")
             if r.get("apply_start"):

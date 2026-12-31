@@ -1,0 +1,216 @@
+"""저장하기 전 검사 (12/31). 모든 정보원의 글과 공고문 조건이 site/data 에 쓰이기 전에 여기를 한 번 지난다.
+
+뽑는 규칙(conditions.py·collect.py)과 따로 짠 두 번째 눈이다. 뽑는 쪽이 틀려도 여기서 걸리면 그 칸은 비우고
+이유만 rejects.json 에 남긴다(번호·칸·값·이유. 글 내용은 적지 않음). 틀린 마감보다 빈 마감이 낫다.
+새 오류 종류를 찾으면: tests/test_check.py 에 시험 → 여기나 뽑는 규칙을 고침 → 다시 계산.
+"""
+import re
+from datetime import date, datetime, timedelta, timezone
+
+MAX_AHEAD = {"wevity": 540, "jedaero": 400}   # 글 날짜에서 마감까지 가장 먼 날수. 공모전은 1년 넘는 것도 있다
+MAX_AHEAD_ELSE = 200
+
+_D = re.compile(r"(?<![\d./])(?:[’'`‘]?(?P<y>(?:20)?\d\d)\s*[.\-/년]\s*)?(?P<m>\d{1,2})\s*(?P<s>[.\-/월])\s*(?P<d>\d{1,2})"
+                r"(?!\d|\s*/\s*\d|\.\d|\s*학년|\s*만점|\s*점)(?P<t>\s*일|\s*\.)?(?:\s*\(\s*(?P<w>[월화수목금토일])\s*\))?")
+_DAY = re.compile(r"(?P<d>\d{1,2})\s*(?:일|\.)\s*(?:\(\s*(?P<w>[월화수목금토일])\s*\))?")
+_TIME = r"[\s,]*(?:(?:오전|오후|낮|밤)?\s*\d{1,2}\s*(?::\s*\d\d|시(?:\s*\d{1,2}\s*분)?))?\s*"
+_TO = re.compile(_TIME + r"(?:부터)?\s*[~∼～〜˜–—\-]\s*")
+_END = re.compile(_TIME + r"(?:까지|마감)")
+# 날짜 앞에서 가장 가까운 '무슨 날짜인가' 말. 신청 쪽이어야 마감으로 받는다
+_OTHER = (r"수강\s*신청|(?:퇴사|환불|취소|포기|철회)(?:\s*신청)?(?:\s*(?:기한|기간))?|교육|운영|강좌|활동|근로\s*기간|근무|발표|선정|합격|증명서|"
+          r"입주\s*기간|시험|면접|개강|수업|행사|게시|이수|설명회")
+_APPLY = r"(?:신청|접수|모집|제출|지원|응모|공모|교부)(?!\s*(?:자|서|처|대상|자격|구간))|마감"
+_ROLE = re.compile(f"(?P<other>{_OTHER})|(?P<apply>{_APPLY})")
+
+
+def _iso(s):
+    try:
+        return date.fromisoformat(s) if isinstance(s, str) and len(s) == 10 else None
+    except ValueError:
+        return None
+
+
+def _tokens(t):
+    """글 조각의 날짜들 → [(월, 일, 연도|None, 요일|None, 범위 시작 자리, 끝 자리, 범위의 끝인가)]"""
+    out = []
+    for m in _D.finditer(t):
+        real = m["y"] or m["w"] or m["t"] or m["s"] == "월" or _END.match(t, m.end()) or _goes_on(t, m.end())
+        if not real:
+            continue                 # "2.4 이상", "버전 3.5" 처럼 날짜 모양이 아닌 숫자
+        y = int(m["y"]) if m["y"] else None
+        y = y + 2000 if y and y < 100 else y
+        is_end, at = bool(re.search(r"[~∼～〜]\s*$", t[: m.start()])), m.start()
+        if out and (g := _TO.match(t, out[-1][5])) and g.end() == m.start():
+            is_end, at = True, out[-1][4]
+        out.append((int(m["m"]), int(m["d"]), y, m["w"], at, m.end(), is_end))
+        g = _TO.match(t, m.end())
+        if g and not _D.match(t, g.end()) and (e := _DAY.match(t, g.end())):      # "12.23. ~ 28.(월)"
+            out.append((int(m["m"]), int(e["d"]), y, e["w"], at, e.end(), True))
+    return out
+
+
+_CLOCK = re.compile(r"\s*\d{1,2}\s*(?::\s*\d\d|시)")
+
+
+def _goes_on(t, end):
+    """날짜 뒤가 '~' 로 이어지는가(그러면 시작일). '1. 11.(월) 09:00 ~ 18:00' 처럼 시각만 이어지는 것은 아니다"""
+    m = _TO.match(t, end)
+    if m and not re.search(r"[~∼～〜]", m.group(0)) and not _D.match(t, m.end()):
+        return False             # "12. 30(수) - 학사학위…" 의 줄표는 다음 항목 표시
+    return bool(m) and not (re.search(r"\d", m.group(0)) and _CLOCK.match(t, m.end()))
+
+
+def why_not_deadline(dl, ev, title=""):
+    """근거 조각이 이 날짜를 신청 마감으로 뒷받침하지 않으면 그 이유, 뒷받침하면 None"""
+    d = _iso(dl)
+    if not d:
+        return "날짜 모양이 아님"
+    if not ev:
+        return "근거 없음"
+    t = re.sub(r"\s+", " ", ev)
+    t = re.sub(r"(?<!\d)20 (\d\d)(?=\s*[.년])", r"20\1", t)
+    why = "근거에 그 날짜가 없음"
+    for mo, day, y, wd, at, end, is_end in _tokens(t):
+        if (mo, day) != (d.month, d.day) or (y and y != d.year):
+            continue
+        if wd and "월화수목금토일"[d.weekday()] != wd:
+            why = "요일이 안 맞음"
+            continue
+        if _goes_on(t, end):
+            why = "시작일임"
+            continue
+        roles = list(_ROLE.finditer(t, max(0, at - 60), at))
+        if not roles or re.search(r"니다|시오|세요|※", t[roles[-1].end(): at]):
+            why = "신청 날짜라는 말이 없음"
+            continue
+        if roles[-1]["other"] or ("설명회" in title and roles[-1].group(0).startswith("제출")):   # 설명회 글의 시험 서류 기간
+            why = "신청이 아닌 날짜"
+            continue
+        if not (is_end or _END.match(t, end) or re.search(r"기한|마감", t[roles[-1].start(): at])):
+            why = "끝 날짜라는 말이 없음"
+            continue
+        if re.search(r"(?<!\d)2\s*차[^가-힣]{0,12}\d", t[end: end + 60]) or re.match(r"\s*,\s*\d{1,2}\s*[./월]\s*\d", t[end:]):
+            why = "날짜가 여럿"
+            continue
+        return None
+    return why
+
+
+def why_not_range(dl, posted, source=""):
+    d, p = _iso(dl), _iso(posted)
+    if not d:
+        return "날짜 모양이 아님"
+    if p and d < p - timedelta(days=1):
+        return "글 날짜보다 앞"
+    if p and d > p + timedelta(days=MAX_AHEAD.get(source, MAX_AHEAD_ELSE)):
+        return "너무 먼 날짜"
+    return None
+
+
+def why_not_cond(k, v, ev):
+    """대상 조건 한 칸: 값이 있을 수 있는 범위인가, 그 숫자가 근거에 있는가"""
+    num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+    ev = ev or ""
+    if k == "income_max":
+        if not (num(v) and 0 <= v <= 10):
+            return "범위 밖"
+        return None if re.search(rf"(?<!\d){int(v)}\s*(?:분위|구간)", ev) else "근거에 그 값이 없음"
+    if k == "gpa_min":
+        if not (num(v) and 1.0 <= v <= 4.5):
+            return "범위 밖"
+        return None if any(abs(float(x) - v) < 0.005 for x in re.findall(r"\d\.\d{1,2}", ev)) else "근거에 그 값이 없음"
+    if k == "year":
+        if not (isinstance(v, list) and v and all(num(x) and 1 <= x <= 6 for x in v)):
+            return "범위 밖"
+        return None if "학년" in ev else "근거에 그 값이 없음"
+    if k == "age_max" and not (num(v) and 15 <= v <= 60):
+        return "범위 밖"
+    return None
+
+
+def _clear_deadline(o):
+    for k in ("deadline", "deadline_src"):
+        if k in o:
+            o[k] = None
+    for k in ("deadline_ev", "deadline_v", "apply_start"):
+        o.pop(k, None)
+
+
+def check_items(items, title_deadline, now, fresh=()):
+    """글 목록을 검사해 틀린 칸을 비운다 → (남긴 글, 걸린 것 [(번호, 칸, 값, 이유)]).
+    title_deadline: collect.deadline_from_title. fresh: 이번에 새로 받은 글 번호(위비티 D-N 대조용)"""
+    keep, bad, today = [], [], now.date()
+    for it in items:
+        dn = it.pop("dn", None)
+        iid = it.get("id")
+        if not iid or not str(it.get("title") or "").strip() or not re.match(r"https?://", str(it.get("url") or "")):
+            bad.append((iid or "?", "item", None, "번호·제목·링크가 없음"))
+            continue
+        p = _iso(it.get("date"))
+        limit = today + timedelta(days=200 if it["source"] == "jedaero" else 1)     # jedaero 의 날짜는 접수 시작일
+        if not p or p.year < 2015 or p > limit:
+            bad.append((iid, "date", it.get("date"), "글 날짜가 이상함"))
+            it["date"] = str(it.get("first_seen") or today)[:10]      # 처음 본 날로 둔다
+        dl, src = it.get("deadline"), it.get("deadline_src")
+        if dl:
+            why = why_not_range(dl, it["date"], it["source"])
+            t = title_deadline(it["title"], it["date"])
+            if not why and src in ("body", "ai"):
+                why = why_not_deadline(dl, it.get("deadline_ev"), it["title"])
+            if not why and src == "title" and dl != t:
+                why = "제목과 다름"
+            if not why and src == "title":
+                d = _iso(dl)
+                wds = {x[3] for x in _tokens(it["title"]) if (x[0], x[1]) == (d.month, d.day) and x[3]}
+                if wds and "월화수목금토일"[d.weekday()] not in wds:
+                    why = "요일이 안 맞음"
+            if not why and it["source"] == "wevity" and iid in fresh:
+                # D-N 은 UTC 자정(오전 9시)에 바뀐다. 뽑는 쪽이 넘긴 N 으로 다시 셈한다
+                if dn is None or _iso(dl) != now.astimezone(timezone.utc).date() + timedelta(days=dn):
+                    why = "D-N 과 다름"
+            if why:
+                bad.append((iid, "deadline", dl, why))
+                _clear_deadline(it)
+                if t and src != "title":
+                    it["deadline"], it["deadline_src"] = t, "title"
+            elif t and t != dl:                       # 제목에 다른 마감이 적혀 있으면 제목이 이긴다
+                bad.append((iid, "deadline", dl, "제목과 다름"))
+                _clear_deadline(it)
+                it["deadline"], it["deadline_src"] = t, "title"
+        if it.get("apply_start") and not (it.get("deadline") and _iso(it["apply_start"]) and it["apply_start"] <= it["deadline"]):
+            bad.append((iid, "apply_start", it.pop("apply_start"), "시작이 끝보다 늦음"))
+        keep.append(it)
+    return keep, bad
+
+
+def check_conds(auto, by_id, title_deadline):
+    """공고문에서 뽑은 것(auto·ai) 검사. 틀린 칸을 지우고 걸린 것을 돌려준다"""
+    bad = []
+    for iid, a in auto.items():
+        it = by_id.get(iid)
+        if a.get("deadline"):
+            dl = a["deadline"]
+            why = why_not_deadline(dl, a.get("deadline_ev"), (it or a).get("title") or "")
+            if not why and it:
+                t = title_deadline(it["title"], it.get("date"))
+                why = why_not_range(dl, it.get("date"), it["source"]) or ("제목과 다름" if t and t != dl else None)
+            if why:
+                bad.append((iid, "deadline", dl, why))
+                for k in ("deadline", "deadline_ev", "apply_start"):
+                    a.pop(k, None)
+            elif a.get("apply_start") and not (_iso(a["apply_start"]) and a["apply_start"] <= dl):
+                bad.append((iid, "apply_start", a.pop("apply_start"), "시작이 끝보다 늦음"))
+        for k in list(a.get("cond") or {}):
+            why = why_not_cond(k, a["cond"][k], (a.get("ev") or {}).get(k))
+            if why:
+                bad.append((iid, k, a["cond"].pop(k), why))
+                (a.get("ev") or {}).pop(k, None)
+    return bad
+
+
+def merge_log(prev, bad, ids, today):
+    """rejects.json 에 쓸 목록. 같은 것은 처음 걸린 날을 지키고, 사라진 글의 것은 뺀다"""
+    out = {(r["id"], r["field"], str(r["value"])): r for r in (prev or []) if r["id"] in ids}
+    for iid, field, value, why in bad:
+        out.setdefault((iid, field, str(value)), {"id": iid, "field": field, "value": value, "why": why, "at": today})
+    return sorted(out.values(), key=lambda r: (r["at"], r["id"], r["field"]), reverse=True)[:300]

@@ -93,7 +93,16 @@ def hwpx_text(b):
     return "\n".join(re.sub(r"<[^>]+>", " ", z.read(n).decode("utf-8", "ignore")) for n in parts)
 
 
+def clean_text(t):
+    """HWP 는 이모지 같은 글자를 반쪽 둘로 준다. 붙여 두지 않으면 저장할 때 오류가 난다 (12/31)"""
+    return t.encode("utf-16", "surrogatepass").decode("utf-16", "replace")
+
+
 def file_text(name, b):
+    return clean_text(_file_text(name, b))
+
+
+def _file_text(name, b):
     n = name.lower()
     if b[:4] == b"%PDF" or n.endswith(".pdf"):
         return pdf_text(b)
@@ -108,7 +117,7 @@ def body_text(html):
     from bs4 import BeautifulSoup
     s = BeautifulSoup(html, "html.parser")
     el = s.select_one(".board-view .view-contents") or s.select_one(".view-contents") or s.select_one(".board-view")
-    return el.get_text(" ") if el else ""
+    return clean_text(el.get_text(" ")) if el else ""
 
 
 # ---------- 조건 뽑기 ----------
