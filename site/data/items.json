@@ -1005,8 +1005,8 @@
    "date": "2026-12-29",
    "dept": "교육혁신과",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-18",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "타 대학 수학신청원 및 취소원 서식.hwp",
@@ -1022,7 +1022,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-29T17:55:10+09:00"
+   "first_seen": "2026-12-29T17:55:10+09:00",
+   "deadline_ev": "….4 이상 인 학부 학생(재학생 및 복학예정자) 2. 신청방법 : 2027. 1. 18.(월) 18:00 까지 필요서류를 갖추어 소속학과로 신청 ( 첨부파일 참조 ) 3. 제출서류 : 타대학수학신…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:285034",
@@ -1481,8 +1483,8 @@
    "date": "2026-12-28",
    "dept": "현장실습지원센터",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-06",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "현장실습 참여기관 모집 안내문.hwpx",
@@ -1495,7 +1497,9 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-28T17:52:44+09:00",
-   "pinned": true
+   "pinned": true,
+   "deadline_ev": "…ms.gle/AQBukBaNz9wgWfhD9 ) 7. 신청 기간 : 1 차 2027. 1. 6.( 수 ) 까지 8. 문의 : 현장실습지원센터 (전화), (메일)…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284973",
@@ -2163,8 +2167,8 @@
    "date": "2026-12-24",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-29",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2-1. 2026학년도 동계방학 국가근로장학 신청서_표선우체국.hwp",
@@ -2172,7 +2176,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-24T11:48:31+09:00"
+   "first_seen": "2026-12-24T11:48:31+09:00",
+   "deadline_ev": "…: 주당 40 시간 / 시간당 12,790 원 7. 신청기간 : 2026. 12. 24.( 금 ) ~ 12. 29.( 화 ) 8. 신청방법 : (메일) ( 참여신청서 제출 )…",
+   "apply_start": "2026-12-24",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284890",
@@ -2479,8 +2486,8 @@
    "date": "2026-12-23",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-15",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "[붙임2-1] 2027년 마루 장학생 신청서.hwp",
@@ -2500,7 +2507,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-23T14:18:06+09:00"
+   "first_seen": "2026-12-23T14:18:06+09:00",
+   "deadline_ev": "…가 ’ 구간 이하 ( 중위소득 70% 이하 ) 다 . 접수기한 : 2027 년 1 월 15 일 ( 금 ) 까지 라 . 제출 및 구비서류 (26 년 12 월 1 일 이후 발급본 ) ① 장학금신청서…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284839",
@@ -2628,8 +2637,8 @@
    "date": "2026-12-22",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-24",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2-1. 2026학년도 동계방학 국가근로장학 신청서_제주신용보증재단.hwp",
@@ -2637,7 +2646,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00"
+   "first_seen": "2026-12-22T20:49:17+09:00",
+   "deadline_ev": "…: 주당 40 시간 / 시간당 12,790 원 7. 신청기간 : 2026. 12. 22.( 화 ) ~ 2026. 12. 24.( 목 ) 8. 신청방법 : (메일) 로…",
+   "apply_start": "2026-12-22",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284799",
@@ -2649,8 +2661,8 @@
    "date": "2026-12-22",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-24",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "1-1. 2026-2학기 국가근로장학 신청서_제주신용보증재단.hwp",
@@ -2658,7 +2670,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-22T20:49:17+09:00"
+   "first_seen": "2026-12-22T20:49:17+09:00",
+   "deadline_ev": "…: 주당 40 시간 / 시간당 13,290 원 7. 신청기간 : 2026. 12. 22.( 화 ) ~ 2026. 12. 24.( 목 ) 8. 신청방법 : (메일) 로…",
+   "apply_start": "2026-12-22",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284793",
@@ -3272,8 +3287,8 @@
    "date": "2026-12-21",
    "dept": "학생복지과(학생)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-03",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "N돌핀15기 모집포스터.png",
@@ -3281,7 +3296,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T18:21:29+09:00"
+   "first_seen": "2026-12-21T18:21:29+09:00",
+   "deadline_ev": "…문 ※ 2027년 N돌핀 15기 모집 안내 □ 지원서 접수 기간 : '26.12.14(월) ~ '27.01.03(일) 18시 □ 선발 인원 : 제주팀 6명 □ 선발 방법 : (1차)서류심사 → (2…",
+   "apply_start": "2026-12-14",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284738",
@@ -3293,8 +3311,8 @@
    "date": "2026-12-21",
    "dept": "학생복지과(장학)",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-28",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2026-2학기 국가근로장학 신청서_SDA삼육킨더레스트어학원.hwp",
@@ -3302,7 +3320,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T18:21:29+09:00"
+   "first_seen": "2026-12-21T18:21:29+09:00",
+   "deadline_ev": "…가능 ) 5. 근로시간 : 주당 최대 40 시간 6. 접수기간 : 2026. 12. 28.( 월 ) 18:00 까지 , 제출서류를 E-mail 로 제출 ((메일)) 7. 선발…",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284737",
@@ -3356,8 +3376,8 @@
    "date": "2026-12-21",
    "dept": "제주대학교 산학협력단",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-21",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "(서식) 2026-2학기 국가근로장학 신청서.hwp",
@@ -3365,7 +3385,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T18:21:29+09:00"
+   "first_seen": "2026-12-21T18:21:29+09:00",
+   "deadline_ev": "…1. ４. ~ 2027. 2. 19. (1명) 3. 접수기간 : (마감) ～'26. 12. 21(월)까지 ※ 접수 인원이 많을 경우 조 기 마감 , 방문 전 전화 요망 4. 모집인원 : 2 명…",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113022",
@@ -3419,7 +3441,7 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-21T12:50:19+09:00",
-   "deadline_ev": "…법 : 등기우편, 국제특급(EMS)우편만 접수 가능 - 우편접수 : 2027 년 1 월 4 일(월)~2 월 3 일(수) (응모서…",
+   "deadline_ev": "…등기우편, 국제특급(EMS)우편만 접수 가능 - 우편접수 : 2027 년 1 월 4 일(월)~2 월 3 일(수) (응모서류 도착 기준) ▪ 장학생 선발일정 - 서류심사 결과 통보 : 2027…",
    "apply_start": "2027-01-04",
    "deadline_v": 2
   },

@@ -204,6 +204,10 @@ def _clause_cond(t, head, start, end, title):
     grad_in, under_in = gr or _GRAD.search(title), ug or re.search(r"학부|대학생", ok + " " + title)
     foreign = re.search(r"외국인|유학생", ok + " " + title)
     several = bool(grad_in and under_in) or bool(foreign and (ug or gr)) or bool(re.search(r"신입|편입|입학\s*예정", ok))
+    # "재학생(대학원생 포함)", "재학생, 대학원생": 대학원생'만'이 아니다. 대학원에 붙지 않은 재학생이 따로 있으면 비운다
+    if gr and (re.match(r"\s*(?:도|까지)?\s*포함", ok[gr.end():])
+               or re.search(r"재학\s*생|대학생", re.sub(r"(?:대학원|(?:석사|박사)\s*(?:과정)?)\s*(?:재학)?\s*생", "", ok))):
+        several = True
     if several:
         pass
     elif ug:

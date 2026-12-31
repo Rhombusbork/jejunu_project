@@ -141,6 +141,7 @@ def why_not_cond(k, v, ev, heading=False):
         return "여러 무리가 같이 적힘" if re.search(r"대학원생|신입|외국인", ev) else None
     if k == "level" and v in (["학부"], ["대학원"]):
         both = re.search(r"학부|대학생", ev) and re.search(r"대학원\s*(?:재학)?\s*생|석사|박사", ev)
+        both = both or re.search(r"(?:대학원\s*생|학부\s*생)\s*(?:도|까지)?\s*포함", ev)
         return "여러 무리가 같이 적힘" if both else None
     if k == "status" and isinstance(v, list) and "휴학" not in v and "재학" in v:
         if re.search(r"복학\s*예정|휴학생?\s*(?:도|및|포함|,?\s*재학)|재학생?\s*(?:및|,|·|/|또는)\s*(?:휴학|복학|졸업|수료)", ev) and not re.search(r"제외|불가", ev):
