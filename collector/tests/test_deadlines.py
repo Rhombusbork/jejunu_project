@@ -85,13 +85,13 @@ class Stale(unittest.TestCase):
     def test_drop_stale(self):
         V = conditions.RULE_V
         dl = {"deadline": "2027-04-03", "deadline_ev": "성적 1.4/4.3", "apply_start": "2027-01-01"}
-        auto = {"a": dict(dl, cond={"year": [1]}), "b": dict(dl, v=V), "c": {"cond": {}, "v": V}}
+        auto = {"a": dict(dl, cond={"year": [1]}, cv=conditions.COND_V), "b": dict(dl, v=V), "c": {"cond": {}, "v": V}}
         body = dict(dl, deadline_src="body")
         items = [dict(body, id="a"), dict(body, id="b", deadline_v=V), dict(body, id="c", deadline_v=V),
                  dict(body, id="gone"), dict(body, id="kept", deadline_v=V),
                  {"id": "t", "deadline": "2027-01-13", "deadline_src": "title"}]
         self.assertEqual(conditions.drop_stale(auto, items), 3)
-        self.assertEqual(auto["a"], {"cond": {"year": [1]}})
+        self.assertEqual(auto["a"], {"cond": {"year": [1]}, "cv": conditions.COND_V})
         self.assertEqual(auto["b"]["deadline"], "2027-04-03")
         self.assertEqual([i["id"] for i in items if i["deadline"]], ["b", "kept", "t"])
         self.assertNotIn("deadline_ev", items[0])

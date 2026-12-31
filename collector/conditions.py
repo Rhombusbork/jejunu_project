@@ -131,99 +131,136 @@ def norm(t):
     return t
 
 
-SECTION = re.compile(r"(지원\s*자격|신청\s*자격|지원\s*대상|선발\s*대상|모집\s*대상|자격\s*요건|신청\s*대상|참가\s*자격|대\s*상\s*[:：])")
+# 12/31 다시 씀: 틀린 조건은 맞는 학생에게서 글을 숨긴다. 그래서 '신청자격 :' 같은 제목이 붙은 구절 안에서만 읽고 애매하면 비운다.
+#  - 구절은 다음 항목("2. 선발인원", "- 참여혜택:")이나 우선선발·우대 앞에서 끝난다
+#  - 여러 무리(학부생·대학원생·신입생·복학예정자…)가 같이 적힌 구절은 과정·학년·학적을 정하지 않는다
+# 시험: collector/tests/test_eligibility.py
+COND_V = 1               # 조건 규칙을 바꾸면 올린다. 저장된 결과의 cv 가 이보다 낮으면 조건을 믿지 않는다
+HEAD = re.compile(r"(?<![가-힣])(?:(?:지원|신청|응모|참가|참여|응시)\s*자격(?:\s*요건)?|자격\s*요건|"
+                  r"(?:(?:지원|선발|모집|신청|참가|참여|교육)\s*)?대\s*상(?:자)?)"
+                  r"\s*(?:\([^()]{0,20}\)\s*)?(?:[:：]|(?=[-ㅇ○●▪◦∙•※*]\s))")
+_NOT_HEAD = re.compile(r"(?:우선|우대|제외|증빙|서류|확인|졸업)[^:.]{0,8}$")
+_CLAUSE_END = re.compile(
+    r"\s(?:\d|1\d)\s*\.\s*(?=[가-힣])|우선\s*선발|우대|금년도|예시\s*\)|"
+    r"(?:선발|모집|근로|근무|운영|활동|교육|실습|접수|신청|지원|제출|참여|참가)\s*(?:예정\s*)?(?:인원|기간|기준|방법|장소|시간|서류|내용|혜택|일정|일시|절차)|"
+    r"(?:일\s*시|장\s*소|기\s*간|문\s*의|혜\s*택)\s*[:：]")
+_EXCL = re.compile(r"[^※ㅇ○●▪◦∙•*()\-]{0,120}?(?:제외|불가|안\s*됨)")
+_MIXED = re.compile(r"휴학|복학|졸업생|졸업자|기수료|수료|신입|편입|입학\s*예정|수학\s*예정|일반인|교직원|고등학생|지역\s*주민|청년|직장인|누구나")
+_GRAD = re.compile(r"대학원\s*(?:재학)?\s*생|석사|박사")
+_UNDER = re.compile(r"학부\s*(?:재학)?\s*(?:생|학생)")
+_EITHER = re.compile(r"또는|혹은|이거나|중\s*(?:하나|1개|택)|택\s*1")
 
 
-def qualify_part(t):
-    """'지원 자격' 같은 제목 뒤 700자. 없으면 앞쪽 1500자"""
-    m = SECTION.search(t)
-    return t[m.start(): m.start() + 700] if m else t[:1500]
+def clauses(t):
+    """자격 구절들 [(제목 시작, 내용 시작, 끝)]. 제목은 ':' 나 글머리표가 바로 붙은 것만"""
+    out, last = [], 0
+    for m in HEAD.finditer(t):
+        if m.start() < last or _NOT_HEAD.search(t[max(0, m.start() - 12): m.start()]):
+            continue
+        end = m.end() + 400
+        if (e := _CLAUSE_END.search(t, m.end(), end)):
+            end = e.start()
+        if (n := HEAD.search(t, m.end(), end)):
+            end = n.start()
+        if t[m.end(): end].strip():
+            out.append((m.start(), m.end(), end))
+            last = end
+    return out
 
 
-def snip(t, m, w=34):
-    a, b = max(0, m.start() - w), min(len(t), m.end() + w)
-    return ("…" if a else "") + " ".join(t[a:b].split()) + ("…" if b < len(t) else "")
+def _ev(t, head, start, m):
+    """근거: 자격 제목부터 읽은 곳까지. 멀면 가운데를 줄인다"""
+    a, b = m.start() + start, m.end() + start
+    h = t[head: start].strip()
+    tail = t[b: b + 34]
+    near = t[start: b] if b - start <= 80 else "… " + t[max(start, a - 34): b]
+    return mask(" ".join((h + " " + near + tail).split()))
 
 
-NEG = re.compile(r"^[^\n.]{0,16}?(제외|불가|안\s*됨|지원\s*불가|지급\s*불가)")
-
-
-def first_pos(pat, t):
-    """뒤에 '제외·불가'가 바로 붙은 것은 조건이 아니라 빼는 말이라 건너뛴다"""
-    for m in re.finditer(pat, t):
-        if not NEG.match(t[m.end():]):
-            return m
-    return None
-
-
-def extract(text):
-    """→ (cond, ev). cond 는 화면(elig.js)과 같은 칸 이름"""
-    t = norm(text)
-    q = qualify_part(t)
+def _clause_cond(t, head, start, end, title):
+    c = t[start:end]
+    if re.search(r"기업|기관|업체|사업장", c[:60]) and not re.search(r"학생|재학|학년", c):
+        return {}, {}
     cond, ev = {}, {}
 
-    # 소득분위: "소득분위 6분위 이내", "학자금 지원구간 8구간 이하"
-    m = re.search(r"(소득\s*분위|학자금\s*지원\s*구간|지원\s*구간|소득\s*구간)[^\n.]{0,40}?(\d{1,2})(분위|구간)\s*(이하|이내|까지)", t)
-    if m and 1 <= int(m.group(2)) <= 10:
-        cond["income_max"], ev["income_max"] = int(m.group(2)), snip(t, m)
+    def put(k, v, m):
+        cond[k], ev[k] = v, _ev(t, head, start, m)
 
-    # 평점: "3.0/4.5 이상", "평점 평균이 3.0/4.5 이상" (4.3 만점만 있으면 4.5 로 바꿔 보지 않는다)
-    m = re.search(r"(\d\.\d{1,2})/4\.5[^\n]{0,24}?이상", t) or re.search(r"(평점|평균\s*평점|학점|성적)[^\n.]{0,16}?(\d\.\d{1,2})\s*이상", t)
+    excl = " ".join(m.group(0) for m in _EXCL.finditer(c))
+    ok = _EXCL.sub(lambda m: " " * len(m.group(0)), c)        # 자리가 안 밀리게 빈칸으로
+    either = _EITHER.search(c)
+
+    inc = list(re.finditer(r"(?:분위|구간)[^\d.]{0,12}(\d{1,2})(?:분위|구간)\s*(?:이하|이내|까지)", ok))
+    if inc and not either and len({m.group(1) for m in inc}) == 1 and 0 <= int(inc[0].group(1)) <= 10:
+        put("income_max", int(inc[0].group(1)), inc[0])
+
+    # 화면의 평점 칸은 4.5 만점이다. 4.3 만점으로만 적힌 것은 바꿔 보지 않고 비운다
+    g = [(m.group(1), m) for m in re.finditer(r"(\d\.\d{1,2})/4\.5(?!\d)\s*(?:점|만점)?\s*(?:\([^()]{0,24}\)\s*)?이상", ok)]
+    g += [(m.group(1), m) for m in re.finditer(r"(?:평점|학점|성적)[^\d.]{0,16}(\d\.\d{1,2})\s*이상(?!\s*\(?\s*4\.3)", ok)]
+    if g and not either and len({float(v) for v, _ in g}) == 1 and 1.0 <= float(g[0][0]) <= 4.5:
+        put("gpa_min", float(g[0][0]), g[0][1])
+
+    ug, gr = _UNDER.search(ok), _GRAD.search(ok)
+    grad_in, under_in = gr or _GRAD.search(title), ug or re.search(r"학부|대학생", ok + " " + title)
+    foreign = re.search(r"외국인|유학생", ok + " " + title)
+    several = bool(grad_in and under_in) or bool(foreign and (ug or gr)) or bool(re.search(r"신입|편입|입학\s*예정", ok))
+    if several:
+        pass
+    elif ug:
+        put("level", ["학부"], ug)
+    elif gr:
+        put("level", ["대학원"], gr)
+
+    y = list(re.finditer(r"(?<![\d~])(\d)(?:~(\d))?학년(\s*이상)?", ok))
+    if len(y) == 1 and not grad_in and not foreign and not re.search(r"신입|편입|입학|고등|진학|진급|\d학기", ok):
+        m = y[0]
+        lo = int(m.group(1))
+        hi = int(m.group(2)) if m.group(2) else 5 if m.group(3) else lo
+        if 1 <= lo <= hi <= 6:
+            put("year", list(range(lo, min(hi, 5) + 1)), m)
+
+    # 학적: 휴학생도 되는지 분명할 때만. 졸업예정자도 재학생이라 빼는 말이 없으면 같이 둔다
+    m = re.search(r"재학\s*생|재학\s*중인", ok)
+    if m and not _MIXED.search(ok) and not foreign and not re.search(r"신입생|졸업생", title):
+        put("status", ["재학"] if re.search(r"졸업\s*(?:예정|학기)", excl) else ["재학", "졸업예정"], m)
+
+    m = re.search(r"대한민국\s*국적(?:을|의)?\s*(?:가진|소지|보유한|학생|자(?![가-힣])|인\s)", ok)
+    if m and not either and not re.search(r"보유했|재외|재일|동포|외국인", ok):
+        put("intl", False, m)
+    elif (m := re.search(r"외국인\s*(?:유학생|학생)\s*(?:만(?![가-힣])|에\s*한)", ok)):
+        put("intl", True, m)
+
+    m = re.search(r"([여남])학생\s*(?:만(?![가-힣])|에\s*한)", ok)
     if m:
-        v = float(m.group(1) if m.re.pattern.startswith("(\\d") else m.group(2))
-        if 1.0 <= v <= 4.5:
-            cond["gpa_min"], ev["gpa_min"] = v, snip(t, m)
-
-    # 학년 (지원 자격 부분에서만). 지금(가을) 공고의 "N학년 1학기 진학 예정"은 지금 N-1학년
-    years = set()
-    m = re.search(r"(\d)학년\s*1학기\s*\)?\s*(진학|진급)?\s*예정", q)
-    if m:
-        years.add(int(m.group(1)) - 1)
-        ev["year"] = snip(q, m)
-    m2 = re.search(r"(\d)학년\s*이상", q)
-    if m2:
-        lo = int(m2.group(1)) - (1 if re.search(r"진학\s*예정자?\s*포함", q) else 0)
-        years |= set(range(max(1, lo), 6))
-        ev["year"] = snip(q, m2)
-    m3 = re.search(r"(\d)~(\d)학년", q)
-    if m3 and re.search(r"→|확대", q[max(0, m3.start() - 12): m3.end() + 12]):
-        m3 = None   # "'28년 1~2학년 → …" 같은 앞으로의 계획
-    if m3 and not years:
-        years |= set(range(int(m3.group(1)), int(m3.group(2)) + 1))
-        ev["year"] = snip(q, m3)
-    if years:
-        cond["year"] = sorted(y for y in years if 1 <= y <= 5)
-
-    # 국적
-    m = re.search(r"대한민국\s*국적", q)
-    if m:
-        cond["intl"], ev["intl"] = False, snip(q, m)
-    elif (m := re.search(r"외국인\s*(유학생|학생)\s*(만|대상|에\s*한함|에\s*한하여)", q)):
-        cond["intl"], ev["intl"] = True, snip(q, m)
-
-    # 과정: 학부생만 / 대학원생만
-    ug, gr = first_pos(r"학부\s*(생|재학생|\d학년)", q), first_pos(r"대학원\s*(생|재학생)|석사\s*과정|박사\s*과정", q)
-    both = re.search(r"학부\s*(및|·|/|와|,|\(?및\)?)\s*대학원", t)
-    if both:
-        pass        # "학부 및 대학원생" → 둘 다 대상
-    elif ug and not gr:
-        cond["level"], ev["level"] = ["학부"], snip(q, ug)
-    elif gr and not ug:
-        cond["level"], ev["level"] = ["대학원"], snip(q, gr)
-
-    # 학적: 재학생 (휴학생 제외)
-    m = re.search(r"휴학\s*(생|예정자)?[^\n]{0,14}?(제외|불가)", q) or re.search(r"재학\s*생|재학\s*중인\s*(학생|자|학부생)", q)
-    if m and not m.group(0).startswith("휴학") and first_pos(r"휴학\s*생", q):
-        m = None    # "재학생 및 휴학생" 처럼 휴학생도 되는 글
-    if m:
-        cond["status"], ev["status"] = ["재학"], snip(q, m)
-
-    # 성별 (드묾): "여학생에 한함", "여학생만"
-    m = re.search(r"(여|남)학생\s*(만|에\s*한함|에\s*한하여|대상)", q)
-    if m:
-        cond["gender"], ev["gender"] = m.group(1), snip(q, m)
-
+        put("gender", m.group(1), m)
     return cond, ev
+
+
+def _extract(text, title=""):
+    """→ (cond, ev, 자격 구절이 있었나)"""
+    t = re.sub(r"\s+", " ", norm(text))
+    got = [_clause_cond(t, *c, title) for c in clauses(t)]
+    cond, ev = {}, {}
+    for k in {k for c, _ in got for k in c}:
+        have = [(c[k], e[k]) for c, e in got if k in c]
+        # 구절이 여럿이면 값이 갈리는 칸은 비운다(장학금 종류마다 자격이 다른 글)
+        if all(v == have[0][0] for v, _ in have):
+            cond[k], ev[k] = have[0]
+    return cond, ev, bool(got)
+
+
+def extract(text, title=""):
+    """→ (cond, ev). cond 는 화면(elig.js)과 같은 칸 이름"""
+    return _extract(text, title)[:2]
+
+
+def extract_all(texts, title=""):
+    """본문 → 첨부 순서로, 자격 구절이 처음 나온 글에서만 읽는다. 첨부의 다른 숫자로 메우지 않는다"""
+    for t in texts:
+        c, e, found = _extract(t, title)
+        if found:
+            return c, e
+    return {}, {}
 
 
 # ---------- 마감일 (12/1) ----------
@@ -350,6 +387,8 @@ def drop_stale(auto, items):
     """예전 규칙(v 가 RULE_V 와 다름)이 본문에서 읽은 마감을 지운다. 글을 다시 열지는 않는다. → 지운 글 수
     지운 뒤에는 collect.py 가 새 규칙으로 읽은 auto 값으로 다시 채운다"""
     for a in auto.values():
+        if a.get("cv") != COND_V:                # 예전 조건 규칙이 읽은 대상 조건도 지운다
+            a["cond"], a["ev"], a["cv"] = {}, {}, COND_V
         if a.get("deadline") and a.get("v") != RULE_V:
             for k in ("deadline", "deadline_ev", "apply_start"):
                 a.pop(k, None)
@@ -430,13 +469,8 @@ def update(f, items, prev, today, log=print, ai_done=None):
                     read.append(a["name"][:40])
             except Exception as e:
                 log(f"  조건 {it['id']}: 첨부 실패 {a['name'][:30]} {type(e).__name__}")
-        cond, ev = {}, {}
-        for t in texts:          # 본문 → 첨부 순. 먼저 찾은 것을 쓴다
-            c, e = extract(t)
-            for k, v in c.items():
-                if k not in cond:
-                    cond[k], ev[k] = v, e[k]
-        auto[it["id"]] = {"title": it["title"], "cond": cond, "ev": ev, "read": read, "checked": today, "v": RULE_V}
+        cond, ev = extract_all(texts, it["title"])
+        auto[it["id"]] = {"title": it["title"], "cond": cond, "ev": ev, "read": read, "checked": today, "v": RULE_V, "cv": COND_V}
         for t in texts:
             dl, dev = deadline(t, it.get("date"), it["title"])
             if dl:

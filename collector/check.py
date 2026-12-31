@@ -107,22 +107,47 @@ def why_not_range(dl, posted, source=""):
     return None
 
 
-def why_not_cond(k, v, ev):
-    """대상 조건 한 칸: 값이 있을 수 있는 범위인가, 그 숫자가 근거에 있는가"""
+_HEAD = re.compile(r"\s*(?:(?:지원|신청|응모|참가|참여|응시)\s*자격|자격\s*요건|(?:(?:지원|선발|모집|신청|참가|참여|교육)\s*)?대\s*상)")
+
+
+def why_not_cond(k, v, ev, heading=False):
+    """대상 조건 한 칸: 값이 있을 수 있는 범위인가, 근거가 그 값을 말하는가.
+    heading: 규칙이 뽑은 것(auto)은 근거가 자격 제목으로 시작해야 한다. AI 가 옮긴 문장에는 제목이 없을 수 있다"""
     num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
-    ev = ev or ""
+    ev = re.sub(r"\s+", " ", ev or "")
+    if heading and not _HEAD.match(ev):
+        return "자격 구절이 아님"
+    if heading and re.search(r"우선\s*선발", ev):
+        return "우선선발 조건"
     if k == "income_max":
         if not (num(v) and 0 <= v <= 10):
             return "범위 밖"
-        return None if re.search(rf"(?<!\d){int(v)}\s*(?:분위|구간)", ev) else "근거에 그 값이 없음"
+        return None if re.search(rf"(?<!\d){int(v)}\s*(?:분위|구간)\s*(?:이하|이내|까지)", ev) else "근거에 그 값이 없음"
     if k == "gpa_min":
         if not (num(v) and 1.0 <= v <= 4.5):
             return "범위 밖"
+        if "조기졸업" in ev:
+            return "신청 자격이 아닌 성적"
         return None if any(abs(float(x) - v) < 0.005 for x in re.findall(r"\d\.\d{1,2}", ev)) else "근거에 그 값이 없음"
     if k == "year":
         if not (isinstance(v, list) and v and all(num(x) and 1 <= x <= 6 for x in v)):
             return "범위 밖"
-        return None if "학년" in ev else "근거에 그 값이 없음"
+        m = re.search(r"(\d)\s*(?:~\s*(\d)\s*)?학년(\s*이상)?", ev)
+        if not m:
+            return "근거에 그 값이 없음"
+        lo, hi = int(m[1]), int(m[2] or m[1])
+        if heading and (min(v) != lo or (max(v) < 5 if m[3] else max(v) != hi)):
+            return "근거의 학년과 다름"
+        return "여러 무리가 같이 적힘" if re.search(r"대학원생|신입|외국인", ev) else None
+    if k == "level" and v in (["학부"], ["대학원"]):
+        both = re.search(r"학부|대학생", ev) and re.search(r"대학원\s*(?:재학)?\s*생|석사|박사", ev)
+        return "여러 무리가 같이 적힘" if both else None
+    if k == "status" and isinstance(v, list) and "휴학" not in v and "재학" in v:
+        if re.search(r"복학\s*예정|휴학생?\s*(?:도|및|포함|,?\s*재학)|재학생?\s*(?:및|,|·|/|또는)\s*(?:휴학|복학|졸업|수료)", ev) and not re.search(r"제외|불가", ev):
+            return "휴학·복학 학생도 됨"
+        return None
+    if k == "intl":
+        return "근거가 국적 조건이 아님" if re.search(r"보유했|재일|재외|동포|자녀가", ev) else None
     if k == "age_max" and not (num(v) and 15 <= v <= 60):
         return "범위 밖"
     return None
@@ -201,7 +226,7 @@ def check_conds(auto, by_id, title_deadline):
             elif a.get("apply_start") and not (_iso(a["apply_start"]) and a["apply_start"] <= dl):
                 bad.append((iid, "apply_start", a.pop("apply_start"), "시작이 끝보다 늦음"))
         for k in list(a.get("cond") or {}):
-            why = why_not_cond(k, a["cond"][k], (a.get("ev") or {}).get(k))
+            why = why_not_cond(k, a["cond"][k], (a.get("ev") or {}).get(k), heading="cv" in a)
             if why:
                 bad.append((iid, k, a["cond"].pop(k), why))
                 (a.get("ev") or {}).pop(k, None)
