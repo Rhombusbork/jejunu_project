@@ -1995,8 +1995,8 @@
    "date": "2026-12-24",
    "dept": "경영혁신지원실",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-29",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "(서식) 2026-2학기 국가근로장학 신청서.hwpx",
@@ -2004,7 +2004,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-24T18:48:55+09:00"
+   "first_seen": "2026-12-24T18:48:55+09:00",
+   "deadline_ev": "…1. 11.(월) ~ 2027. 2.19.(금) 5. 접수기간: 2026. 12. 24.(목) ~ 12. 29.(화) 18:00까지, 방문 접수 (마감) ※ 접수기간 내에 선발인원 미달 시 수시…",
+   "apply_start": "2026-12-24",
+   "deadline_v": 2
   },
   {
    "id": "jnu:284910",
@@ -3086,8 +3089,8 @@
    "date": "2026-12-21",
    "dept": "건강뷰티향장학과",
    "dept_board": "https://cms.jejunu.ac.kr/beauty/community/fc_notice.htm",
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2027-01-07",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "2027학년도 정시모집요강(20260901).pdf",
@@ -3095,7 +3098,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-23T07:41:33+09:00"
+   "first_seen": "2026-12-23T07:41:33+09:00",
+   "deadline_ev": "…1. 원서접수 및 전형일정 안내 구분 일시 비고 원서접수 2027. 1. 4.( 월 ) 09:00 ~ 1. 7.( 목 ) 18:00 • 제주대입학안내 홈페이지 ( https://ibsi.jej…",
+   "apply_start": "2027-01-04",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113029",
@@ -3123,8 +3129,8 @@
    "date": "2026-12-21",
    "dept": "관리자",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-30",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "26년 동계_Making Speakers 홍보 포스터.jpg",
@@ -3136,7 +3142,10 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T18:21:29+09:00"
+   "first_seen": "2026-12-21T18:21:29+09:00",
+   "deadline_ev": "…외파견) ※무료강좌 □ 장 소: 아라뮤즈홀 강의실 □ 접 수 : 2026. 12. 21.(월) 13:00 ~ 12. 30.(수) 18:00 □접수방법 : ①제주대학교 포털-교내활동-언어교육원-수…",
+   "apply_start": "2026-12-21",
+   "deadline_v": 2
   },
   {
    "id": "clip:284750",
@@ -3470,8 +3479,8 @@
    "date": "2026-12-21",
    "dept": "수의예과",
    "dept_board": null,
-   "deadline": null,
-   "deadline_src": null,
+   "deadline": "2026-12-24",
+   "deadline_src": "body",
    "attachments": [
     {
      "name": "국가근로장학 신청서.hwpx",
@@ -3479,7 +3488,9 @@
     }
    ],
    "also_posted": [],
-   "first_seen": "2026-12-21T12:50:19+09:00"
+   "first_seen": "2026-12-21T12:50:19+09:00",
+   "deadline_ev": "…가능 ) 5. 근로시간 : 주당 최대 40 시간 6. 접수기간: 2026. 12. 24.(목) 18:00까지, 제출서류를 E-mail로 제출((메일)) 7. 선발…",
+   "deadline_v": 2
   },
   {
    "id": "wevity:113015",
@@ -6140,8 +6151,7 @@
    "date": "2026-12-10",
    "dept": "학생생활관",
    "dept_board": null,
-   "deadline": "2027-01-14",
-   "deadline_src": "body",
+   "deadline_src": null,
    "attachments": [
     {
      "name": "2027학년도 학생생활관 입주학생 모집 일정 및 제출서류 사전 안내.pdf",
@@ -6150,9 +6160,7 @@
    ],
    "also_posted": [],
    "first_seen": "2026-12-11T12:49:24+09:00",
-   "deadline_ev": "…원생(신입생 및 재학생), 외국인유학생 구 분 기 간 비 고 신청 및 서류제출 2027.1. 4.(월) 09:00~1. 14.(…",
-   "apply_start": "2027-01-04",
-   "deadline_v": 2
+   "deadline": null
   },
   {
    "id": "jnu:284273",

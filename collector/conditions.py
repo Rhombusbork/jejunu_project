@@ -285,7 +285,7 @@ _TIME = r"(?:[\s,]*(?:오전|오후|낮|밤)?\s*\d{1,2}\s*(?::\s*\d\d|시(?:\s*\
 _TILDE = re.compile(_TIME + r"\s*(?:부터)?\s*[~∼～〜˜–—\-]\s*")
 _UNTIL = re.compile(_TIME + r"\s*까지")
 _ACT = r"(?:신청|접수|모집|제출|지원|응모|공모)"
-_KEY = re.compile(_ACT + r"(?:\s*(?:및|·|,)\s*(?:서류\s*)?" + _ACT + r")?\s*(?P<k>기간|기한|마감\s*일?|일정|일시|일자|방법)?")
+_KEY = re.compile(r"(?:(?:신\s+청|접\s+수|모\s+집|제\s+출|지\s+원|응\s+모|공\s+모)(?=\s*[:：])|" + _ACT + r"(?:\s*(?:및|·|,)\s*(?:서류\s*)?" + _ACT + r")?\s*(?P<k>기간|기한|마감\s*일?|일정|일시|일자|방법)?)")
 _GAP_WORDS = re.compile(r"구\s*분|일\s*시|비\s*고|내용|1\s*차|및\s*제출처|학부|대학원생?|연장")
 _NOT_APPLY = re.compile(r"퇴사|환불|취소|포기|철회|입주기간\s*연장|수강\s*$")
 
@@ -351,6 +351,22 @@ def _read(t, k, base):
     return st, end
 
 
+def _label(t, k):
+    """신청 말과 바로 앞에 붙은 말: "입주신청기간", "원서접수" """
+    return re.sub(r"\s", "", re.search(r"[가-힣]*$", t[: k.start()]).group(0) + k.group(0))
+
+
+def _other_group(t, k, end, base):
+    """똑같은 제목의 신청기간이 뒤에 또 있고 더 늦게 끝나는가 (재학생 1. 14.까지, 신입생 2. 15.까지).
+    앞 무리의 끝을 마감이라 하면 뒤 무리 학생에게 닫힌 글로 보인다"""
+    for k2 in _KEY.finditer(t, k.end()):
+        if _label(t, k2) == _label(t, k) and not _NOT_APPLY.search(t[max(0, k2.start() - 14): k2.start()]):
+            r = _read(t, k2, base)
+            if r and r[0] and r[1] > end:
+                return True
+    return False
+
+
 def mask(t):
     """근거 조각은 공개 저장소에 올라간다: 전화번호·메일 주소는 가린다"""
     t = re.sub(r"\(?0\d{1,2}\)?\s*[-.)]\s*\d{3,4}\s*[-.]\s*\d{4}(?:\s*[,~]\s*\d{4})*", "(전화)", t)
@@ -384,6 +400,9 @@ def deadline(text, posted, title=""):
             continue
         if st and (end - st).days <= 120:
             DEADLINE_START[0] = st.isoformat()
+        if _other_group(t, k, end, base):
+            DEADLINE_START[0] = None
+            return None, ""
         a, b = max(0, k.start() - 30), k.end() + 75        # 끝 날짜까지 보이게
         return end.isoformat(), ("…" if a else "") + mask(t[a:b].strip()) + ("…" if b < len(t) else "")
     return None, None
