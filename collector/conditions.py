@@ -16,6 +16,8 @@ import sys
 import zlib
 import zipfile
 
+import status
+
 MAX_ITEMS = 6            # 한 번 돌 때 새로 읽을 글 수 (요청 = 글마다 본문 1 + 첨부 2 까지)
 # AI 읽기 (12/1, Claude 구독). 환경변수 AI_QUEUE 에 폴더를 주면, 규칙으로 덜 읽힌 글의 글자를 그 폴더에 남긴다.
 # Actions 에서 Claude 가 읽고(ai_read), collector/ai_merge.py 가 conditions.json 의 ai 에 넣는다. 폴더는 커밋하지 않는다.
@@ -283,7 +285,7 @@ _TILDE = re.compile(_TIME + r"\s*(?:부터)?\s*[~∼～〜˜–—\-]\s*")
 _UNTIL = re.compile(_TIME + r"\s*까지")
 _ACT = r"(?:신청|접수|모집|제출|지원|응모|공모)"
 _KEY = re.compile(_ACT + r"(?:\s*(?:및|·|,)\s*(?:서류\s*)?" + _ACT + r")?\s*(?P<k>기간|기한|마감\s*일?|일정|일시|일자|방법)?")
-_GAP_WORDS = re.compile(r"구\s*분|일\s*시|비\s*고|내용|1\s*차|및\s*제출처|학부|대학원생?")
+_GAP_WORDS = re.compile(r"구\s*분|일\s*시|비\s*고|내용|1\s*차|및\s*제출처|학부|대학원생?|연장")
 _NOT_APPLY = re.compile(r"퇴사|환불|취소|포기|철회|입주기간\s*연장|수강\s*$")
 
 
@@ -343,6 +345,8 @@ def _read(t, k, base):
         return False             # 2차 접수가 이어진다: 1차 끝을 마감이라 하면 안 된다
     if (c := re.match(r"\s*,\s*", after)) and _DATE.match(after[c.end():]):
         return False             # "1.29.(금), 2.1.(월), 2.2.(화)" 날짜 여러 개
+    if status.MOVED.match(after):
+        return False             # "1. 8. → 1. 15.", "(1. 15.까지 연장)": 바뀌기 전 날짜
     return st, end
 
 
@@ -362,6 +366,8 @@ def deadline(text, posted, title=""):
     t = re.sub(r"\s+", " ", text.replace("\xa0", " "))
     t = re.sub(r"(?<!\d)20 (\d\d)(?=\s*[.년])", r"20\1", t)     # "20 26.12.15" 로 갈라진 연도
     DEADLINE_START[0] = None
+    if status.BODY_CLOSED.search(t):
+        return None, ""          # 본문이 이미 마감됐다고 말한다
     for k in _KEY.finditer(t):
         if _NOT_APPLY.search(t[max(0, k.start() - 14): k.start()]):
             continue

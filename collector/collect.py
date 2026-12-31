@@ -201,7 +201,8 @@ def seq_of(href):
 
 def norm_title(t):
     """중복 찾기용: [11.26. 내용추가] 같은 머리말, 공백·기호를 지운다."""
-    t = re.sub(r"^\s*(\[[^\]]*(수정|추가|재공고|연장|변경)[^\]]*\]\s*)+", "", t)
+    # [추가모집]·[기간연장]·[재공고] 는 지우지 않는다: 원래 글과 합치면 새로 열린 모집이 사라진다 (12/31)
+    t = re.sub(r"^\s*(\[(?![^\]]*(?:추가\s*(?:모집|선발|공모|접수)|재\s*공고|연장))[^\]]*(수정|추가|변경)[^\]]*\]\s*)+", "", t)
     return re.sub(r"[\s\W_]+", "", t).lower()
 
 
@@ -338,6 +339,11 @@ def parse_jedaero(text, cfg):
     return out
 
 
+def drop_new_closed(items, prev_items):
+    """'모집마감' 글은 새로 넣지 않는다. 전에 모은 글이면 남겨서 닫혔다는 표시를 받게 한다 (12/31: 빼 버리면 예전 마감이 열린 채 남았다)"""
+    return [it for it in items if it.get("state") != "모집마감" or it["id"] in prev_items]
+
+
 def parse_library(text, cfg):
     d = json.loads(text)
     out = []
@@ -363,13 +369,13 @@ def parse_gnuboard(text, cfg):
         seen.add(m[1])
         title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
         cat = tr.select_one("td.caname")
-        if cat and "마감" in cat.get_text():  # '모집마감' 은 이미 끝난 글
-            continue
         posted = find_date(tr.get_text(" "))
         url = f"{cfg['view']}{m[1]}"
         out.append(item("youth", cfg["name"], title, url, posted, id=f"youth:{m[1]}",
                         category=cat.get_text(strip=True) if cat else None,
                         pinned=("bg_notice" in (tr.get("class") or [])) or None))
+        if cat and "마감" in cat.get_text():
+            out[-1]["state"] = "모집마감"
     for it in out:
         if not it.get("pinned"):
             it.pop("pinned", None)
@@ -1106,7 +1112,7 @@ def main():
     # 학교 밖: 제주청년센터 (robots 허용, 11/27 확인)
     yc = cfg.get("youth")
     if yc:
-        run("youth", yc["name"], lambda: parse_gnuboard(f.get(yc["url"]), yc))
+        run("youth", yc["name"], lambda: drop_new_closed(parse_gnuboard(f.get(yc["url"]), yc), prev_items))
 
     # 끊겨서 실패한 학교 게시판은 마지막에 한 번 더 (12/1). 학교 CMS 는 잠깐 끊었다가 다시 받아 주는 일이 많다.
     again = [b for b in cfg["boards"] if b["id"] in failed] if not SKIP_SCHOOL else []
@@ -1274,7 +1280,7 @@ def main():
         ai = {k: v for k, v in prev_ai.items() if k in ids}
         by_id = {it["id"]: it for it in uniq}
         for got in (auto, ai):
-            bad += check.check_conds(got, by_id, deadline_from_title)
+            bad += check.check_conds(got, by_id, deadline_from_title, NOW, {k: a.get("title") for k, a in auto.items()})
         cond_out = {"_note": prev_c.get("_note", ""), "items": prev_c.get("items", []),
                     "_auto_note": "collector/conditions.py 가 본문·첨부(PDF·HWP)를 읽고 규칙으로 뽑은 조건. ev 는 근거 문장 조각. 화면엔 '공고문 자동'",
                     "auto": auto,

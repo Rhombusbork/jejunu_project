@@ -7,6 +7,8 @@
 import re
 from datetime import date, datetime, timedelta, timezone
 
+import status
+
 MAX_AHEAD = {"wevity": 540, "jedaero": 400}   # 글 날짜에서 마감까지 가장 먼 날수. 공모전은 1년 넘는 것도 있다
 MAX_AHEAD_ELSE = 200
 
@@ -92,6 +94,9 @@ def why_not_deadline(dl, ev, title=""):
         if re.search(r"(?<!\d)2\s*차[^가-힣]{0,12}\d", t[end: end + 60]) or re.match(r"\s*,\s*\d{1,2}\s*[./월]\s*\d", t[end:]):
             why = "날짜가 여럿"
             continue
+        if status.MOVED.match(t[end:]):
+            why = "늘리거나 바꾸기 전 날짜"
+            continue
         return None
     return why
 
@@ -162,6 +167,26 @@ def _clear_deadline(o):
         o.pop(k, None)
 
 
+def blocked(items):
+    """상태 말 때문에 남은 마감을 보이면 안 되는 글 → {번호: 이유}. 같은 글을 여러 번 올린 것끼리도 맞춘다"""
+    out, same = {}, {}
+    for it in items:
+        same.setdefault(status.key(it["title"]), []).append(it)
+        if status.closed(it["title"]) or "마감" in (it.get("state") or ""):
+            out[it["id"]] = "이미 마감된 글"
+    for group in same.values():
+        for a in group:
+            for b in group:
+                if a is b or status.extended(a["title"]) or not (_iso(a.get("date")) and _iso(b.get("date"))):
+                    continue
+                gap = (_iso(a["date"]) - _iso(b["date"])).days
+                if status.extended(b["title"]) and gap <= 0:
+                    out.setdefault(a["id"], "기간을 늘린 글이 따로 있음")
+                elif status.closed(b["title"]) and gap <= 3:        # 며칠 뒤 같은 제목은 새 모집일 수 있다
+                    out.setdefault(a["id"], "같은 글이 마감됨")
+    return out
+
+
 def check_items(items, title_deadline, now, fresh=()):
     """글 목록을 검사해 틀린 칸을 비운다 → (남긴 글, 걸린 것 [(번호, 칸, 값, 이유)]).
     title_deadline: collect.deadline_from_title. fresh: 이번에 새로 받은 글 번호(위비티 D-N 대조용)"""
@@ -206,12 +231,20 @@ def check_items(items, title_deadline, now, fresh=()):
         if it.get("apply_start") and not (it.get("deadline") and _iso(it["apply_start"]) and it["apply_start"] <= it["deadline"]):
             bad.append((iid, "apply_start", it.pop("apply_start"), "시작이 끝보다 늦음"))
         keep.append(it)
+    stop = blocked(keep)
+    for it in keep:
+        dl = it.get("deadline")
+        if dl and it["id"] in stop and (dl >= today.isoformat() or "늘린" in stop[it["id"]]):   # 지난 마감은 화면에 '마감'으로 나오니 둔다
+            bad.append((it["id"], "deadline", dl, stop[it["id"]]))
+            _clear_deadline(it)
     return keep, bad
 
 
-def check_conds(auto, by_id, title_deadline):
-    """공고문에서 뽑은 것(auto·ai) 검사. 틀린 칸을 지우고 걸린 것을 돌려준다"""
-    bad = []
+def check_conds(auto, by_id, title_deadline, now=None, titles=None):
+    """공고문에서 뽑은 것(auto·ai) 검사. 틀린 칸을 지우고 걸린 것을 돌려준다.
+    titles: 공고문을 읽을 때의 제목 {번호: 제목}. ai 에는 제목이 없어서 따로 받는다"""
+    bad, stop = [], blocked(by_id.values())
+    today = (now or datetime.now(timezone(timedelta(hours=9)))).date().isoformat()
     for iid, a in auto.items():
         it = by_id.get(iid)
         if a.get("deadline"):
@@ -220,6 +253,11 @@ def check_conds(auto, by_id, title_deadline):
             if not why and it:
                 t = title_deadline(it["title"], it.get("date"))
                 why = why_not_range(dl, it.get("date"), it["source"]) or ("제목과 다름" if t and t != dl else None)
+                then = a.get("title") or (titles or {}).get(iid)
+                if not why and then and status.extended(it["title"]) and not status.extended(then):
+                    why = "읽은 뒤에 기간을 늘린 글"
+                if not why and iid in stop and (dl >= today or "늘린" in stop[iid]):
+                    why = stop[iid]
             if why:
                 bad.append((iid, "deadline", dl, why))
                 for k in ("deadline", "deadline_ev", "apply_start"):
