@@ -851,6 +851,12 @@ def parse_academic(text, year):
     return out
 
 
+def acad_short(events, prev, year):
+    """그해 일정이 지난번보다 크게 줄었는가 (구조가 바뀐 것). 새해 초에는 학교가 몇 건만 올려 두므로 정해진 수로 재지 않는다 (1/1)"""
+    n, had = (sum(e["start"][:4] == str(year) for e in es) for es in (events, (prev or {}).get("events") or []))
+    return n == 0 or health.dropped(n, had)
+
+
 # ---------- 구독 (RSS·.ics) ----------
 SITE_URL = "https://rhombusbork.github.io/jejunu_project/"
 
@@ -1393,7 +1399,7 @@ def main():
                     if y == TODAY.year:
                         raise
                     print(f"  {y}: 아직 없음 ({e})")
-            if len(events) < 10:
+            if acad_short(events, prev_acad, TODAY.year):
                 raise RuntimeError(f"{len(events)}건뿐 (구조가 바뀌었을 수 있음)")
             seen_e, uniq_e = set(), []
             for e in sorted(events, key=lambda e: (e["start"], e["title"])):

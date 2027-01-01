@@ -97,6 +97,15 @@ class Academic(unittest.TestCase):
         self.assertEqual(self.read("12.28(월) ~ 01. 18(월)", 2027), [("2026-12-28", "2027-01-18")])   # 새해 페이지에 남은 작년 일정
         self.assertEqual(self.read("01.05(월)"), [])
 
+    def test_few_events_at_new_year_is_not_a_failure(self):
+        ev = lambda y, n: [{"start": f"{y}-02-{i + 1:02d}", "end": f"{y}-02-{i + 1:02d}", "title": str(i)} for i in range(n)]
+        old = {"events": ev(2026, 28) + ev(2027, 8)}
+        self.assertFalse(collect.acad_short(ev(2027, 8), old, 2027))      # 새해 첫날: 학교가 아직 8건만 올림
+        self.assertFalse(collect.acad_short(ev(2027, 1), None, 2027))     # 지난 기록이 없음
+        self.assertTrue(collect.acad_short([], old, 2027))                # 구조가 바뀌어 하나도 못 읽음
+        self.assertTrue(collect.acad_short(ev(2027, 2), old, 2027))       # 갑자기 줄어듦
+        self.assertTrue(collect.acad_short(ev(2026, 9) + ev(2027, 8), old, 2026))   # 다음 해 건수로 메워지지 않음
+
 
 class Meals(unittest.TestCase):
     def setUp(self):
