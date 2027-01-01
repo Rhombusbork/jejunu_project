@@ -89,6 +89,35 @@ class Body(unittest.TestCase):
         self.assertIsNone(conditions.deadline(t, POSTED, "지역인재 선발시험 설명회")[0])
 
 
+class Across(unittest.TestCase):
+    """본문과 첨부를 함께 본다. 고른 마감보다 이른 "…까지 제출" 이 어디든 있으면 하나로 못 정하니 비운다"""
+    FILE = "가. 신청기간 : 2027. 1. 15.(금)까지 나. 배정건물"
+
+    def go(self, *texts):
+        return conditions.deadline_all(texts, POSTED)[0]
+
+    def test_earlier_submit_date_wins_nothing(self):
+        for body in ("이용 희망자는 신청서를 작성하여 (메일)로 2027. 1. 14.(목) 17:00까지 제출하여 주시기 바랍니다.",
+                     "희망 학생은 1월 14일까지 학과 사무실로 신청 바랍니다."):
+            self.assertIsNone(self.go(body, self.FILE), body)
+            self.assertIsNone(self.go(self.FILE + " " + body), body)
+            self.assertIsNone(self.go(self.FILE, body), body)
+
+    def test_other_dates_do_not_blank(self):
+        for body in ("붙임을 참고하시기 바랍니다.",
+                     "신청서를 2027. 1. 15.(금) 17:00까지 제출하여 주시기 바랍니다.",
+                     "합격자는 증명서를 2027. 2. 19.(금)까지 제출하여야 함",
+                     "퇴사 신청자는 2027. 1. 4.(월)까지 환불 신청",
+                     "2026. 12. 1.까지 제출한 사람은 다시 내지 않아도 됩니다"):
+            self.assertEqual(self.go(body, self.FILE), "2027-01-15", body)
+
+    def test_unclear_body_is_not_filled_from_file(self):
+        self.assertIsNone(self.go("모집기간 : 2026.12.29.(화) ~ 선발 시", self.FILE))
+
+    def test_start_kept(self):
+        self.assertEqual(conditions.deadline_all(["접수기간 : 2027. 1. 4.(월) ~ 1. 7.(목)"], POSTED)[2], "2027-01-04")
+
+
 class Stale(unittest.TestCase):
     """예전 규칙이 저장한 마감은 버리고, 새 규칙이 읽은 것과 본문에서 온 게 아닌 것은 둔다."""
     def test_drop_stale(self):

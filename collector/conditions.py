@@ -415,6 +415,43 @@ def deadline(text, posted, title=""):
 DEADLINE_START = [None]   # deadline() 이 마지막으로 찾은 신청 시작일 (돌려주는 값 모양을 안 바꾸려고 따로 둠)
 
 
+_SUBMIT = re.compile(r"[^.]{0,45}?(?:제출|신청|접수)")
+
+
+def _earlier_submit(texts, end, posted):
+    """고른 마감보다 이른 "<날짜>까지 … 제출·신청·접수" 가 본문이나 첨부에 있으면 그 날짜.
+    01-01: 본문은 12. 17.까지 학과로 내라는데 첨부(다른 기관 안내문)의 12. 18.을 마감으로 적은 글이 있었다"""
+    from datetime import date
+    for t in texts:
+        t = re.sub(r"\s+", " ", t.replace("\xa0", " "))
+        for m in _DATE.finditer(t):
+            u = _UNTIL.match(t, m.end())
+            if not u:
+                continue
+            v = _SUBMIT.match(t, u.end())
+            if not v or _NOT_APPLY.search(t[max(0, m.start() - 20): m.start()] + t[u.end(): v.end()]):
+                continue
+            d = _near(m.group(1), m.group(2), m.group(3), posted)
+            if d and posted <= d < end:
+                return d
+    return None
+
+
+def deadline_all(texts, posted, title=""):
+    """글 하나의 본문 → 첨부를 모두 보고 (마감, 근거, 신청 시작). 못 정하면 (None, None, None)"""
+    from datetime import date
+    for t in texts:
+        dl, ev = deadline(t, posted, title)
+        if dl:
+            st = DEADLINE_START[0]
+            if _earlier_submit(texts, date.fromisoformat(dl), date.fromisoformat(posted) if posted else date.today()):
+                break
+            return dl, ev, st
+        if ev == "":             # 본문에서 하나로 못 정했으면 첨부의 다른 날짜로 메우지 않는다
+            break
+    return None, None, None
+
+
 # ---------- collect.py 에서 부르기 ----------
 
 def drop_stale(auto, items):
@@ -514,15 +551,9 @@ def update(f, items, prev, today, log=print, ai_done=None):
                 log(f"  조건 {it['id']}: 첨부 실패 {a['name'][:30]} {type(e).__name__}")
         cond, ev = extract_all(texts, it["title"])
         auto[it["id"]] = {"title": it["title"], "cond": cond, "ev": ev, "read": read, "checked": today, "v": RULE_V, "cv": COND_V}
-        for t in texts:
-            dl, dev = deadline(t, it.get("date"), it["title"])
-            if dl:
-                auto[it["id"]]["deadline"], auto[it["id"]]["deadline_ev"] = dl, dev
-                if DEADLINE_START[0]:
-                    auto[it["id"]]["apply_start"] = DEADLINE_START[0]
-                break
-            if dev == "":        # 본문에서 하나로 못 정했으면 첨부의 다른 날짜로 메우지 않는다
-                break
+        dl, dev, st = deadline_all(texts, it.get("date"), it["title"])
+        if dl:
+            auto[it["id"]].update(deadline=dl, deadline_ev=dev, **({"apply_start": st} if st else {}))
         by_title[it["title"]] = it["id"]
         log(f"  조건 {it['id']}: {cond or '못 찾음'} ({', '.join(read) or '못 읽음'})")
         if qdir and needs_ai(auto[it["id"]]) and queue_for_ai(qdir, it, texts, auto[it["id"]]):
