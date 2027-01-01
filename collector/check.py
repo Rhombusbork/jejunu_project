@@ -187,6 +187,11 @@ def blocked(items):
     return out
 
 
+def dday_base(now):
+    """위비티 D-N 을 세기 시작하는 날. 낮 12시(KST)에 바뀌므로 12시 전에는 어제다 (수집 95번 대조: 11:48 까지 어제, 12:20 부터 오늘)"""
+    return (now.astimezone(timezone(timedelta(hours=9))) - timedelta(hours=12)).date()
+
+
 _UNSEEN = re.compile("[\x00-\x1f\x7f\u200b\u200c\u2060\ufeff]")      # 눈에 안 보이는 글자. RSS 가 깨지고 검색이 안 된다 (\u200d 는 이모지를 잇는 글자라 둔다)
 
 
@@ -224,8 +229,8 @@ def check_items(items, title_deadline, now, fresh=()):
                 if wds and "월화수목금토일"[d.weekday()] not in wds:
                     why = "요일이 안 맞음"
             if not why and it["source"] == "wevity" and iid in fresh:
-                # D-N 은 UTC 자정(오전 9시)에 바뀐다. 뽑는 쪽이 넘긴 N 으로 다시 셈한다
-                if dn is None or _iso(dl) != now.astimezone(timezone.utc).date() + timedelta(days=dn):
+                # 뽑는 쪽이 넘긴 N 으로 다시 셈한다
+                if dn != "지난 값" and (dn is None or _iso(dl) != dday_base(now) + timedelta(days=dn)):
                     why = "D-N 과 다름"
             if why:
                 bad.append((iid, "deadline", dl, why))

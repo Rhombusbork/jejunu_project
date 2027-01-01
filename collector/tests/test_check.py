@@ -91,7 +91,7 @@ class Deadline(unittest.TestCase):
 
     def test_wevity_day_count(self):
         w = it(id="wevity:1", source="wevity", deadline_src="field")
-        morning = NOW.replace(hour=7)         # 07시의 D-5 는 UTC 날짜(하루 전)부터 센다
+        morning = NOW.replace(hour=9, minute=41)         # 낮 12시 전의 D-5 는 하루 전부터 센다
         for dl, dn, want in (("2027-01-05", 5, None), ("2027-01-04", 5, "2027-01-04"), ("2027-01-04", None, None)):
             x = dict(w, deadline=dl, **({} if dn is None else {"dn": dn}))
             keep, _ = check.check_items([x], title_dl, morning, fresh={"wevity:1"})

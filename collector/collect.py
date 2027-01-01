@@ -430,8 +430,8 @@ def parse_jiles(text, cfg):
 def parse_wevity(text, cfg):
     """위비티 공모전·대외활동 목록 (12/1, 04 3절). 줄마다 제목(…gbn=view…&ix=N)·분야·주최사·D-N 현황·조회수.
     제목·주최·마감·링크만 가져오고 포스터·본문은 가져오지 않는다. 마감(D-N)은 기준일 + N.
-    D-N 은 오전 9시(UTC 자정)에 바뀐다. 그래서 기준일은 UTC 날짜 (12/31: 9시 전 수집이 마감을 하루 늦게 적던 것)."""
-    base = NOW.astimezone(timezone.utc).date()
+    D-N 은 낮 12시에 바뀐다. 그래서 12시 전에는 어제부터 센다 (1/1: 오전 수집이 마감을 하루 늦게 적던 것)."""
+    base = check.dday_base(NOW)
     soup = BeautifulSoup(text, "html.parser")
     out, seen = [], set()
     for a in soup.select("a[href*='gbn=view']"):
@@ -457,6 +457,26 @@ def parse_wevity(text, cfg):
                         dn=int(d[1]) if d else 0, dept=host, deadline=dl, deadline_src="field" if dl else None,
                         category=(field[1].split(",")[0].strip() if field else None)))
     return out
+
+
+def steady_dday(got, prev_items, now):
+    """D-N 에서 센 마감이 흔들리지 않게 (1/1). 바뀌는 시각(낮 12시) 앞뒤에는 어느 날부터 센 N 인지 알 수 없어
+    지난 값을 두고, 처음 보는 글은 비운다(다음 수집이 채움). 아는 글 절반 넘게 똑같은 날수만큼 밀렸으면
+    세는 기준이 바뀐 것이라 실패로 알리고 지난 데이터를 둔다."""
+    old = {it["id"]: prev_items[it["id"]].get("deadline") for it in got
+           if (prev_items.get(it["id"]) or {}).get("deadline_src") == "field"}
+    if (11, 30) <= (now.hour, now.minute) < (12, 10):
+        for it in got:
+            it["deadline"] = old.get(it["id"])
+            it["deadline_src"] = "field" if it["deadline"] else None
+            it["dn"] = "지난 값"          # 저장 전 검사가 N 으로 다시 세지 않게
+        return got
+    gaps = [(date.fromisoformat(it["deadline"]) - date.fromisoformat(old[it["id"]])).days
+            for it in got if it.get("deadline") and old.get(it["id"])]
+    for g in set(gaps) - {0}:
+        if gaps.count(g) >= 3 and gaps.count(g) * 2 > len(gaps):
+            raise RuntimeError(f"마감 {gaps.count(g)}건이 한꺼번에 {g:+d}일 밀림 (D-N 세는 기준이 바뀌었을 수 있음)")
+    return got
 
 
 def _to_date(v):
@@ -1225,7 +1245,7 @@ def main():
     # 학교 밖: 위비티 공모전·대외활동, 응시대상 '대학생' 첫 쪽만 (robots 허용, 04 3절. 12/1 추가)
     wv = cfg.get("wevity")
     if wv:
-        run("wevity", wv["name"], lambda: parse_wevity(f.get(wv["url"]), wv))
+        run("wevity", wv["name"], lambda: steady_dday(parse_wevity(f.get(wv["url"]), wv), prev_items, NOW))
     # 공공 API (12/1). 키는 GitHub Secrets → 환경변수. 키가 없으면 '열쇠 없음'으로 적는다
     # (12/31: 전에는 말없이 건너뛰어 12/13 이사 뒤로 아무도 몰랐다). 실패로 치지는 않고 health.py 가 이슈로 알린다
     for sid, fn in (("kmooc", collect_kmooc), ("ontong", collect_ontong)):

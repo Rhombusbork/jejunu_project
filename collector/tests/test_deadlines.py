@@ -2,7 +2,7 @@
 python -m unittest discover -s collector/tests"""
 import sys
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -128,7 +128,7 @@ class Title(unittest.TestCase):
 
 
 class Wevity(unittest.TestCase):
-    """위비티 D-N 은 09:00 KST(UTC 자정)에 바뀐다. 새벽·오전 수집이 하루 늦은 마감을 만들면 안 된다."""
+    """위비티 D-N 은 낮 12시(KST)에 바뀐다(수집 95번 대조). 새벽·오전 수집이 하루 늦은 마감을 만들면 안 된다."""
     ROW = '<ul><li><div class="tit"><a href="?c=find&gbn=view&ix=1">공모전</a></div><div>주최</div><div>D-{n} 접수중</div></li></ul>'
 
     def test_same_deadline_all_day(self):
@@ -136,12 +136,35 @@ class Wevity(unittest.TestCase):
         old = collect.NOW
         try:
             got = []
-            for hour, n in ((7, 5), (13, 4), (23, 4)):     # 같은 날, 오전 9시에 D-5 → D-4
+            for hour, n in ((0, 5), (7, 5), (9, 5), (11, 5), (13, 4), (23, 4)):     # 같은 날, 낮 12시에 D-5 → D-4
                 collect.NOW = datetime(2026, 12, 24, hour, 0, tzinfo=kst)
                 got.append(collect.parse_wevity(self.ROW.format(n=n), {"name": "w", "view": "v"})[0]["deadline"])
         finally:
             collect.NOW = old
-        self.assertEqual(got, ["2026-12-28"] * 3)
+        self.assertEqual(got, ["2026-12-28"] * 6)
+
+    def posts(self, *deadlines):
+        return [dict(id=f"wevity:{n}", deadline=d, deadline_src="field" if d else None) for n, d in enumerate(deadlines)]
+
+    def steady(self, got, old, hour, minute=0):
+        now = datetime(2027, 1, 1, hour, minute, tzinfo=timezone(timedelta(hours=9)))
+        got = [dict(x, title="공모전", url="https://a.kr/?ix=" + x["id"][7:], source="wevity", date="2027-01-01",
+                    dn=(date.fromisoformat(x["deadline"]) - collect.check.dday_base(now)).days) for x in got]
+        got = collect.steady_dday(got, {x["id"]: x for x in old}, now)
+        return [x["deadline"] for x in collect.check.check_items(got, collect.deadline_from_title, now, {x["id"] for x in got})[0]]
+
+    def test_near_noon_keeps_old_or_blank(self):
+        got, old = self.posts("2027-01-05", "2027-01-09", "2027-01-20"), self.posts("2027-01-04")
+        self.assertEqual(self.steady(got, old, 11, 50), ["2027-01-04", None, None])
+        self.assertEqual(self.steady(got, old, 12, 40), ["2027-01-05", "2027-01-09", "2027-01-20"])
+
+    def test_all_shifted_by_same_days_is_refused(self):
+        """세는 기준이 또 바뀌면 글마다 같은 날수만큼 밀린다. 그러면 저장하지 않고 실패로 알린다"""
+        old = self.posts("2027-01-04", "2027-01-10", "2027-01-31", "2027-02-28")
+        with self.assertRaises(RuntimeError):
+            self.steady(self.posts("2027-01-05", "2027-01-11", "2027-02-01", "2027-03-01"), old, 9, 41)
+        one = self.posts("2027-01-05", "2027-01-10", "2027-01-31", "2027-02-28")      # 한 글만 늘린 것은 정상
+        self.assertEqual(self.steady(one, old, 9, 41)[0], "2027-01-05")
 
 
 if __name__ == "__main__":
