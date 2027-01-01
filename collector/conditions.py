@@ -151,6 +151,10 @@ _EXCL = re.compile(r"[^※ㅇ○●▪◦∙•*()\-]{0,120}?(?:제외|불가|�
 _MIXED = re.compile(r"휴학|복학|졸업생|졸업자|기수료|수료|신입|편입|입학\s*예정|수학\s*예정|일반인|교직원|고등학생|지역\s*주민|청년|직장인|누구나")
 _GRAD = re.compile(r"대학원\s*(?:재학)?\s*생|석사|박사")
 _UNDER = re.compile(r"학부\s*(?:재학)?\s*(?:생|학생)")
+# 학위를 이미 가진 사람을 찾는 글(채용)은 대학원 재학생 대상이 아니다. "석사학위 과정" 은 재학 중인 과정이다
+DEGREE = re.compile(r"학위(?!\s*과정)|(?:석사|박사)\s*(?:이상|급|졸업|취득)")
+# "7학기 이내 재학생": 졸업예정자가 되는지 글만으로 모른다
+TERM_CAP = re.compile(r"\d\s*학기\s*(?:이내|이하|미만|까지)")
 _EITHER = re.compile(r"또는|혹은|이거나|중\s*(?:하나|1개|택)|택\s*1")
 
 
@@ -215,7 +219,7 @@ def _clause_cond(t, head, start, end, title):
         pass
     elif ug:
         put("level", ["학부"], ug)
-    elif gr:
+    elif gr and not DEGREE.search(ok):
         put("level", ["대학원"], gr)
 
     y = list(re.finditer(r"(?<![\d~])(\d)(?:~(\d))?학년(\s*이상)?", ok))
@@ -228,7 +232,7 @@ def _clause_cond(t, head, start, end, title):
 
     # 학적: 휴학생도 되는지 분명할 때만. 졸업예정자도 재학생이라 빼는 말이 없으면 같이 둔다
     m = re.search(r"재학\s*생|재학\s*중인", ok)
-    if m and not _MIXED.search(ok) and not foreign and not re.search(r"신입생|졸업생", title):
+    if m and not _MIXED.search(ok) and not TERM_CAP.search(ok) and not foreign and not re.search(r"신입생|졸업생", title):
         put("status", ["재학"] if re.search(r"졸업\s*(?:예정|학기)", excl) else ["재학", "졸업예정"], m)
 
     m = re.search(r"대한민국\s*국적(?:을|의)?\s*(?:가진|소지|보유한|학생|자(?![가-힣])|인\s)", ok)

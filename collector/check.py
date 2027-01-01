@@ -147,10 +147,14 @@ def why_not_cond(k, v, ev, heading=False):
     if k == "level" and v in (["학부"], ["대학원"]):
         both = re.search(r"학부|대학생", ev) and re.search(r"대학원\s*(?:재학)?\s*생|석사|박사", ev)
         both = both or re.search(r"(?:대학원\s*생|학부\s*생)\s*(?:도|까지)?\s*포함", ev)
-        return "여러 무리가 같이 적힘" if both else None
+        if both:
+            return "여러 무리가 같이 적힘"
+        return "학위 소지자 조건" if v == ["대학원"] and re.search(r"학위\s*(?:소지|취득|보유|수여)|(?:석사|박사)\s*(?:이상|급|졸업|취득)", ev) else None
     if k == "status" and isinstance(v, list) and "휴학" not in v and "재학" in v:
         if re.search(r"복학\s*예정|휴학생?\s*(?:도|및|포함|,?\s*재학)|재학생?\s*(?:및|,|·|/|또는)\s*(?:휴학|복학|졸업|수료)", ev) and not re.search(r"제외|불가", ev):
             return "휴학·복학 학생도 됨"
+        if "졸업예정" in v and re.search(r"\d\s*학기\s*(?:이내|이하|미만|까지)", ev):
+            return "학기 수 제한이 있음"
         return None
     if k == "intl":
         return "근거가 국적 조건이 아님" if re.search(r"보유했|재일|재외|동포|자녀가", ev) else None
