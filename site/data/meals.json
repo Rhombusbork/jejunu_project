@@ -396,14 +396,6 @@
    "days": {
     "2026-12-23": [
      {
-      "meal": "중식",
-      "menu": [
-       "흑돈김치찜과 온두부, 겉절이"
-      ],
-      "note": "인스타 글",
-      "url": "https://www.instagram.com/p/DhRcuLwD7Xj/"
-     },
-     {
       "meal": "석식",
       "menu": [
        "반마리 옛날 통닭과 수제생감자튀김"
@@ -538,10 +530,18 @@
       ],
       "note": "인스타 글",
       "url": "https://www.instagram.com/p/DhrQFCtD9k_/"
+     },
+     {
+      "meal": "석식",
+      "menu": [
+       "닭안심까스 덮밥과 타래소스, 토마토 파스타, 코울슬로"
+      ],
+      "note": "인스타 글",
+      "url": "https://www.instagram.com/p/Dhr1rO6mLmU/"
      }
     ]
    },
-   "updated": "2027-01-02T12:47:36+09:00",
+   "updated": "2027-01-02T18:33:03+09:00",
    "got": [
     "아침",
     "인스타"
